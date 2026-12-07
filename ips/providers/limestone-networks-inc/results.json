@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 360,
-      "down_mbps" : 6.92,
+      "delay_ms" : 357.8,
+      "down_mbps" : 5.53,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "93.127.223.106",
       "isp" : "Limestone Networks, Inc.",
-      "jitter_ms" : 48.9,
+      "jitter_ms" : 144,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Limestone Networks, Inc.",
       "region" : "DE",
-      "score" : 72.4,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T13:15:02Z",
-      "up_mbps" : 6.82
+      "score" : 63.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T15:16:19Z",
+      "up_mbps" : 4.95
     }
   ],
   "provider" : "Limestone Networks, Inc.",
   "provider_id" : "limestone-networks-inc",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

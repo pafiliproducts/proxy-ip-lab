@@ -3,25 +3,6 @@
     {
       "asn" : "",
       "colo" : "MXP",
-      "delay_ms" : 452.5,
-      "down_mbps" : 5.39,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "80.211.24.32",
-      "isp" : "Aruba S.p.A.",
-      "jitter_ms" : 18.3,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "Aruba S.p.A.",
-      "region" : "IT",
-      "score" : 71.5,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:16:40Z",
-      "up_mbps" : 5.82
-    },
-    {
-      "asn" : "",
-      "colo" : "MXP",
       "delay_ms" : 450.5,
       "down_mbps" : 7.14,
       "edge" : false,
@@ -37,6 +18,25 @@
       "stability" : 1,
       "tested_at" : "2026-12-07T14:17:06Z",
       "up_mbps" : 5.64
+    },
+    {
+      "asn" : "",
+      "colo" : "MXP",
+      "delay_ms" : 444.1,
+      "down_mbps" : 1.12,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "80.211.24.32",
+      "isp" : "Aruba S.p.A.",
+      "jitter_ms" : 47.4,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Aruba S.p.A.",
+      "region" : "IT",
+      "score" : 64.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:36:52Z",
+      "up_mbps" : 5.89
     },
     {
       "asn" : "",
@@ -79,5 +79,5 @@
   ],
   "provider" : "Aruba S.p.A.",
   "provider_id" : "aruba-s-p-a",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

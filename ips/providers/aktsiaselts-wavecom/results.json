@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "TLL",
-      "delay_ms" : 430.1,
-      "down_mbps" : 3.75,
+      "delay_ms" : 439.9,
+      "down_mbps" : 3.78,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "80.79.123.100",
       "isp" : "Aktsiaselts WaveCom",
-      "jitter_ms" : 9.8,
+      "jitter_ms" : 34.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Aktsiaselts WaveCom",
       "region" : "EE",
-      "score" : 71.1,
+      "score" : 67.7,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:05:00Z",
-      "up_mbps" : 5.01
+      "tested_at" : "2026-12-07T14:36:56Z",
+      "up_mbps" : 2.86
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "Aktsiaselts WaveCom",
   "provider_id" : "aktsiaselts-wavecom",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

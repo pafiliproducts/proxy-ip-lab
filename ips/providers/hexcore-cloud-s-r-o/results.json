@@ -3,25 +3,6 @@
     {
       "asn" : "",
       "colo" : "TLL",
-      "delay_ms" : 420.8,
-      "down_mbps" : 5.01,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "185.23.236.202",
-      "isp" : "HexCore cloud s.r.o.",
-      "jitter_ms" : 6.5,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "HexCore cloud s.r.o.",
-      "region" : "EE",
-      "score" : 72.6,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:05:18Z",
-      "up_mbps" : 4.96
-    },
-    {
-      "asn" : "",
-      "colo" : "TLL",
       "delay_ms" : 455.3,
       "down_mbps" : 6.79,
       "edge" : false,
@@ -60,6 +41,25 @@
     {
       "asn" : "",
       "colo" : "TLL",
+      "delay_ms" : 419.6,
+      "down_mbps" : 4.31,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "185.23.236.202",
+      "isp" : "HexCore cloud s.r.o.",
+      "jitter_ms" : 78.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "HexCore cloud s.r.o.",
+      "region" : "EE",
+      "score" : 66.1,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:36:42Z",
+      "up_mbps" : 4.5
+    },
+    {
+      "asn" : "",
+      "colo" : "TLL",
       "delay_ms" : 469.8,
       "down_mbps" : 2.63,
       "edge" : false,
@@ -79,5 +79,5 @@
   ],
   "provider" : "HexCore cloud s.r.o.",
   "provider_id" : "hexcore-cloud-s-r-o",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

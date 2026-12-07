@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "EWR",
+      "delay_ms" : 783.4,
+      "down_mbps" : 2.93,
+      "edge" : false,
+      "grade" : "C",
+      "ip" : "45.133.16.41",
+      "isp" : "ITGLOBAL.COM NL B.V.",
+      "jitter_ms" : 250.3,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "ITGLOBAL.COM NL B.V.",
+      "region" : "CA",
+      "score" : 42.9,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T15:18:11Z",
+      "up_mbps" : 3.56
+    },
+    {
+      "asn" : "",
+      "colo" : "EWR",
+      "delay_ms" : 1846.7,
+      "down_mbps" : 0.38,
+      "edge" : false,
+      "grade" : "C-",
+      "ip" : "45.133.17.27",
+      "isp" : "ITGLOBAL.COM NL B.V.",
+      "jitter_ms" : 3183.8,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "ITGLOBAL.COM NL B.V.",
+      "region" : "CA",
+      "score" : 28.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T15:18:13Z",
+      "up_mbps" : 1.06
+    }
+  ],
+  "provider" : "ITGLOBAL.COM NL B.V.",
+  "provider_id" : "itglobal-com-nl-b-v",
+  "updated" : "2026-12-07T15:49:30Z"
+}

@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "ICN",
+      "delay_ms" : 1206.3,
+      "down_mbps" : 2,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "130.94.29.155",
+      "isp" : "LIGHT NODE LIMITED",
+      "jitter_ms" : 31.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "LIGHT NODE LIMITED",
+      "region" : "KR",
+      "score" : 45,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T15:24:08Z",
+      "up_mbps" : 1.78
+    }
+  ],
+  "provider" : "LIGHT NODE LIMITED",
+  "provider_id" : "light-node-limited",
+  "updated" : "2026-12-07T15:49:30Z"
+}

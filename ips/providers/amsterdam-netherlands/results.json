@@ -3,40 +3,21 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 378,
-      "down_mbps" : 7.1,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "146.103.96.54",
-      "isp" : "Amsterdam, Netherlands",
-      "jitter_ms" : 7.3,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "Amsterdam, Netherlands",
-      "region" : "NL",
-      "score" : 75.5,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T13:20:36Z",
-      "up_mbps" : 6.3
-    },
-    {
-      "asn" : "",
-      "colo" : "AMS",
-      "delay_ms" : 406.3,
-      "down_mbps" : 6.31,
+      "delay_ms" : 393.8,
+      "down_mbps" : 5.55,
       "edge" : false,
       "grade" : "B+",
       "ip" : "144.124.235.197",
       "isp" : "Amsterdam, Netherlands",
-      "jitter_ms" : 41.7,
+      "jitter_ms" : 45.7,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Amsterdam, Netherlands",
       "region" : "NL",
-      "score" : 71.4,
+      "score" : 71.2,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:20:26Z",
-      "up_mbps" : 5.88
+      "tested_at" : "2026-12-07T14:36:53Z",
+      "up_mbps" : 6.86
     },
     {
       "asn" : "",
@@ -56,9 +37,28 @@
       "stability" : 1,
       "tested_at" : "2026-12-07T13:20:44Z",
       "up_mbps" : 1.76
+    },
+    {
+      "asn" : "",
+      "colo" : "AMS",
+      "delay_ms" : 388.7,
+      "down_mbps" : 4.34,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "146.103.96.54",
+      "isp" : "Amsterdam, Netherlands",
+      "jitter_ms" : 124.5,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Amsterdam, Netherlands",
+      "region" : "NL",
+      "score" : 64,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:36:27Z",
+      "up_mbps" : 6.51
     }
   ],
   "provider" : "Amsterdam, Netherlands",
   "provider_id" : "amsterdam-netherlands",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

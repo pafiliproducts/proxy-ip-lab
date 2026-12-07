@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 333.9,
-      "down_mbps" : 8.45,
+      "delay_ms" : 358.8,
+      "down_mbps" : 8.54,
       "edge" : false,
       "grade" : "B+",
       "ip" : "18.194.131.41",
       "isp" : "A100 ROW GmbH",
-      "jitter_ms" : 77.3,
+      "jitter_ms" : 91.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "A100 ROW GmbH",
       "region" : "DE",
-      "score" : 71.7,
+      "score" : 69.8,
       "stability" : 0,
-      "tested_at" : "2026-12-07T13:15:41Z",
-      "up_mbps" : 6.23
+      "tested_at" : "2026-12-07T15:16:22Z",
+      "up_mbps" : 5.92
     }
   ],
   "provider" : "A100 ROW GmbH",
   "provider_id" : "a100-row-gmbh",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

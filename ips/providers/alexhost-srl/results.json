@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "OTP",
-      "delay_ms" : 428.4,
-      "down_mbps" : 6.87,
+      "delay_ms" : 390.4,
+      "down_mbps" : 7.09,
       "edge" : false,
       "grade" : "B+",
       "ip" : "146.19.213.60",
       "isp" : "ALEXHOST SRL",
-      "jitter_ms" : 35.6,
+      "jitter_ms" : 34.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "ALEXHOST SRL",
       "region" : "MD",
-      "score" : 71.5,
+      "score" : 72.2,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:08:15Z",
-      "up_mbps" : 5.94
+      "tested_at" : "2026-12-07T14:36:52Z",
+      "up_mbps" : 4.64
     },
     {
       "asn" : "",
@@ -79,5 +79,5 @@
   ],
   "provider" : "ALEXHOST SRL",
   "provider_id" : "alexhost-srl",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

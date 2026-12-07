@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "SOF",
-      "delay_ms" : 348.2,
-      "down_mbps" : 6.22,
+      "delay_ms" : 370.3,
+      "down_mbps" : 3.46,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "31.40.204.243",
       "isp" : "Fiba Cloud Operation Company, LLC",
-      "jitter_ms" : 30.4,
+      "jitter_ms" : 112.8,
       "loss_pct" : 0,
       "port" : 2053,
       "provider" : "Fiba Cloud Operation Company, LLC",
       "region" : "TR",
-      "score" : 73.6,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T13:39:29Z",
-      "up_mbps" : 5.7
+      "score" : 62.6,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:36:35Z",
+      "up_mbps" : 2.26
     }
   ],
   "provider" : "Fiba Cloud Operation Company, LLC",
   "provider_id" : "fiba-cloud-operation-company-llc",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

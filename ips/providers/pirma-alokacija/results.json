@@ -2,41 +2,22 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "VNO",
-      "delay_ms" : 374.5,
-      "down_mbps" : 6.39,
+      "colo" : "RIX",
+      "delay_ms" : 390.5,
+      "down_mbps" : 7.6,
       "edge" : false,
       "grade" : "B+",
       "ip" : "85.206.161.198",
       "isp" : "Pirma alokacija",
-      "jitter_ms" : 12.2,
+      "jitter_ms" : 33.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Pirma alokacija",
       "region" : "LT",
-      "score" : 74.6,
+      "score" : 73.4,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:53:21Z",
-      "up_mbps" : 5.67
-    },
-    {
-      "asn" : "",
-      "colo" : "VNO",
-      "delay_ms" : 359.4,
-      "down_mbps" : 6.26,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "85.206.161.208",
-      "isp" : "Pirma alokacija",
-      "jitter_ms" : 21,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "Pirma alokacija",
-      "region" : "LT",
-      "score" : 74.3,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T13:53:18Z",
-      "up_mbps" : 6.11
+      "tested_at" : "2026-12-07T14:36:30Z",
+      "up_mbps" : 6.64
     },
     {
       "asn" : "",
@@ -56,9 +37,28 @@
       "stability" : 1,
       "tested_at" : "2026-12-07T13:53:23Z",
       "up_mbps" : 6.88
+    },
+    {
+      "asn" : "",
+      "colo" : "VNO",
+      "delay_ms" : 401.4,
+      "down_mbps" : 2.11,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "85.206.161.208",
+      "isp" : "Pirma alokacija",
+      "jitter_ms" : 105.5,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Pirma alokacija",
+      "region" : "LT",
+      "score" : 62.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:36:31Z",
+      "up_mbps" : 5.58
     }
   ],
   "provider" : "Pirma alokacija",
   "provider_id" : "pirma-alokacija",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

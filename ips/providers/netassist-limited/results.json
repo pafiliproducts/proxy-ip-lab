@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 378.4,
-      "down_mbps" : 5.68,
+      "delay_ms" : 404.8,
+      "down_mbps" : 6.82,
       "edge" : false,
       "grade" : "B+",
       "ip" : "95.164.93.114",
       "isp" : "Netassist Limited",
-      "jitter_ms" : 13.7,
+      "jitter_ms" : 44.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Netassist Limited",
       "region" : "DE",
-      "score" : 74,
+      "score" : 70.7,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:15:40Z",
-      "up_mbps" : 5.85
+      "tested_at" : "2026-12-07T15:16:17Z",
+      "up_mbps" : 4.01
     }
   ],
   "provider" : "Netassist Limited",
   "provider_id" : "netassist-limited",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

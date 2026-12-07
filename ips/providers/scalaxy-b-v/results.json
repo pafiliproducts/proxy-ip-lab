@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "IST",
-      "delay_ms" : 281.7,
-      "down_mbps" : 13.31,
+      "delay_ms" : 216.6,
+      "down_mbps" : 10.92,
       "edge" : false,
       "grade" : "A-",
       "ip" : "38.180.113.155",
       "isp" : "Scalaxy B.V.",
-      "jitter_ms" : 64.3,
+      "jitter_ms" : 9.4,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "Scalaxy B.V.",
       "region" : "TR",
-      "score" : 77.5,
+      "score" : 82.8,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:39:21Z",
-      "up_mbps" : 13.6
+      "tested_at" : "2026-12-07T14:36:26Z",
+      "up_mbps" : 11.74
     }
   ],
   "provider" : "Scalaxy B.V.",
   "provider_id" : "scalaxy-b-v",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

@@ -3,40 +3,40 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 401.3,
-      "down_mbps" : 6.37,
+      "delay_ms" : 382.1,
+      "down_mbps" : 2.14,
       "edge" : false,
       "grade" : "B+",
       "ip" : "93.115.25.111",
       "isp" : "UAB Cherry Servers",
-      "jitter_ms" : 25.6,
+      "jitter_ms" : 11.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "UAB Cherry Servers",
       "region" : "LT",
-      "score" : 72.7,
-      "stability" : 0.2,
-      "tested_at" : "2026-12-07T13:53:21Z",
-      "up_mbps" : 5.45
+      "score" : 69.7,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:41Z",
+      "up_mbps" : 3.38
     },
     {
       "asn" : "",
       "colo" : "RIX",
-      "delay_ms" : 407.5,
-      "down_mbps" : 6.89,
+      "delay_ms" : 471.6,
+      "down_mbps" : 5.78,
       "edge" : false,
       "grade" : "B+",
       "ip" : "5.199.173.195",
       "isp" : "UAB Cherry Servers",
-      "jitter_ms" : 37.1,
+      "jitter_ms" : 38.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "UAB Cherry Servers",
       "region" : "LT",
-      "score" : 72.3,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T13:53:20Z",
-      "up_mbps" : 6.53
+      "score" : 69.6,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:45Z",
+      "up_mbps" : 6.16
     },
     {
       "asn" : "",
@@ -60,5 +60,5 @@
   ],
   "provider" : "UAB Cherry Servers",
   "provider_id" : "uab-cherry-servers",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

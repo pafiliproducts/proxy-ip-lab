@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 357.3,
-      "down_mbps" : 3.61,
+      "delay_ms" : 349.9,
+      "down_mbps" : 8.08,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "A-",
       "ip" : "45.59.170.20",
       "isp" : "ExtraVM LLC",
-      "jitter_ms" : 33.2,
+      "jitter_ms" : 15.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "ExtraVM LLC",
       "region" : "NL",
-      "score" : 71.9,
+      "score" : 76.3,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:20:27Z",
-      "up_mbps" : 7.47
+      "tested_at" : "2026-12-07T14:36:49Z",
+      "up_mbps" : 6.94
     }
   ],
   "provider" : "ExtraVM LLC",
   "provider_id" : "extravm-llc",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

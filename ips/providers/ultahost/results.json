@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "MAD",
-      "delay_ms" : 395.2,
-      "down_mbps" : 6.43,
+      "delay_ms" : 409.7,
+      "down_mbps" : 7.09,
       "edge" : false,
       "grade" : "B+",
       "ip" : "154.62.226.66",
       "isp" : "UltaHost",
-      "jitter_ms" : 34.3,
+      "jitter_ms" : 36.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "UltaHost",
       "region" : "ES",
-      "score" : 72,
+      "score" : 71.9,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:19:39Z",
-      "up_mbps" : 5.21
+      "tested_at" : "2026-12-07T14:36:47Z",
+      "up_mbps" : 5.45
     }
   ],
   "provider" : "UltaHost",
   "provider_id" : "ultahost",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

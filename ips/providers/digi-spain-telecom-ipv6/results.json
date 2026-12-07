@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "MAD",
-      "delay_ms" : 451.8,
-      "down_mbps" : 6.4,
+      "delay_ms" : 518.3,
+      "down_mbps" : 4.63,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "79.112.138.33",
       "isp" : "DIGI Spain Telecom IPv6",
-      "jitter_ms" : 12.6,
+      "jitter_ms" : 59.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "DIGI Spain Telecom IPv6",
       "region" : "ES",
-      "score" : 72.2,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:19:38Z",
-      "up_mbps" : 4.91
+      "score" : 65.1,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:45Z",
+      "up_mbps" : 4.62
     }
   ],
   "provider" : "DIGI Spain Telecom IPv6",
   "provider_id" : "digi-spain-telecom-ipv6",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

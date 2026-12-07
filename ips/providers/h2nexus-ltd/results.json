@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 350.5,
-      "down_mbps" : 6.27,
+      "delay_ms" : 360.1,
+      "down_mbps" : 1.07,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "177.1.195.86",
       "isp" : "H2NEXUS LTD",
-      "jitter_ms" : 39.3,
+      "jitter_ms" : 106.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "H2NEXUS LTD",
       "region" : "DE",
-      "score" : 73.6,
+      "score" : 62.5,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:15:02Z",
-      "up_mbps" : 7.49
+      "tested_at" : "2026-12-07T15:16:19Z",
+      "up_mbps" : 7.47
     }
   ],
   "provider" : "H2NEXUS LTD",
   "provider_id" : "h2nexus-ltd",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

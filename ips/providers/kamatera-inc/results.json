@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 320.9,
-      "down_mbps" : 6.19,
+      "delay_ms" : 363.1,
+      "down_mbps" : 9,
       "edge" : false,
       "grade" : "B+",
       "ip" : "113.30.191.181",
       "isp" : "Kamatera Inc",
-      "jitter_ms" : 20.7,
+      "jitter_ms" : 46.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Kamatera Inc",
       "region" : "DE",
-      "score" : 73.2,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T13:15:10Z",
-      "up_mbps" : 2
+      "score" : 72.9,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T15:16:17Z",
+      "up_mbps" : 4.83
     }
   ],
   "provider" : "Kamatera Inc",
   "provider_id" : "kamatera-inc",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

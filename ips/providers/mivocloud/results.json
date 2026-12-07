@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "OTP",
-      "delay_ms" : 363.9,
-      "down_mbps" : 8.03,
+      "delay_ms" : 3381.1,
+      "down_mbps" : 8.57,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "5.181.156.158",
       "isp" : "MivoCloud",
-      "jitter_ms" : 16,
+      "jitter_ms" : 4570.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "MivoCloud",
       "region" : "MD",
-      "score" : 75.7,
+      "score" : 40,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:08:15Z",
-      "up_mbps" : 6.22
+      "tested_at" : "2026-12-07T14:36:26Z",
+      "up_mbps" : 6.85
     }
   ],
   "provider" : "MivoCloud",
   "provider_id" : "mivocloud",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

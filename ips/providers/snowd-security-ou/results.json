@@ -2,6 +2,25 @@
   "entries" : [
     {
       "asn" : "",
+      "colo" : "WAW",
+      "delay_ms" : 459.1,
+      "down_mbps" : 7.06,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "78.17.159.204",
+      "isp" : "Snowd Security OU",
+      "jitter_ms" : 16,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Snowd Security OU",
+      "region" : "PL",
+      "score" : 72.3,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T15:35:31Z",
+      "up_mbps" : 5.71
+    },
+    {
+      "asn" : "",
       "colo" : "MAD",
       "delay_ms" : 430.4,
       "down_mbps" : 4.1,
@@ -41,5 +60,5 @@
   ],
   "provider" : "Snowd Security OU",
   "provider_id" : "snowd-security-ou",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

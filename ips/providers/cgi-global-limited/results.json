@@ -3,25 +3,6 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 429.3,
-      "down_mbps" : 4.76,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "31.56.177.194",
-      "isp" : "CGI GLOBAL LIMITED",
-      "jitter_ms" : 5.2,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "CGI GLOBAL LIMITED",
-      "region" : "LV",
-      "score" : 72.5,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T14:01:56Z",
-      "up_mbps" : 5.3
-    },
-    {
-      "asn" : "",
-      "colo" : "ARN",
       "delay_ms" : 463.3,
       "down_mbps" : 6.48,
       "edge" : false,
@@ -37,9 +18,28 @@
       "stability" : 1,
       "tested_at" : "2026-12-07T14:01:51Z",
       "up_mbps" : 5.43
+    },
+    {
+      "asn" : "",
+      "colo" : "ARN",
+      "delay_ms" : 487.2,
+      "down_mbps" : 2.1,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "31.56.177.194",
+      "isp" : "CGI GLOBAL LIMITED",
+      "jitter_ms" : 27.2,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "CGI GLOBAL LIMITED",
+      "region" : "LV",
+      "score" : 66.2,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:43Z",
+      "up_mbps" : 4.78
     }
   ],
   "provider" : "CGI GLOBAL LIMITED",
   "provider_id" : "cgi-global-limited",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

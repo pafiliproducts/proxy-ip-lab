@@ -3,43 +3,43 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 382.6,
-      "down_mbps" : 6.11,
+      "delay_ms" : 355.8,
+      "down_mbps" : 4.5,
       "edge" : false,
       "grade" : "B+",
       "ip" : "168.222.77.113",
       "isp" : "FDCservers.net",
-      "jitter_ms" : 24.2,
+      "jitter_ms" : 57.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "FDCservers.net",
       "region" : "NL",
-      "score" : 73.7,
+      "score" : 70.8,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:20:30Z",
-      "up_mbps" : 7.22
+      "tested_at" : "2026-12-07T14:36:34Z",
+      "up_mbps" : 7.61
     },
     {
       "asn" : "",
       "colo" : "LHR",
-      "delay_ms" : 393.3,
-      "down_mbps" : 6.4,
+      "delay_ms" : 417.5,
+      "down_mbps" : 2.1,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "168.222.13.65",
       "isp" : "FDCservers.net",
-      "jitter_ms" : 41.1,
+      "jitter_ms" : 88.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "FDCservers.net",
       "region" : "GB",
-      "score" : 71.4,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T13:25:52Z",
-      "up_mbps" : 5.08
+      "score" : 64,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:55Z",
+      "up_mbps" : 6.57
     }
   ],
   "provider" : "FDCservers.net",
   "provider_id" : "fdcservers-net",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

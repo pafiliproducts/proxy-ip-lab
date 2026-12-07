@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 414.3,
+      "down_mbps" : 5.58,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "144.31.0.134",
+      "isp" : "H2.NEXUS Warsaw Network",
+      "jitter_ms" : 7.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "H2.NEXUS Warsaw Network",
+      "region" : "PL",
+      "score" : 73.3,
+      "stability" : 0.2,
+      "tested_at" : "2026-12-07T15:35:17Z",
+      "up_mbps" : 5.45
+    }
+  ],
+  "provider" : "H2.NEXUS Warsaw Network",
+  "provider_id" : "h2-nexus-warsaw-network",
+  "updated" : "2026-12-07T15:49:30Z"
+}

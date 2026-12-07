@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "IST",
-      "delay_ms" : 345.8,
-      "down_mbps" : 7.93,
+      "delay_ms" : 335.7,
+      "down_mbps" : 7.78,
       "edge" : false,
       "grade" : "B+",
       "ip" : "203.202.232.154",
       "isp" : "IPv4Center.com Partition - Order #5",
-      "jitter_ms" : 30.9,
+      "jitter_ms" : 24.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "IPv4Center.com Partition - Order #5",
       "region" : "TR",
-      "score" : 74.5,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T13:39:29Z",
-      "up_mbps" : 5.75
+      "score" : 74.4,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:30Z",
+      "up_mbps" : 3.35
     }
   ],
   "provider" : "IPv4Center.com Partition - Order #5",
   "provider_id" : "ipv4center-com-partition-order-5",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

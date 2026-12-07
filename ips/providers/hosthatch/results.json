@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 354.6,
-      "down_mbps" : 6.98,
+      "delay_ms" : 360.3,
+      "down_mbps" : 5.07,
       "edge" : false,
       "grade" : "B+",
       "ip" : "85.155.190.254",
       "isp" : "HostHatch",
-      "jitter_ms" : 28.8,
+      "jitter_ms" : 16.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "HostHatch",
       "region" : "NL",
-      "score" : 73.8,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T13:20:57Z",
-      "up_mbps" : 4.71
+      "score" : 73.9,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:33Z",
+      "up_mbps" : 6.12
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "HostHatch",
   "provider_id" : "hosthatch",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

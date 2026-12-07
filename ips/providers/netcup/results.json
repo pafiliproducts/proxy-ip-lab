@@ -2,22 +2,22 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "HAM",
-      "delay_ms" : 414.2,
-      "down_mbps" : 3.87,
+      "colo" : "FRA",
+      "delay_ms" : 449.5,
+      "down_mbps" : 3.31,
       "edge" : false,
       "grade" : "B+",
       "ip" : "94.16.114.184",
       "isp" : "netcup GmbH",
-      "jitter_ms" : 34.1,
+      "jitter_ms" : 29.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Netcup",
       "region" : "DE",
-      "score" : 70.2,
+      "score" : 69,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:15:48Z",
-      "up_mbps" : 6.55
+      "tested_at" : "2026-12-07T15:16:20Z",
+      "up_mbps" : 6.23
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "Netcup",
   "provider_id" : "netcup",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

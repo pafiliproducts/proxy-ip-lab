@@ -5,40 +5,21 @@
     {
       "asn" : "",
       "colo" : "MXP",
-      "delay_ms" : 452.5,
-      "down_mbps" : 5.39,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "80.211.24.32",
-      "isp" : "Aruba S.p.A.",
-      "jitter_ms" : 18.3,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "Aruba S.p.A.",
-      "region" : "IT",
-      "score" : 71.5,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:16:40Z",
-      "up_mbps" : 5.82
-    },
-    {
-      "asn" : "",
-      "colo" : "MXP",
-      "delay_ms" : 435.4,
-      "down_mbps" : 6.79,
+      "delay_ms" : 413.1,
+      "down_mbps" : 7.18,
       "edge" : false,
       "grade" : "B+",
       "ip" : "31.14.140.155",
       "isp" : "Aruba S.p.A. - Cloud Services IT1",
-      "jitter_ms" : 36.6,
+      "jitter_ms" : 24.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Aruba S.p.A. - Cloud Services IT1",
       "region" : "IT",
-      "score" : 71.4,
+      "score" : 73,
       "stability" : 0,
-      "tested_at" : "2026-12-07T14:17:08Z",
-      "up_mbps" : 6.1
+      "tested_at" : "2026-12-07T14:36:53Z",
+      "up_mbps" : 5.87
     },
     {
       "asn" : "",
@@ -119,6 +100,25 @@
     {
       "asn" : "",
       "colo" : "MXP",
+      "delay_ms" : 444.1,
+      "down_mbps" : 1.12,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "80.211.24.32",
+      "isp" : "Aruba S.p.A.",
+      "jitter_ms" : 47.4,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Aruba S.p.A.",
+      "region" : "IT",
+      "score" : 64.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:36:52Z",
+      "up_mbps" : 5.89
+    },
+    {
+      "asn" : "",
+      "colo" : "MXP",
       "delay_ms" : 501.9,
       "down_mbps" : 7.02,
       "edge" : false,
@@ -177,5 +177,5 @@
   "operators" : [
     "tci"
   ],
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

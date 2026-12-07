@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "CDG",
-      "delay_ms" : 375.5,
-      "down_mbps" : 7.47,
+      "delay_ms" : 355.8,
+      "down_mbps" : 5.99,
       "edge" : false,
       "grade" : "B+",
       "ip" : "185.234.100.41",
       "isp" : "Jogcorp SAS",
-      "jitter_ms" : 32.8,
+      "jitter_ms" : 17.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Jogcorp SAS",
       "region" : "FR",
-      "score" : 73.7,
+      "score" : 74.7,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:33:20Z",
-      "up_mbps" : 6.57
+      "tested_at" : "2026-12-07T14:36:34Z",
+      "up_mbps" : 6.66
     }
   ],
   "provider" : "Jogcorp SAS",
   "provider_id" : "jogcorp-sas",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

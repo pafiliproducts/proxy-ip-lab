@@ -3,25 +3,6 @@
     {
       "asn" : "",
       "colo" : "MAD",
-      "delay_ms" : 462.2,
-      "down_mbps" : 5.07,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "185.223.82.224",
-      "isp" : "HUIZE LTD",
-      "jitter_ms" : 11.5,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "HUIZE LTD",
-      "region" : "ES",
-      "score" : 71.1,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:19:32Z",
-      "up_mbps" : 4.83
-    },
-    {
-      "asn" : "",
-      "colo" : "MAD",
       "delay_ms" : 434.8,
       "down_mbps" : 5,
       "edge" : false,
@@ -117,6 +98,25 @@
     {
       "asn" : "",
       "colo" : "MAD",
+      "delay_ms" : 573.8,
+      "down_mbps" : 4.5,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "185.223.82.224",
+      "isp" : "HUIZE LTD",
+      "jitter_ms" : 238,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "HUIZE LTD",
+      "region" : "ES",
+      "score" : 51.2,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:58Z",
+      "up_mbps" : 5.3
+    },
+    {
+      "asn" : "",
+      "colo" : "MAD",
       "delay_ms" : 626,
       "down_mbps" : 6.67,
       "edge" : false,
@@ -136,5 +136,5 @@
   ],
   "provider" : "HUIZE LTD",
   "provider_id" : "huize-ltd",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

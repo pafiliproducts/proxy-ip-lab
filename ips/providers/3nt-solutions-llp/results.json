@@ -3,25 +3,6 @@
     {
       "asn" : "",
       "colo" : "TLL",
-      "delay_ms" : 445.3,
-      "down_mbps" : 6.91,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "38.180.216.120",
-      "isp" : "3NT SOLUTIONS LLP",
-      "jitter_ms" : 11.8,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "3NT SOLUTIONS LLP",
-      "region" : "EE",
-      "score" : 73.1,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:04:58Z",
-      "up_mbps" : 5.8
-    },
-    {
-      "asn" : "",
-      "colo" : "TLL",
       "delay_ms" : 451.9,
       "down_mbps" : 5.28,
       "edge" : false,
@@ -59,6 +40,25 @@
     },
     {
       "asn" : "",
+      "colo" : "TLL",
+      "delay_ms" : 483,
+      "down_mbps" : 6.3,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "38.180.216.120",
+      "isp" : "3NT SOLUTIONS LLP",
+      "jitter_ms" : 90.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "3NT SOLUTIONS LLP",
+      "region" : "EE",
+      "score" : 64.7,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:36:39Z",
+      "up_mbps" : 4.95
+    },
+    {
+      "asn" : "",
       "colo" : "AKX",
       "delay_ms" : 794.5,
       "down_mbps" : 3.38,
@@ -79,5 +79,5 @@
   ],
   "provider" : "3NT SOLUTIONS LLP",
   "provider_id" : "3nt-solutions-llp",
-  "updated" : "2026-12-07T14:30:24Z"
+  "updated" : "2026-12-07T15:49:30Z"
 }

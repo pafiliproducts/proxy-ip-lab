@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "YYZ",
+      "delay_ms" : 1806.5,
+      "down_mbps" : 6.36,
+      "edge" : false,
+      "grade" : "C",
+      "ip" : "167.160.188.156",
+      "isp" : "HostPapa",
+      "jitter_ms" : 1671.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "HostPapa",
+      "region" : "CA",
+      "score" : 37.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T15:18:00Z",
+      "up_mbps" : 3.48
+    }
+  ],
+  "provider" : "HostPapa",
+  "provider_id" : "hostpapa",
+  "updated" : "2026-12-07T15:49:30Z"
+}
