@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "SJC",
+      "delay_ms" : 775.1,
+      "down_mbps" : 1.77,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "193.17.180.112",
+      "isp" : "Huize Holdings LLC",
+      "jitter_ms" : 18.4,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Huize Holdings LLC",
+      "region" : "US",
+      "score" : 55.3,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T13:10:30Z",
+      "up_mbps" : 0.53
+    }
+  ],
+  "provider" : "Huize Holdings LLC",
+  "provider_id" : "huize-holdings-llc",
+  "updated" : "2026-12-07T14:30:24Z"
+}

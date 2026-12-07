@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "CDG",
+      "delay_ms" : 371.6,
+      "down_mbps" : 6.8,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "80.71.229.235",
+      "isp" : "IPHOSTER OU",
+      "jitter_ms" : 19.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "IPHOSTER OU",
+      "region" : "FR",
+      "score" : 74.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:33:35Z",
+      "up_mbps" : 6.1
+    }
+  ],
+  "provider" : "IPHOSTER OU",
+  "provider_id" : "iphoster-ou",
+  "updated" : "2026-12-07T14:30:24Z"
+}

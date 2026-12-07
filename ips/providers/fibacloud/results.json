@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "IST",
+      "delay_ms" : 340.7,
+      "down_mbps" : 6.51,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "155.103.69.91",
+      "isp" : "FibaCloud",
+      "jitter_ms" : 16.7,
+      "loss_pct" : 0,
+      "port" : 8443,
+      "provider" : "FibaCloud",
+      "region" : "TR",
+      "score" : 75.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:38:50Z",
+      "up_mbps" : 6.35
+    },
+    {
+      "asn" : "",
+      "colo" : "SOF",
+      "delay_ms" : 395.3,
+      "down_mbps" : 7.79,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "155.103.70.240",
+      "isp" : "FibaCloud",
+      "jitter_ms" : 97.5,
+      "loss_pct" : 0,
+      "port" : 2083,
+      "provider" : "FibaCloud",
+      "region" : "TR",
+      "score" : 68.3,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:38:53Z",
+      "up_mbps" : 6.5
+    }
+  ],
+  "provider" : "FibaCloud",
+  "provider_id" : "fibacloud",
+  "updated" : "2026-12-07T14:30:24Z"
+}

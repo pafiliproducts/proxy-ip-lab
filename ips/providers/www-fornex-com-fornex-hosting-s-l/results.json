@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "BCN",
+      "delay_ms" : 418.6,
+      "down_mbps" : 5.03,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "194.154.28.227",
+      "isp" : "www.fornex.com, Fornex Hosting S.L.",
+      "jitter_ms" : 41.8,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "www.fornex.com, Fornex Hosting S.L.",
+      "region" : "ES",
+      "score" : 69.9,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:19:32Z",
+      "up_mbps" : 5.26
+    }
+  ],
+  "provider" : "www.fornex.com, Fornex Hosting S.L.",
+  "provider_id" : "www-fornex-com-fornex-hosting-s-l",
+  "updated" : "2026-12-07T14:30:24Z"
+}

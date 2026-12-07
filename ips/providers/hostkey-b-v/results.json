@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "MXP",
+      "delay_ms" : 415.7,
+      "down_mbps" : 6.74,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "82.38.67.76",
+      "isp" : "HOSTKEY B.V.",
+      "jitter_ms" : 79.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "HOSTKEY B.V.",
+      "region" : "IT",
+      "score" : 68.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:17:00Z",
+      "up_mbps" : 6.52
+    },
+    {
+      "asn" : "",
+      "colo" : "VIE",
+      "delay_ms" : 509.7,
+      "down_mbps" : 5.72,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "82.26.136.195",
+      "isp" : "Hostkey B.V.",
+      "jitter_ms" : 45.1,
+      "loss_pct" : 0,
+      "port" : 8443,
+      "provider" : "Hostkey B.V.",
+      "region" : "TR",
+      "score" : 68,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:39:26Z",
+      "up_mbps" : 6.41
+    }
+  ],
+  "provider" : "HOSTKEY B.V.",
+  "provider_id" : "hostkey-b-v",
+  "updated" : "2026-12-07T14:30:24Z"
+}

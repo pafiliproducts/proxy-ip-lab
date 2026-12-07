@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "SOF",
+      "delay_ms" : 704.3,
+      "down_mbps" : 6.87,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "185.203.116.174",
+      "isp" : "Redcluster LTD",
+      "jitter_ms" : 49.4,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Redcluster LTD",
+      "region" : "BG",
+      "score" : 63,
+      "stability" : 0.2,
+      "tested_at" : "2026-12-07T14:22:40Z",
+      "up_mbps" : 5.73
+    }
+  ],
+  "provider" : "Redcluster LTD",
+  "provider_id" : "redcluster-ltd",
+  "updated" : "2026-12-07T14:30:24Z"
+}

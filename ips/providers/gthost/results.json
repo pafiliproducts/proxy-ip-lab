@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "MAD",
+      "delay_ms" : 407.9,
+      "down_mbps" : 5.31,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "66.163.118.177",
+      "isp" : "GTHost",
+      "jitter_ms" : 44.3,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "GTHost",
+      "region" : "ES",
+      "score" : 70.2,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:19:34Z",
+      "up_mbps" : 5.46
+    },
+    {
+      "asn" : "",
+      "colo" : "MAD",
+      "delay_ms" : 443.9,
+      "down_mbps" : 6.53,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "66.163.118.13",
+      "isp" : "GTHost",
+      "jitter_ms" : 66.4,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "GTHost",
+      "region" : "ES",
+      "score" : 68.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:19:39Z",
+      "up_mbps" : 5.65
+    }
+  ],
+  "provider" : "GTHost",
+  "provider_id" : "gthost",
+  "updated" : "2026-12-07T14:30:24Z"
+}

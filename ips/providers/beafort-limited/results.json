@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "WAW",
+      "delay_ms" : 858.6,
+      "down_mbps" : 3.88,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "5.180.20.134",
+      "isp" : "BEAFORT LIMITED",
+      "jitter_ms" : 33.5,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "BEAFORT LIMITED",
+      "region" : "KZ",
+      "score" : 57.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:11:56Z",
+      "up_mbps" : 3.59
+    }
+  ],
+  "provider" : "BEAFORT LIMITED",
+  "provider_id" : "beafort-limited",
+  "updated" : "2026-12-07T14:30:24Z"
+}

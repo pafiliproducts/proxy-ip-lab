@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 383.2,
+      "down_mbps" : 5.93,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "193.23.202.39",
+      "isp" : "SERV.HOST GROUP LTD",
+      "jitter_ms" : 54.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "SERV.HOST GROUP LTD",
+      "region" : "NL",
+      "score" : 71.1,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T13:20:27Z",
+      "up_mbps" : 6.97
+    },
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 354.1,
+      "down_mbps" : 5.14,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "31.76.68.8",
+      "isp" : "SERV.HOST GROUP LTD",
+      "jitter_ms" : 67.9,
+      "loss_pct" : 0,
+      "port" : 8443,
+      "provider" : "SERV.HOST GROUP LTD",
+      "region" : "FR",
+      "score" : 70.6,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:34:09Z",
+      "up_mbps" : 7.86
+    }
+  ],
+  "provider" : "SERV.HOST GROUP LTD",
+  "provider_id" : "serv-host-group-ltd",
+  "updated" : "2026-12-07T14:30:24Z"
+}

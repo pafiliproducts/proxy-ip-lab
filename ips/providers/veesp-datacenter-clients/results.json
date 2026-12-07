@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "RIX",
+      "delay_ms" : 1269.5,
+      "down_mbps" : 8.17,
+      "edge" : false,
+      "grade" : "C",
+      "ip" : "185.145.245.51",
+      "isp" : "VEESP datacenter clients",
+      "jitter_ms" : 1316.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "VEESP datacenter clients",
+      "region" : "LV",
+      "score" : 38.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:02:34Z",
+      "up_mbps" : 3.65
+    }
+  ],
+  "provider" : "VEESP datacenter clients",
+  "provider_id" : "veesp-datacenter-clients",
+  "updated" : "2026-12-07T14:30:24Z"
+}

@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "WAW",
+      "delay_ms" : 378.4,
+      "down_mbps" : 5.68,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "95.164.93.114",
+      "isp" : "Netassist Limited",
+      "jitter_ms" : 13.7,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Netassist Limited",
+      "region" : "DE",
+      "score" : 74,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:15:40Z",
+      "up_mbps" : 5.85
+    }
+  ],
+  "provider" : "Netassist Limited",
+  "provider_id" : "netassist-limited",
+  "updated" : "2026-12-07T14:30:24Z"
+}

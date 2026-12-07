@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "AKX",
+      "delay_ms" : 678.1,
+      "down_mbps" : 4.16,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "109.248.18.77",
+      "isp" : "LLP Internet Company First Page",
+      "jitter_ms" : 48.5,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "LLP Internet Company First Page",
+      "region" : "KZ",
+      "score" : 61,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:12:02Z",
+      "up_mbps" : 3.35
+    },
+    {
+      "asn" : "",
+      "colo" : "AKX",
+      "delay_ms" : 789.4,
+      "down_mbps" : 5.02,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "109.248.18.169",
+      "isp" : "LLP Internet Company First Page",
+      "jitter_ms" : 128.7,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "LLP Internet Company First Page",
+      "region" : "KZ",
+      "score" : 52.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:12:03Z",
+      "up_mbps" : 3.98
+    }
+  ],
+  "provider" : "LLP Internet Company First Page",
+  "provider_id" : "llp-internet-company-first-page",
+  "updated" : "2026-12-07T14:30:24Z"
+}

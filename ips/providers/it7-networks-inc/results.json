@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "LAX",
+      "delay_ms" : 782.3,
+      "down_mbps" : 3.17,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "144.168.61.162",
+      "isp" : "IT7 Networks Inc",
+      "jitter_ms" : 86.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "IT7 Networks Inc",
+      "region" : "US",
+      "score" : 53.7,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:10:31Z",
+      "up_mbps" : 3.02
+    }
+  ],
+  "provider" : "IT7 Networks Inc",
+  "provider_id" : "it7-networks-inc",
+  "updated" : "2026-12-07T14:30:24Z"
+}

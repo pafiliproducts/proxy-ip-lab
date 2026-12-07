@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 354.2,
+      "down_mbps" : 7.91,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "31.172.77.245",
+      "isp" : "Fornex Hosting S.L.",
+      "jitter_ms" : 49.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Fornex Hosting S.L.",
+      "region" : "DE",
+      "score" : 73.3,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T13:15:18Z",
+      "up_mbps" : 7.23
+    },
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 339.1,
+      "down_mbps" : 6,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "130.17.10.196",
+      "isp" : "Fornex Hosting S.L.",
+      "jitter_ms" : 48.3,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Fornex Hosting S.L.",
+      "region" : "DE",
+      "score" : 72.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:15:15Z",
+      "up_mbps" : 6.63
+    }
+  ],
+  "provider" : "Fornex Hosting S.L.",
+  "provider_id" : "fornex-hosting-s-l",
+  "updated" : "2026-12-07T14:30:24Z"
+}

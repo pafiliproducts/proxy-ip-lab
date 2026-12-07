@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "LAX",
+      "delay_ms" : 787.7,
+      "down_mbps" : 3.34,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "144.225.130.144",
+      "isp" : "CNServer LLC",
+      "jitter_ms" : 25.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "CNServer LLC",
+      "region" : "US",
+      "score" : 56.3,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:10:02Z",
+      "up_mbps" : 0.53
+    },
+    {
+      "asn" : "",
+      "colo" : "MCI",
+      "delay_ms" : 677.8,
+      "down_mbps" : 1.11,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "158.94.173.107",
+      "isp" : "CNServer LLC",
+      "jitter_ms" : 67.5,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "CNServer LLC",
+      "region" : "US",
+      "score" : 55.6,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:10:30Z",
+      "up_mbps" : 3.37
+    }
+  ],
+  "provider" : "CNServer LLC",
+  "provider_id" : "cnserver-llc",
+  "updated" : "2026-12-07T14:30:24Z"
+}

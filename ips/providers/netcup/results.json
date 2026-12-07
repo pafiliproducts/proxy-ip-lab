@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "HAM",
+      "delay_ms" : 414.2,
+      "down_mbps" : 3.87,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "94.16.114.184",
+      "isp" : "netcup GmbH",
+      "jitter_ms" : 34.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Netcup",
+      "region" : "DE",
+      "score" : 70.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:15:48Z",
+      "up_mbps" : 6.55
+    },
+    {
+      "asn" : "",
+      "colo" : "IAD",
+      "delay_ms" : 691.5,
+      "down_mbps" : 4.04,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "152.53.31.251",
+      "isp" : "netcup GmbH",
+      "jitter_ms" : 109.5,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Netcup",
+      "region" : "US",
+      "score" : 55.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:10:24Z",
+      "up_mbps" : 3.25
+    }
+  ],
+  "provider" : "Netcup",
+  "provider_id" : "netcup",
+  "updated" : "2026-12-07T14:30:24Z"
+}

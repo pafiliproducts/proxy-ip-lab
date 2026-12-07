@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 370.8,
+      "down_mbps" : 6.33,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "109.120.179.99",
+      "isp" : "AEZA GROUP LLC",
+      "jitter_ms" : 65.2,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "AEZA GROUP LLC",
+      "region" : "FR",
+      "score" : 70.7,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:33:27Z",
+      "up_mbps" : 6.7
+    },
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 486.4,
+      "down_mbps" : 5.82,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "138.124.109.32",
+      "isp" : "AEZA GROUP LLC",
+      "jitter_ms" : 64.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "AEZA GROUP LLC",
+      "region" : "NL",
+      "score" : 62.7,
+      "stability" : 1,
+      "tested_at" : "2026-11-25T19:36:48Z",
+      "up_mbps" : 0.33
+    }
+  ],
+  "provider" : "AEZA GROUP LLC",
+  "provider_id" : "aeza-group-llc",
+  "updated" : "2026-12-07T14:30:24Z"
+}

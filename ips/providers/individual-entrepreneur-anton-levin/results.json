@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "AMS",
+      "delay_ms" : 359.4,
+      "down_mbps" : 8.32,
+      "edge" : false,
+      "grade" : "A-",
+      "ip" : "130.12.46.197",
+      "isp" : "Individual Entrepreneur Anton Levin",
+      "jitter_ms" : 10.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Individual Entrepreneur Anton Levin",
+      "region" : "NL",
+      "score" : 76.3,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:20:46Z",
+      "up_mbps" : 6.25
+    },
+    {
+      "asn" : "",
+      "colo" : "AMS",
+      "delay_ms" : 497.9,
+      "down_mbps" : 2.43,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "130.12.46.23",
+      "isp" : "Individual Entrepreneur Anton Levin",
+      "jitter_ms" : 245.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Individual Entrepreneur Anton Levin",
+      "region" : "NL",
+      "score" : 52.6,
+      "stability" : 1,
+      "tested_at" : "2026-11-25T19:10:05Z",
+      "up_mbps" : 6.01
+    }
+  ],
+  "provider" : "Individual Entrepreneur Anton Levin",
+  "provider_id" : "individual-entrepreneur-anton-levin",
+  "updated" : "2026-12-07T14:30:24Z"
+}

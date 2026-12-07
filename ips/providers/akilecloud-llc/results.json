@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "PHX",
+      "delay_ms" : 778.2,
+      "down_mbps" : 3.06,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "45.202.240.234",
+      "isp" : "AkileCloud LLC",
+      "jitter_ms" : 31.4,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "AkileCloud LLC",
+      "region" : "US",
+      "score" : 56.9,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:10:39Z",
+      "up_mbps" : 1.39
+    },
+    {
+      "asn" : "",
+      "colo" : "PHX",
+      "delay_ms" : 914.3,
+      "down_mbps" : 2.43,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "45.202.241.185",
+      "isp" : "AkileCloud LLC",
+      "jitter_ms" : 38.8,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "AkileCloud LLC",
+      "region" : "US",
+      "score" : 53.2,
+      "stability" : 1,
+      "tested_at" : "2026-11-25T19:31:10Z",
+      "up_mbps" : 2.69
+    }
+  ],
+  "provider" : "AkileCloud LLC",
+  "provider_id" : "akilecloud-llc",
+  "updated" : "2026-12-07T14:30:24Z"
+}

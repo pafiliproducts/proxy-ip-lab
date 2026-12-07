@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 545,
+      "down_mbps" : 7.69,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "212.113.98.154",
+      "isp" : "IT-Garage",
+      "jitter_ms" : 84.3,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "IT-Garage",
+      "region" : "RU",
+      "score" : 63.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:44:31Z",
+      "up_mbps" : 3.76
+    },
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 555,
+      "down_mbps" : 7.68,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "212.113.98.115",
+      "isp" : "IT-Garage",
+      "jitter_ms" : 139.3,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "IT-Garage",
+      "region" : "RU",
+      "score" : 60.1,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:44:51Z",
+      "up_mbps" : 5.23
+    }
+  ],
+  "provider" : "IT-Garage",
+  "provider_id" : "it-garage",
+  "updated" : "2026-12-07T14:30:24Z"
+}

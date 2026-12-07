@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "RIX",
+      "delay_ms" : 423.4,
+      "down_mbps" : 6.87,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "195.123.211.161",
+      "isp" : "GREEN FLOID LLC",
+      "jitter_ms" : 45.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "GREEN FLOID LLC",
+      "region" : "LV",
+      "score" : 70.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:02:38Z",
+      "up_mbps" : 6.33
+    },
+    {
+      "asn" : "",
+      "colo" : "SOF",
+      "delay_ms" : 384.7,
+      "down_mbps" : 2.38,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "185.82.217.170",
+      "isp" : "GREEN FLOID LLC",
+      "jitter_ms" : 113.7,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "GREEN FLOID LLC",
+      "region" : "BG",
+      "score" : 63.4,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:22:40Z",
+      "up_mbps" : 7.09
+    }
+  ],
+  "provider" : "GREEN FLOID LLC",
+  "provider_id" : "green-floid-llc",
+  "updated" : "2026-12-07T14:30:24Z"
+}

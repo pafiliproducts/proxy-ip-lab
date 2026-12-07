@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "TLL",
+      "delay_ms" : 430.1,
+      "down_mbps" : 3.75,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "80.79.123.100",
+      "isp" : "Aktsiaselts WaveCom",
+      "jitter_ms" : 9.8,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Aktsiaselts WaveCom",
+      "region" : "EE",
+      "score" : 71.1,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:05:00Z",
+      "up_mbps" : 5.01
+    },
+    {
+      "asn" : "",
+      "colo" : "TLL",
+      "delay_ms" : 486.9,
+      "down_mbps" : 5.66,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "185.114.116.54",
+      "isp" : "Aktsiaselts WaveCom",
+      "jitter_ms" : 62.8,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Aktsiaselts WaveCom",
+      "region" : "EE",
+      "score" : 66.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:04:56Z",
+      "up_mbps" : 5.33
+    }
+  ],
+  "provider" : "Aktsiaselts WaveCom",
+  "provider_id" : "aktsiaselts-wavecom",
+  "updated" : "2026-12-07T14:30:24Z"
+}

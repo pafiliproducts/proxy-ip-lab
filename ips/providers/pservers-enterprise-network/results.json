@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "ARN",
+      "delay_ms" : 496.9,
+      "down_mbps" : 6.77,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "185.5.249.0",
+      "isp" : "PSERVERS Enterprise Network",
+      "jitter_ms" : 49.2,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "PSERVERS Enterprise Network",
+      "region" : "RU",
+      "score" : 68.3,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:44:49Z",
+      "up_mbps" : 5
+    },
+    {
+      "asn" : "",
+      "colo" : "ARN",
+      "delay_ms" : 579.3,
+      "down_mbps" : 5.97,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "185.105.117.222",
+      "isp" : "PSERVERS Enterprise Network",
+      "jitter_ms" : 110,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "PSERVERS Enterprise Network",
+      "region" : "RU",
+      "score" : 60.3,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T13:44:36Z",
+      "up_mbps" : 4.2
+    }
+  ],
+  "provider" : "PSERVERS Enterprise Network",
+  "provider_id" : "pservers-enterprise-network",
+  "updated" : "2026-12-07T14:30:24Z"
+}

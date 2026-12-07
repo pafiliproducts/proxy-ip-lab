@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "MAD",
+      "delay_ms" : 430.4,
+      "down_mbps" : 4.1,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "78.17.180.84",
+      "isp" : "Snowd Security OU",
+      "jitter_ms" : 41,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Snowd Security OU",
+      "region" : "ES",
+      "score" : 69.1,
+      "stability" : 0,
+      "tested_at" : "2026-12-07T14:19:34Z",
+      "up_mbps" : 5.53
+    },
+    {
+      "asn" : "",
+      "colo" : "MAD",
+      "delay_ms" : 497.4,
+      "down_mbps" : 5.71,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "78.17.180.30",
+      "isp" : "Snowd Security OU",
+      "jitter_ms" : 38.7,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Snowd Security OU",
+      "region" : "ES",
+      "score" : 68.6,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T14:19:36Z",
+      "up_mbps" : 5.53
+    }
+  ],
+  "provider" : "Snowd Security OU",
+  "provider_id" : "snowd-security-ou",
+  "updated" : "2026-12-07T14:30:24Z"
+}

@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "IST",
+      "delay_ms" : 345.8,
+      "down_mbps" : 7.93,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "203.202.232.154",
+      "isp" : "IPv4Center.com Partition - Order #5",
+      "jitter_ms" : 30.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "IPv4Center.com Partition - Order #5",
+      "region" : "TR",
+      "score" : 74.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-07T13:39:29Z",
+      "up_mbps" : 5.75
+    }
+  ],
+  "provider" : "IPv4Center.com Partition - Order #5",
+  "provider_id" : "ipv4center-com-partition-order-5",
+  "updated" : "2026-12-07T14:30:24Z"
+}
