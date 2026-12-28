@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "AMS",
+      "delay_ms" : 422.8,
+      "down_mbps" : 3,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "154.83.186.24",
+      "isp" : "Global Profit LLC",
+      "jitter_ms" : 144.8,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Global Profit LLC",
+      "region" : "NL",
+      "score" : 60,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:25:23Z",
+      "up_mbps" : 6.64
+    }
+  ],
+  "provider" : "Global Profit LLC",
+  "provider_id" : "global-profit-llc",
+  "updated" : "2026-12-28T10:27:51Z"
+}

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 366.3,
-      "down_mbps" : 6.56,
+      "delay_ms" : 2229.7,
+      "down_mbps" : 3.04,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C-",
       "ip" : "45.38.190.39",
       "isp" : "ZENIX VERI MERKEZLERI HIZMETLERI VE LIMITED SIRKETI",
-      "jitter_ms" : 58.1,
+      "jitter_ms" : 1308,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "ZENIX VERI MERKEZLERI HIZMETLERI VE LIMITED SIRKETI",
       "region" : "DE",
-      "score" : 71.2,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T15:16:17Z",
-      "up_mbps" : 5.74
+      "score" : 34.6,
+      "stability" : 0.8,
+      "tested_at" : "2026-12-28T07:23:21Z",
+      "up_mbps" : 2.99
     }
   ],
   "provider" : "ZENIX VERI MERKEZLERI HIZMETLERI VE LIMITED SIRKETI",
   "provider_id" : "zenix-veri-merkezleri-hizmetleri-ve-limited-sirketi",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

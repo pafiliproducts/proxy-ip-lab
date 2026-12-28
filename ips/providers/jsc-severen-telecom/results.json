@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "ARN",
-      "delay_ms" : 840,
-      "down_mbps" : 4.66,
+      "colo" : "NQZ",
+      "delay_ms" : 2373.3,
+      "down_mbps" : 2.73,
       "edge" : false,
-      "grade" : "C+",
+      "grade" : "C",
       "ip" : "78.140.223.131",
       "isp" : "JSC Severen-Telecom",
-      "jitter_ms" : 208.1,
+      "jitter_ms" : 118.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "JSC Severen-Telecom",
       "region" : "KZ",
-      "score" : 44.1,
+      "score" : 40.2,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:12:06Z",
-      "up_mbps" : 4.45
+      "tested_at" : "2026-12-28T07:29:35Z",
+      "up_mbps" : 2.75
     }
   ],
   "provider" : "JSC Severen-Telecom",
   "provider_id" : "jsc-severen-telecom",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

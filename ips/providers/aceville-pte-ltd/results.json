@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "ICN",
-      "delay_ms" : 1236.7,
-      "down_mbps" : 1.11,
+      "delay_ms" : 2187.9,
+      "down_mbps" : 2.98,
       "edge" : false,
-      "grade" : "D",
+      "grade" : "C",
       "ip" : "43.155.208.254",
       "isp" : "ACEVILLE PTE.LTD.",
-      "jitter_ms" : 15.6,
-      "loss_pct" : 33.3,
+      "jitter_ms" : 159.2,
+      "loss_pct" : 0,
       "port" : 443,
       "provider" : "ACEVILLE PTE.LTD.",
       "region" : "KR",
-      "score" : 20.5,
+      "score" : 37.3,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:24:41Z",
-      "up_mbps" : 2.83
+      "tested_at" : "2026-12-28T07:30:01Z",
+      "up_mbps" : 2.54
     }
   ],
   "provider" : "ACEVILLE PTE.LTD.",
   "provider_id" : "aceville-pte-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

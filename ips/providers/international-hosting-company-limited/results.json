@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "FRA",
-      "delay_ms" : 438.4,
-      "down_mbps" : 4.26,
+      "colo" : "MUC",
+      "delay_ms" : 4260.1,
+      "down_mbps" : 3.5,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "80.66.87.38",
       "isp" : "International Hosting Company Limited",
-      "jitter_ms" : 34,
+      "jitter_ms" : 150.7,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "International Hosting Company Limited",
       "region" : "DE",
-      "score" : 69.6,
+      "score" : 38.9,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:16:21Z",
-      "up_mbps" : 5.58
+      "tested_at" : "2026-12-28T07:24:44Z",
+      "up_mbps" : 3.2
     }
   ],
   "provider" : "International Hosting Company Limited",
   "provider_id" : "international-hosting-company-limited",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

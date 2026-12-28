@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "YYZ",
-      "delay_ms" : 1919.6,
-      "down_mbps" : 3.51,
+      "delay_ms" : 1828.4,
+      "down_mbps" : 3.23,
       "edge" : false,
-      "grade" : "C-",
+      "grade" : "C+",
       "ip" : "99.229.67.145",
       "isp" : "Rogers Communications Canada Inc.",
-      "jitter_ms" : 3405,
+      "jitter_ms" : 58.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Rogers Communications Canada Inc.",
       "region" : "CA",
-      "score" : 35.3,
+      "score" : 45.5,
       "stability" : 0,
-      "tested_at" : "2026-12-07T15:18:10Z",
-      "up_mbps" : 3.41
+      "tested_at" : "2026-12-28T07:29:55Z",
+      "up_mbps" : 3.13
     }
   ],
   "provider" : "Rogers Communications Canada Inc.",
   "provider_id" : "rogers-communications-canada-inc",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

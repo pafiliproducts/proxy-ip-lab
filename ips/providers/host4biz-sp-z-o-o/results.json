@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 397.4,
-      "down_mbps" : 2.28,
+      "delay_ms" : 1922.7,
+      "down_mbps" : 2.67,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "185.151.246.220",
       "isp" : "Host4Biz sp. z o.o.",
-      "jitter_ms" : 15.3,
+      "jitter_ms" : 68.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Host4Biz sp. z o.o.",
       "region" : "PL",
-      "score" : 70.2,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T15:35:16Z",
-      "up_mbps" : 5.68
+      "score" : 43.6,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:23:57Z",
+      "up_mbps" : 2.43
     }
   ],
   "provider" : "Host4Biz sp. z o.o.",
   "provider_id" : "host4biz-sp-z-o-o",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

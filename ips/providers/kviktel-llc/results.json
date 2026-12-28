@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 466.6,
-      "down_mbps" : 7.19,
+      "delay_ms" : 1968.6,
+      "down_mbps" : 3.12,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C+",
       "ip" : "45.139.25.72",
       "isp" : "KVIKTEL LLC",
-      "jitter_ms" : 19.1,
+      "jitter_ms" : 65.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "KVIKTEL LLC",
       "region" : "RU",
-      "score" : 71.5,
+      "score" : 44.6,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:44:47Z",
-      "up_mbps" : 4.43
+      "tested_at" : "2026-12-28T07:23:18Z",
+      "up_mbps" : 2.76
     }
   ],
   "provider" : "KVIKTEL LLC",
   "provider_id" : "kviktel-llc",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

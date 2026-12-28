@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 355.4,
-      "down_mbps" : 7.66,
+      "delay_ms" : 1683.6,
+      "down_mbps" : 2.06,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C+",
       "ip" : "13.143.201.238",
       "isp" : "TA Consulting & Services GmbH",
-      "jitter_ms" : 108.3,
+      "jitter_ms" : 22.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "TA Consulting & Services GmbH",
       "region" : "NL",
-      "score" : 68.2,
+      "score" : 46.7,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:36:45Z",
-      "up_mbps" : 6.09
+      "tested_at" : "2026-12-28T07:25:28Z",
+      "up_mbps" : 3
     }
   ],
   "provider" : "TA Consulting & Services GmbH",
   "provider_id" : "ta-consulting-services-gmbh",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

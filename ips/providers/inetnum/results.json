@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "FRA",
-      "delay_ms" : 368.1,
-      "down_mbps" : 7.6,
+      "colo" : "HAM",
+      "delay_ms" : 3034.3,
+      "down_mbps" : 2.96,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C-",
       "ip" : "144.31.180.241",
       "isp" : "inetnum",
-      "jitter_ms" : 78.9,
+      "jitter_ms" : 2857.3,
       "loss_pct" : 0,
       "port" : 2053,
       "provider" : "inetnum",
       "region" : "DE",
-      "score" : 70.4,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T15:16:19Z",
-      "up_mbps" : 6.72
+      "score" : 34.6,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:23:47Z",
+      "up_mbps" : 3.21
     }
   ],
   "provider" : "inetnum",
   "provider_id" : "inetnum",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

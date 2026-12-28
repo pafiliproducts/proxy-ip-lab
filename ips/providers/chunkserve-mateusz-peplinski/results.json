@@ -3,43 +3,43 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 476.2,
-      "down_mbps" : 6.18,
+      "delay_ms" : 1855.6,
+      "down_mbps" : 2.65,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "143.20.97.128",
       "isp" : "Chunkserve Mateusz Peplinski",
-      "jitter_ms" : 36.2,
+      "jitter_ms" : 73.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Chunkserve Mateusz Peplinski",
       "region" : "PL",
-      "score" : 69.8,
+      "score" : 43.5,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:35:23Z",
-      "up_mbps" : 5.58
+      "tested_at" : "2026-12-28T07:24:33Z",
+      "up_mbps" : 2.84
     },
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 858.3,
-      "down_mbps" : 4.38,
+      "delay_ms" : 3053.3,
+      "down_mbps" : 2.95,
       "edge" : false,
-      "grade" : "C",
+      "grade" : "C-",
       "ip" : "143.20.97.109",
       "isp" : "Chunkserve Mateusz Peplinski",
-      "jitter_ms" : 522.6,
+      "jitter_ms" : 1561.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Chunkserve Mateusz Peplinski",
       "region" : "PL",
-      "score" : 42.5,
+      "score" : 34.4,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:35:19Z",
-      "up_mbps" : 5.46
+      "tested_at" : "2026-12-28T07:29:42Z",
+      "up_mbps" : 2.95
     }
   ],
   "provider" : "Chunkserve Mateusz Peplinski",
   "provider_id" : "chunkserve-mateusz-peplinski",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

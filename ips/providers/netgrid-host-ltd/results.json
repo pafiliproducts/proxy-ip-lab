@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "SOF",
-      "delay_ms" : 524.4,
-      "down_mbps" : 1.29,
+      "delay_ms" : 1006,
+      "down_mbps" : 4.41,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C",
       "ip" : "2.27.105.199",
       "isp" : "NetGrid Host LTD",
-      "jitter_ms" : 32.7,
+      "jitter_ms" : 421.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "NetGrid Host LTD",
       "region" : "BG",
-      "score" : 61.4,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:22:36Z",
-      "up_mbps" : 1.56
+      "score" : 40,
+      "stability" : 0.2,
+      "tested_at" : "2026-12-28T10:12:47Z",
+      "up_mbps" : 5.08
     }
   ],
   "provider" : "NetGrid Host LTD",
   "provider_id" : "netgrid-host-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

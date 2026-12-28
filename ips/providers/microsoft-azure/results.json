@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "LHR",
+      "delay_ms" : 343.6,
+      "down_mbps" : 5.08,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "172.166.113.27",
+      "isp" : "Microsoft Limited",
+      "jitter_ms" : 22.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Microsoft Azure",
+      "region" : "GB",
+      "score" : 73.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:25:42Z",
+      "up_mbps" : 5.94
+    },
+    {
+      "asn" : "",
+      "colo" : "LHR",
+      "delay_ms" : 438.9,
+      "down_mbps" : 5.87,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "172.187.200.28",
+      "isp" : "Microsoft Limited",
+      "jitter_ms" : 108.8,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Microsoft Azure",
+      "region" : "GB",
+      "score" : 64.6,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:05:55Z",
+      "up_mbps" : 6.78
+    }
+  ],
+  "provider" : "Microsoft Azure",
+  "provider_id" : "microsoft-azure",
+  "updated" : "2026-12-28T10:27:51Z"
+}

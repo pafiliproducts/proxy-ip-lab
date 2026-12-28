@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 403.4,
-      "down_mbps" : 5.98,
+      "delay_ms" : 1782.1,
+      "down_mbps" : 3.42,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "85.209.231.43",
       "isp" : "Space Hosting",
-      "jitter_ms" : 34.8,
+      "jitter_ms" : 166.7,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Space Hosting",
       "region" : "LT",
-      "score" : 71.7,
+      "score" : 37.5,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:36:38Z",
-      "up_mbps" : 5.75
+      "tested_at" : "2026-12-28T07:23:18Z",
+      "up_mbps" : 3.06
     }
   ],
   "provider" : "Space Hosting",
   "provider_id" : "space-hosting",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

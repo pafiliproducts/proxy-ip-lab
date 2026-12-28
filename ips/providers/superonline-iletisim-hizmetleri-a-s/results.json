@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 414.5,
-      "down_mbps" : 5,
+      "delay_ms" : 385.8,
+      "down_mbps" : 10.71,
       "edge" : false,
       "grade" : "B+",
       "ip" : "84.51.54.101",
       "isp" : "Superonline Iletisim Hizmetleri A.S.",
-      "jitter_ms" : 59.9,
+      "jitter_ms" : 28.5,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "Superonline Iletisim Hizmetleri A.S.",
       "region" : "TR",
-      "score" : 69.4,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T14:36:30Z",
-      "up_mbps" : 8.51
+      "score" : 75.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:25:36Z",
+      "up_mbps" : 8.55
     }
   ],
   "provider" : "Superonline Iletisim Hizmetleri A.S.",
   "provider_id" : "superonline-iletisim-hizmetleri-a-s",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

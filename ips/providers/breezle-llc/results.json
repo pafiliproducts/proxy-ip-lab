@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 476.6,
-      "down_mbps" : 7.57,
+      "delay_ms" : 1773.9,
+      "down_mbps" : 2.93,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C+",
       "ip" : "176.105.253.43",
       "isp" : "BREEZLE LLC",
-      "jitter_ms" : 56.4,
+      "jitter_ms" : 63.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "BREEZLE LLC",
       "region" : "PL",
-      "score" : 68.7,
+      "score" : 44.7,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:35:26Z",
-      "up_mbps" : 5.9
+      "tested_at" : "2026-12-28T07:25:15Z",
+      "up_mbps" : 3.1
     }
   ],
   "provider" : "BREEZLE LLC",
   "provider_id" : "breezle-llc",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

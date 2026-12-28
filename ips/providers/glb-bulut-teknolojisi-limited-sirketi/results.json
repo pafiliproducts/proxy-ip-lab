@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "WAW",
-      "delay_ms" : 1070.5,
-      "down_mbps" : 0.37,
+      "colo" : "NQZ",
+      "delay_ms" : 4963.8,
+      "down_mbps" : 1.31,
       "edge" : false,
       "grade" : "C-",
       "ip" : "45.88.90.13",
       "isp" : "GLB Bulut Teknolojisi Limited Sirketi",
-      "jitter_ms" : 296.3,
+      "jitter_ms" : 2701.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "GLB Bulut Teknolojisi Limited Sirketi",
       "region" : "KZ",
-      "score" : 30.7,
+      "score" : 32,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:11:54Z",
-      "up_mbps" : 1.41
+      "tested_at" : "2026-12-28T07:29:58Z",
+      "up_mbps" : 2.7
     }
   ],
   "provider" : "GLB Bulut Teknolojisi Limited Sirketi",
   "provider_id" : "glb-bulut-teknolojisi-limited-sirketi",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

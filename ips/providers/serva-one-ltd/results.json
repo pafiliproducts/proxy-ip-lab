@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 757.8,
-      "down_mbps" : 6.84,
+      "delay_ms" : 2011.7,
+      "down_mbps" : 2.96,
       "edge" : false,
       "grade" : "C+",
       "ip" : "191.101.184.50",
       "isp" : "SERVA ONE LTD",
-      "jitter_ms" : 503.3,
+      "jitter_ms" : 72.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "SERVA ONE LTD",
       "region" : "PL",
-      "score" : 44.4,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T15:35:16Z",
-      "up_mbps" : 2.75
+      "score" : 44,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:29:31Z",
+      "up_mbps" : 2.88
     }
   ],
   "provider" : "SERVA ONE LTD",
   "provider_id" : "serva-one-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "RIX",
-      "delay_ms" : 430.1,
-      "down_mbps" : 6.66,
+      "colo" : "VNO",
+      "delay_ms" : 1977.7,
+      "down_mbps" : 2.69,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C-",
       "ip" : "188.190.11.52",
       "isp" : "EDIS IPv6 Infrastructure in Latvia",
-      "jitter_ms" : 62.8,
+      "jitter_ms" : 288.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "EDIS IPv6 Infrastructure in Latvia",
       "region" : "LV",
-      "score" : 69.3,
+      "score" : 34.1,
       "stability" : 0,
-      "tested_at" : "2026-12-07T14:01:59Z",
-      "up_mbps" : 6.1
+      "tested_at" : "2026-12-28T07:24:53Z",
+      "up_mbps" : 2.89
     }
   ],
   "provider" : "EDIS IPv6 Infrastructure in Latvia",
   "provider_id" : "edis-ipv6-infrastructure-in-latvia",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

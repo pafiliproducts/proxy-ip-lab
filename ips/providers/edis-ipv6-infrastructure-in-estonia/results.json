@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "RIX",
-      "delay_ms" : 510.8,
-      "down_mbps" : 0.32,
+      "colo" : "FRA",
+      "delay_ms" : 4239.4,
+      "down_mbps" : 3.06,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "C",
       "ip" : "188.214.37.137",
       "isp" : "EDIS IPv6 Infrastructure in Estonia",
-      "jitter_ms" : 58.8,
+      "jitter_ms" : 138.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "EDIS IPv6 Infrastructure in Estonia",
       "region" : "EE",
-      "score" : 55.6,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T14:05:10Z",
-      "up_mbps" : 0.36
+      "score" : 39.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:28:36Z",
+      "up_mbps" : 3.25
     }
   ],
   "provider" : "EDIS IPv6 Infrastructure in Estonia",
   "provider_id" : "edis-ipv6-infrastructure-in-estonia",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

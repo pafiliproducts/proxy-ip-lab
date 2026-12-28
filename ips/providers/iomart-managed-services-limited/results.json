@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "LHR",
+      "delay_ms" : 450.6,
+      "down_mbps" : 2.19,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "109.169.76.23",
+      "isp" : "Iomart Managed Services Limited",
+      "jitter_ms" : 11.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Iomart Managed Services Limited",
+      "region" : "GB",
+      "score" : 69.3,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:25:18Z",
+      "up_mbps" : 6.62
+    }
+  ],
+  "provider" : "Iomart Managed Services Limited",
+  "provider_id" : "iomart-managed-services-limited",
+  "updated" : "2026-12-28T10:27:51Z"
+}

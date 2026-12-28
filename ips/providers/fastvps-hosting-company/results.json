@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "MIA",
+      "delay_ms" : 756.9,
+      "down_mbps" : 3.6,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "205.196.81.159",
+      "isp" : "FASTVPS HOSTING COMPANY",
+      "jitter_ms" : 81.2,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "FASTVPS HOSTING COMPANY",
+      "region" : "US",
+      "score" : 55.3,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T09:46:34Z",
+      "up_mbps" : 2.95
+    }
+  ],
+  "provider" : "FASTVPS HOSTING COMPANY",
+  "provider_id" : "fastvps-hosting-company",
+  "updated" : "2026-12-28T10:27:51Z"
+}

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "SOF",
-      "delay_ms" : 410.3,
-      "down_mbps" : 5.31,
+      "delay_ms" : 1117.3,
+      "down_mbps" : 5.64,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C",
       "ip" : "185.148.146.9",
       "isp" : "Belcloud LTD",
-      "jitter_ms" : 84.6,
+      "jitter_ms" : 1053.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Belcloud LTD",
       "region" : "BG",
-      "score" : 67.2,
+      "score" : 39.2,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:22:38Z",
-      "up_mbps" : 5.59
+      "tested_at" : "2026-12-28T10:12:55Z",
+      "up_mbps" : 5.38
     }
   ],
   "provider" : "Belcloud LTD",
   "provider_id" : "belcloud-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

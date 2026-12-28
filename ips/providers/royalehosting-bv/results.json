@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "AMS",
-      "delay_ms" : 344.6,
-      "down_mbps" : 8.04,
+      "colo" : "HAM",
+      "delay_ms" : 4366,
+      "down_mbps" : 3.36,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "45.140.188.103",
       "isp" : "RoyaleHosting BV",
-      "jitter_ms" : 35.2,
+      "jitter_ms" : 129.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "RoyaleHosting BV",
       "region" : "NL",
-      "score" : 74.3,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T14:36:28Z",
-      "up_mbps" : 5.33
+      "score" : 40.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:22:45Z",
+      "up_mbps" : 3.03
     }
   ],
   "provider" : "RoyaleHosting BV",
   "provider_id" : "royalehosting-bv",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

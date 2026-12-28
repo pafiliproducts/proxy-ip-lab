@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "WAW",
+      "delay_ms" : 450.3,
+      "down_mbps" : 7.93,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "144.31.91.62",
+      "isp" : "HOSTOFF infrastructure and hosting services",
+      "jitter_ms" : 110.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "HOSTOFF infrastructure and hosting services",
+      "region" : "NL",
+      "score" : 61.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:00:20Z",
+      "up_mbps" : 0.59
+    }
+  ],
+  "provider" : "HOSTOFF infrastructure and hosting services",
+  "provider_id" : "hostoff-infrastructure-and-hosting-services",
+  "updated" : "2026-12-28T10:27:51Z"
+}

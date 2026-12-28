@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "RIX",
-      "delay_ms" : 446.4,
-      "down_mbps" : 1.56,
+      "colo" : "VNO",
+      "delay_ms" : 1993.4,
+      "down_mbps" : 2.6,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C-",
       "ip" : "188.190.3.42",
       "isp" : "EDIS IPv6 Infrastructure in Lithuania",
-      "jitter_ms" : 81.4,
+      "jitter_ms" : 643,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "EDIS IPv6 Infrastructure in Lithuania",
       "region" : "LT",
-      "score" : 62.2,
-      "stability" : 0.7,
-      "tested_at" : "2026-12-07T13:53:19Z",
-      "up_mbps" : 4.85
+      "score" : 34,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T07:27:28Z",
+      "up_mbps" : 2.82
     }
   ],
   "provider" : "EDIS IPv6 Infrastructure in Lithuania",
   "provider_id" : "edis-ipv6-infrastructure-in-lithuania",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

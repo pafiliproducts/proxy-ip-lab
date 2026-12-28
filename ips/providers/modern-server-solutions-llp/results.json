@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "FRA",
-      "delay_ms" : 864.3,
-      "down_mbps" : 4.55,
+      "colo" : "ARN",
+      "delay_ms" : 2455.6,
+      "down_mbps" : 2.13,
       "edge" : false,
-      "grade" : "C+",
+      "grade" : "C-",
       "ip" : "153.80.194.50",
       "isp" : "Modern Server Solutions LLP",
-      "jitter_ms" : 220.5,
+      "jitter_ms" : 300.7,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Modern Server Solutions LLP",
       "region" : "KZ",
-      "score" : 44.3,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:11:54Z",
-      "up_mbps" : 4.34
+      "score" : 32.9,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T07:29:33Z",
+      "up_mbps" : 2.2
     }
   ],
   "provider" : "Modern Server Solutions LLP",
   "provider_id" : "modern-server-solutions-llp",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

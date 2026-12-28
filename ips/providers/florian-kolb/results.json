@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 342.9,
-      "down_mbps" : 8.44,
+      "delay_ms" : 1702.2,
+      "down_mbps" : 3.6,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "45.133.74.118",
       "isp" : "Florian Kolb",
-      "jitter_ms" : 57.4,
+      "jitter_ms" : 128.3,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "Florian Kolb",
       "region" : "DE",
-      "score" : 70.6,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T15:16:20Z",
-      "up_mbps" : 1.99
+      "score" : 40.6,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:23:41Z",
+      "up_mbps" : 3.13
     }
   ],
   "provider" : "Florian Kolb",
   "provider_id" : "florian-kolb",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

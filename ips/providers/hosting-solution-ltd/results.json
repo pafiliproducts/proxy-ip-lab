@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "AMS",
+      "delay_ms" : 358.1,
+      "down_mbps" : 6.42,
+      "edge" : false,
+      "grade" : "B+",
+      "ip" : "45.159.188.177",
+      "isp" : "Hosting Solution Ltd.",
+      "jitter_ms" : 87,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Hosting Solution Ltd.",
+      "region" : "NL",
+      "score" : 68.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:25:34Z",
+      "up_mbps" : 5
+    },
+    {
+      "asn" : "",
+      "colo" : "SJC",
+      "delay_ms" : 741,
+      "down_mbps" : 3.12,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "162.244.32.103",
+      "isp" : "Hosting Solution Ltd.",
+      "jitter_ms" : 11.2,
+      "loss_pct" : 0,
+      "port" : 8443,
+      "provider" : "Hosting Solution Ltd.",
+      "region" : "US",
+      "score" : 60.9,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T09:45:40Z",
+      "up_mbps" : 2.86
+    }
+  ],
+  "provider" : "Hosting Solution Ltd.",
+  "provider_id" : "hosting-solution-ltd",
+  "updated" : "2026-12-28T10:27:51Z"
+}

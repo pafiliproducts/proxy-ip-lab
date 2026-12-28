@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "YYZ",
-      "delay_ms" : 627.2,
-      "down_mbps" : 3.29,
+      "colo" : "FRA",
+      "delay_ms" : 4510.7,
+      "down_mbps" : 3.5,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C",
       "ip" : "172.93.167.175",
       "isp" : "Amanah Tech Inc.",
-      "jitter_ms" : 11.3,
+      "jitter_ms" : 127.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Amanah Tech Inc.",
       "region" : "CA",
-      "score" : 64.5,
+      "score" : 40.6,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:18:19Z",
-      "up_mbps" : 3.48
+      "tested_at" : "2026-12-28T07:26:39Z",
+      "up_mbps" : 3.1
     }
   ],
   "provider" : "Amanah Tech Inc.",
   "provider_id" : "amanah-tech-inc",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

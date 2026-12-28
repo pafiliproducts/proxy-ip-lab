@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 357.6,
-      "down_mbps" : 8.15,
+      "delay_ms" : 4449.5,
+      "down_mbps" : 3.57,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "144.31.228.136",
       "isp" : "U1 DIGITAL SERVICES LTD",
-      "jitter_ms" : 26.9,
+      "jitter_ms" : 110.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "U1 DIGITAL SERVICES LTD",
       "region" : "DE",
-      "score" : 74.9,
+      "score" : 41.8,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:16:20Z",
-      "up_mbps" : 5.95
+      "tested_at" : "2026-12-28T07:22:39Z",
+      "up_mbps" : 3.03
     }
   ],
   "provider" : "U1 DIGITAL SERVICES LTD",
   "provider_id" : "u1-digital-services-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "LAX",
-      "delay_ms" : 765.9,
-      "down_mbps" : 2.9,
+      "delay_ms" : 1755.7,
+      "down_mbps" : 3.98,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "C",
       "ip" : "192.255.136.109",
       "isp" : "Hostwinds Seattle",
-      "jitter_ms" : 46.6,
+      "jitter_ms" : 126.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Hostwinds Seattle",
       "region" : "US",
-      "score" : 55.6,
+      "score" : 41.3,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:10:07Z",
-      "up_mbps" : 1.16
+      "tested_at" : "2026-12-28T07:28:36Z",
+      "up_mbps" : 3.5
     }
   ],
   "provider" : "Hostwinds Seattle",
   "provider_id" : "hostwinds-seattle",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

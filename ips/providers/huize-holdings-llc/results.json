@@ -3,24 +3,43 @@
     {
       "asn" : "",
       "colo" : "SJC",
-      "delay_ms" : 775.1,
-      "down_mbps" : 1.77,
+      "delay_ms" : 835.5,
+      "down_mbps" : 3.36,
       "edge" : false,
       "grade" : "B-",
-      "ip" : "193.17.180.112",
+      "ip" : "193.17.180.221",
       "isp" : "Huize Holdings LLC",
-      "jitter_ms" : 18.4,
+      "jitter_ms" : 78.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Huize Holdings LLC",
       "region" : "US",
-      "score" : 55.3,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T13:10:30Z",
-      "up_mbps" : 0.53
+      "score" : 53.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T09:46:22Z",
+      "up_mbps" : 2.79
+    },
+    {
+      "asn" : "",
+      "colo" : "SJC",
+      "delay_ms" : 1484.8,
+      "down_mbps" : 3.86,
+      "edge" : false,
+      "grade" : "C",
+      "ip" : "193.17.180.112",
+      "isp" : "Huize Holdings LLC",
+      "jitter_ms" : 158.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Huize Holdings LLC",
+      "region" : "US",
+      "score" : 38.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:28:39Z",
+      "up_mbps" : 3.4
     }
   ],
   "provider" : "Huize Holdings LLC",
   "provider_id" : "huize-holdings-llc",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

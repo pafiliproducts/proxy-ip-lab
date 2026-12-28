@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "LAX",
-      "delay_ms" : 748.5,
-      "down_mbps" : 2.49,
+      "delay_ms" : 1701,
+      "down_mbps" : 3.88,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C-",
       "ip" : "157.254.18.106",
       "isp" : "SoftShell Hosting Ltd",
-      "jitter_ms" : 7.2,
+      "jitter_ms" : 344.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "SoftShell Hosting Ltd",
       "region" : "US",
-      "score" : 60.2,
+      "score" : 35.7,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:10:43Z",
-      "up_mbps" : 2.62
+      "tested_at" : "2026-12-28T07:27:59Z",
+      "up_mbps" : 3.45
     }
   ],
   "provider" : "SoftShell Hosting Ltd",
   "provider_id" : "softshell-hosting-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

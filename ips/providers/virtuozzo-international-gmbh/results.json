@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 384.1,
-      "down_mbps" : 4.03,
+      "delay_ms" : 1800,
+      "down_mbps" : 3.23,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C-",
       "ip" : "185.209.82.152",
       "isp" : "Virtuozzo International GmbH",
-      "jitter_ms" : 51,
+      "jitter_ms" : 186.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Virtuozzo International GmbH",
       "region" : "DE",
-      "score" : 70.5,
+      "score" : 35.2,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:16:23Z",
-      "up_mbps" : 8.24
+      "tested_at" : "2026-12-28T07:23:47Z",
+      "up_mbps" : 2.1
     }
   ],
   "provider" : "Virtuozzo International GmbH",
   "provider_id" : "virtuozzo-international-gmbh",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 962.8,
-      "down_mbps" : 3.4,
+      "delay_ms" : 2658,
+      "down_mbps" : 2.47,
       "edge" : false,
       "grade" : "C",
       "ip" : "94.131.92.95",
       "isp" : "Cloud Services Kazakhstan LLP",
-      "jitter_ms" : 450.7,
+      "jitter_ms" : 153.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Cloud Services Kazakhstan LLP",
       "region" : "KZ",
-      "score" : 39.2,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T14:11:57Z",
-      "up_mbps" : 3.79
+      "score" : 37.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:29:45Z",
+      "up_mbps" : 2.71
     }
   ],
   "provider" : "Cloud Services Kazakhstan LLP",
   "provider_id" : "cloud-services-kazakhstan-llp",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

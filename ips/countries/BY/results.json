@@ -4,26 +4,26 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "WAW",
-      "delay_ms" : 532.6,
-      "down_mbps" : 1.18,
+      "colo" : "FRA",
+      "delay_ms" : 4336.6,
+      "down_mbps" : 3.55,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C-",
       "ip" : "155.212.244.252",
       "isp" : "Yedinyye Resheniya LLC",
-      "jitter_ms" : 76.7,
+      "jitter_ms" : 197,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Yedinyye Resheniya LLC",
       "region" : "BY",
-      "score" : 60.4,
+      "score" : 34.8,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:31:11Z",
-      "up_mbps" : 7.57
+      "tested_at" : "2026-12-28T07:27:52Z",
+      "up_mbps" : 2.27
     }
   ],
   "operators" : [
     "tci"
   ],
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "LAX",
-      "delay_ms" : 785.6,
-      "down_mbps" : 2.96,
+      "colo" : "SEA",
+      "delay_ms" : 840.1,
+      "down_mbps" : 3.36,
       "edge" : false,
       "grade" : "B-",
-      "ip" : "192.255.139.114",
+      "ip" : "107.172.180.151",
       "isp" : "Cloudflare London, LLC",
-      "jitter_ms" : 51,
+      "jitter_ms" : 38.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Cloudflare",
       "region" : "US",
-      "score" : 56,
+      "score" : 56.3,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:10:32Z",
-      "up_mbps" : 2.59
+      "tested_at" : "2026-12-28T09:46:28Z",
+      "up_mbps" : 2.82
     }
   ],
   "provider" : "Cloudflare",
   "provider_id" : "cloudflare",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 376.9,
-      "down_mbps" : 5.7,
+      "delay_ms" : 1902,
+      "down_mbps" : 3.59,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "89.40.117.130",
       "isp" : "Cloud Services DC05",
-      "jitter_ms" : 72.5,
+      "jitter_ms" : 126.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Cloud Services DC05",
       "region" : "DE",
-      "score" : 69.2,
+      "score" : 40.7,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:16:21Z",
-      "up_mbps" : 5.75
+      "tested_at" : "2026-12-28T07:24:59Z",
+      "up_mbps" : 3.12
     }
   ],
   "provider" : "Cloud Services DC05",
   "provider_id" : "cloud-services-dc05",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

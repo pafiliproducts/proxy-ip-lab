@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 477.6,
-      "down_mbps" : 6.68,
+      "delay_ms" : 1862.4,
+      "down_mbps" : 3.47,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "C",
       "ip" : "193.9.60.54",
       "isp" : "Internet Hosting LLC",
-      "jitter_ms" : 51.4,
+      "jitter_ms" : 117.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Internet Hosting LLC",
       "region" : "RU",
-      "score" : 68.7,
+      "score" : 41.2,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:44:31Z",
-      "up_mbps" : 5.83
+      "tested_at" : "2026-12-28T07:25:16Z",
+      "up_mbps" : 2.95
     }
   ],
   "provider" : "Internet Hosting LLC",
   "provider_id" : "internet-hosting-llc",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "ALA",
-      "delay_ms" : 705.7,
-      "down_mbps" : 2.68,
+      "delay_ms" : 2216.9,
+      "down_mbps" : 1.64,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "C-",
       "ip" : "185.5.74.226",
       "isp" : "Anton Levin",
-      "jitter_ms" : 54.4,
+      "jitter_ms" : 332.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Anton Levin",
       "region" : "KZ",
-      "score" : 58.6,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:12:13Z",
-      "up_mbps" : 4.44
+      "score" : 32.6,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T07:28:08Z",
+      "up_mbps" : 2.86
     }
   ],
   "provider" : "Anton Levin",
   "provider_id" : "anton-levin",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

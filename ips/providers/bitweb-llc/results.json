@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "HEL",
-      "delay_ms" : 429.7,
-      "down_mbps" : 1.96,
+      "colo" : "AMS",
+      "delay_ms" : 1990.4,
+      "down_mbps" : 2.51,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C+",
       "ip" : "45.90.46.160",
       "isp" : "BitWeb LLC",
-      "jitter_ms" : 38.4,
+      "jitter_ms" : 36.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "BitWeb LLC",
       "region" : "RU",
-      "score" : 67.1,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T13:44:46Z",
-      "up_mbps" : 5.96
+      "score" : 46,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T07:25:51Z",
+      "up_mbps" : 2.7
     }
   ],
   "provider" : "BitWeb LLC",
   "provider_id" : "bitweb-llc",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

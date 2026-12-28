@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "AMS",
-      "delay_ms" : 568.7,
-      "down_mbps" : 5.79,
+      "colo" : "ARN",
+      "delay_ms" : 5394.2,
+      "down_mbps" : 3.01,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C-",
       "ip" : "193.233.90.139",
       "isp" : "AEZA GROUP Ltd",
-      "jitter_ms" : 22.4,
+      "jitter_ms" : 4964.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "AEZA GROUP Ltd",
       "region" : "RU",
-      "score" : 65.9,
+      "score" : 32.9,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:44:47Z",
-      "up_mbps" : 1.81
+      "tested_at" : "2026-12-28T07:26:10Z",
+      "up_mbps" : 1.1
     }
   ],
   "provider" : "AEZA GROUP Ltd",
   "provider_id" : "aeza-group-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

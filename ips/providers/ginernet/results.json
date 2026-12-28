@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "MAD",
-      "delay_ms" : 476.2,
-      "down_mbps" : 5.05,
+      "delay_ms" : 1703.7,
+      "down_mbps" : 2.31,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C",
       "ip" : "185.47.131.138",
       "isp" : "GINERNET",
-      "jitter_ms" : 96.6,
+      "jitter_ms" : 72.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "GINERNET",
       "region" : "ES",
-      "score" : 64,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:19:39Z",
-      "up_mbps" : 5.37
+      "score" : 43.4,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T07:26:57Z",
+      "up_mbps" : 3.12
     }
   ],
   "provider" : "GINERNET",
   "provider_id" : "ginernet",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

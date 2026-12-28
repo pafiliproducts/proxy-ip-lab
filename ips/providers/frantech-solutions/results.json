@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 354.2,
-      "down_mbps" : 3.63,
+      "delay_ms" : 1794.5,
+      "down_mbps" : 1.65,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C+",
       "ip" : "172.86.95.200",
       "isp" : "FranTech Solutions",
-      "jitter_ms" : 98,
+      "jitter_ms" : 27.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "FranTech Solutions",
       "region" : "DE",
-      "score" : 66.5,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T15:16:20Z",
-      "up_mbps" : 6.49
+      "score" : 45.4,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T07:25:57Z",
+      "up_mbps" : 2.49
     }
   ],
   "provider" : "FranTech Solutions",
   "provider_id" : "frantech-solutions",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

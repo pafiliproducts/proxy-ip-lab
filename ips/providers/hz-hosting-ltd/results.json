@@ -2,25 +2,43 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "TLL",
-      "delay_ms" : 506,
-      "down_mbps" : 1.62,
+      "colo" : "AMS",
+      "delay_ms" : 2636.1,
+      "down_mbps" : 5.82,
       "edge" : false,
-      "grade" : "B",
-      "ip" : "94.126.224.238",
+      "grade" : "C",
+      "ip" : "185.80.53.221",
       "isp" : "HZ Hosting Ltd",
-      "jitter_ms" : 39.4,
+      "jitter_ms" : 805.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "HZ Hosting Ltd",
-      "region" : "EE",
-      "score" : 64.2,
+      "region" : "NL",
+      "score" : 38.6,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:05:19Z",
-      "up_mbps" : 5.59
+      "tested_at" : "2026-12-28T10:25:38Z",
+      "up_mbps" : 6.86
+    },
+    {
+      "asn" : "",
+      "colo" : "VNO",
+      "delay_ms" : 518.7,
+      "down_mbps" : 0.22,
+      "edge" : false,
+      "grade" : "C-",
+      "ip" : "94.126.224.238",
+      "isp" : "HZ Hosting Ltd",
+      "jitter_ms" : 91,
+      "loss_pct" : 33.3,
+      "port" : 443,
+      "provider" : "HZ Hosting Ltd",
+      "region" : "EE",
+      "score" : 32.6,
+      "tested_at" : "2026-12-28T10:23:22Z",
+      "up_mbps" : 8.66
     }
   ],
   "provider" : "HZ Hosting Ltd",
   "provider_id" : "hz-hosting-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

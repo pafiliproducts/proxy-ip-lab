@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "NQZ",
-      "delay_ms" : 704.6,
-      "down_mbps" : 3.23,
+      "delay_ms" : 2317.6,
+      "down_mbps" : 2.11,
       "edge" : false,
-      "grade" : "C+",
+      "grade" : "C",
       "ip" : "178.88.167.88",
       "isp" : "SC Kazakhtelecom, Direction of Information Systems",
-      "jitter_ms" : 130,
+      "jitter_ms" : 87.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "SC Kazakhtelecom, Direction of Information Systems",
       "region" : "KZ",
-      "score" : 50.1,
-      "stability" : 0,
-      "tested_at" : "2026-12-07T14:12:45Z",
-      "up_mbps" : 0.58
+      "score" : 39.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T07:29:21Z",
+      "up_mbps" : 0.56
     }
   ],
   "provider" : "SC Kazakhtelecom, Direction of Information Systems",
   "provider_id" : "sc-kazakhtelecom-direction-of-information-systems",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

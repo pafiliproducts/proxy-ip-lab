@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "FRA",
-      "delay_ms" : 553.1,
-      "down_mbps" : 6,
+      "colo" : "ARN",
+      "delay_ms" : 2169.6,
+      "down_mbps" : 2.97,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C-",
       "ip" : "194.28.31.154",
       "isp" : "Russia, Moscow Region, Jeleznodorojnyy",
-      "jitter_ms" : 54.6,
+      "jitter_ms" : 267.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Russia, Moscow Region, Jeleznodorojnyy",
       "region" : "RU",
-      "score" : 65,
+      "score" : 34.2,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:44:38Z",
-      "up_mbps" : 3.5
+      "tested_at" : "2026-12-28T07:26:29Z",
+      "up_mbps" : 2.59
     }
   ],
   "provider" : "Russia, Moscow Region, Jeleznodorojnyy",
   "provider_id" : "russia-moscow-region-jeleznodorojnyy",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

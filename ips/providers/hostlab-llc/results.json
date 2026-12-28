@@ -2,44 +2,44 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "ARN",
-      "delay_ms" : 797.4,
-      "down_mbps" : 3.54,
+      "colo" : "NQZ",
+      "delay_ms" : 2226.4,
+      "down_mbps" : 1.4,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "C-",
       "ip" : "199.189.252.44",
       "isp" : "HostLab LLC",
-      "jitter_ms" : 18.7,
+      "jitter_ms" : 343.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "HostLab LLC",
       "region" : "KZ",
-      "score" : 59.7,
+      "score" : 32.3,
       "stability" : 0,
-      "tested_at" : "2026-12-07T14:12:42Z",
-      "up_mbps" : 3.67
+      "tested_at" : "2026-12-28T07:28:04Z",
+      "up_mbps" : 2.92
     },
     {
       "asn" : "",
-      "colo" : "ARN",
-      "delay_ms" : 820.2,
-      "down_mbps" : 3.93,
+      "colo" : "NQZ",
+      "delay_ms" : 2253.5,
+      "down_mbps" : 1.41,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "C-",
       "ip" : "91.207.75.26",
       "isp" : "HostLab LLC",
-      "jitter_ms" : 59.4,
+      "jitter_ms" : 427.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "HostLab LLC",
       "region" : "KZ",
-      "score" : 56.3,
+      "score" : 31.6,
       "stability" : 1,
-      "tested_at" : "2026-12-07T14:12:40Z",
-      "up_mbps" : 3.64
+      "tested_at" : "2026-12-28T07:28:29Z",
+      "up_mbps" : 2.05
     }
   ],
   "provider" : "HostLab LLC",
   "provider_id" : "hostlab-llc",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

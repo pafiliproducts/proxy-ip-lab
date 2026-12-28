@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "WAW",
-      "delay_ms" : 486.6,
-      "down_mbps" : 4.13,
+      "delay_ms" : 1927.2,
+      "down_mbps" : 1.49,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C+",
       "ip" : "78.11.241.61",
       "isp" : "Netia SA",
-      "jitter_ms" : 48.6,
+      "jitter_ms" : 13.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Netia SA",
       "region" : "PL",
-      "score" : 67,
+      "score" : 46.3,
       "stability" : 0,
-      "tested_at" : "2026-12-07T15:35:14Z",
-      "up_mbps" : 5.43
+      "tested_at" : "2026-12-28T07:25:55Z",
+      "up_mbps" : 2.8
     }
   ],
   "provider" : "Netia SA",
   "provider_id" : "netia-sa",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

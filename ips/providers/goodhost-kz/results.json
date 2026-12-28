@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "AKX",
-      "delay_ms" : 751.2,
-      "down_mbps" : 2.08,
+      "delay_ms" : 2506.9,
+      "down_mbps" : 2.59,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "C-",
       "ip" : "185.234.114.165",
       "isp" : "Goodhost.KZ",
-      "jitter_ms" : 85,
+      "jitter_ms" : 557.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Goodhost.KZ",
       "region" : "KZ",
-      "score" : 53.6,
-      "stability" : 1,
-      "tested_at" : "2026-12-07T14:12:01Z",
-      "up_mbps" : 3.13
+      "score" : 33.9,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T07:28:50Z",
+      "up_mbps" : 2.76
     }
   ],
   "provider" : "Goodhost.KZ",
   "provider_id" : "goodhost-kz",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

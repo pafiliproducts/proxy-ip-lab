@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "YVR",
-      "delay_ms" : 942.9,
-      "down_mbps" : 0.96,
+      "colo" : "MUC",
+      "delay_ms" : 4195.8,
+      "down_mbps" : 2.94,
       "edge" : false,
-      "grade" : "C+",
+      "grade" : "C-",
       "ip" : "174.4.69.68",
       "isp" : "Shaw Communications",
-      "jitter_ms" : 32.3,
+      "jitter_ms" : 493.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Shaw Communications",
       "region" : "CA",
-      "score" : 49.8,
+      "score" : 34.4,
       "stability" : 1,
-      "tested_at" : "2026-12-07T15:17:57Z",
-      "up_mbps" : 1.83
+      "tested_at" : "2026-12-28T07:29:26Z",
+      "up_mbps" : 2.97
     }
   ],
   "provider" : "Shaw Communications",
   "provider_id" : "shaw-communications",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }

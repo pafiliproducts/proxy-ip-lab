@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "HEL",
-      "delay_ms" : 534.2,
-      "down_mbps" : 5.35,
+      "delay_ms" : 1942.5,
+      "down_mbps" : 3.06,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C",
       "ip" : "170.168.89.146",
       "isp" : "Time-Host Ltd",
-      "jitter_ms" : 82.8,
+      "jitter_ms" : 115.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Time-Host Ltd",
       "region" : "RU",
-      "score" : 63.9,
+      "score" : 40.6,
       "stability" : 1,
-      "tested_at" : "2026-12-07T13:44:35Z",
-      "up_mbps" : 5.07
+      "tested_at" : "2026-12-28T07:27:00Z",
+      "up_mbps" : 2.56
     }
   ],
   "provider" : "Time-Host Ltd",
   "provider_id" : "time-host-ltd",
-  "updated" : "2026-12-07T15:49:30Z"
+  "updated" : "2026-12-28T10:27:51Z"
 }
