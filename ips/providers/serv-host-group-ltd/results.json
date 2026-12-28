@@ -3,40 +3,40 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 703.4,
-      "down_mbps" : 7.46,
+      "delay_ms" : 706.9,
+      "down_mbps" : 6.18,
       "edge" : false,
       "grade" : "B",
       "ip" : "150.241.101.194",
       "isp" : "SERV.HOST GROUP LTD",
-      "jitter_ms" : 20.1,
+      "jitter_ms" : 29.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "SERV.HOST GROUP LTD",
       "region" : "EE",
-      "score" : 65.7,
+      "score" : 63.7,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:23:10Z",
-      "up_mbps" : 5.67
+      "tested_at" : "2026-12-28T10:48:40Z",
+      "up_mbps" : 4.46
     },
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 679.2,
-      "down_mbps" : 6.19,
+      "delay_ms" : 740.3,
+      "down_mbps" : 7.11,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B-",
       "ip" : "13.143.182.82",
       "isp" : "SERV.HOST GROUP LTD",
-      "jitter_ms" : 36.4,
+      "jitter_ms" : 92.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "SERV.HOST GROUP LTD",
       "region" : "EE",
-      "score" : 64.4,
+      "score" : 58,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:23:34Z",
-      "up_mbps" : 5.82
+      "tested_at" : "2026-12-28T10:48:46Z",
+      "up_mbps" : 3.67
     },
     {
       "asn" : "",
@@ -79,5 +79,5 @@
   ],
   "provider" : "SERV.HOST GROUP LTD",
   "provider_id" : "serv-host-group-ltd",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

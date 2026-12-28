@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 511.6,
-      "down_mbps" : 4.56,
+      "delay_ms" : 440.7,
+      "down_mbps" : 4.76,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B+",
       "ip" : "104.252.127.58",
       "isp" : "Subnet Digital LLC",
-      "jitter_ms" : 38.5,
+      "jitter_ms" : 30.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Subnet Digital LLC",
       "region" : "LV",
-      "score" : 66.9,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:23Z",
-      "up_mbps" : 4.6
+      "score" : 70,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:48:37Z",
+      "up_mbps" : 4.9
     }
   ],
   "provider" : "Subnet Digital LLC",
   "provider_id" : "subnet-digital-llc",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

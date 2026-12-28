@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 444.9,
-      "down_mbps" : 1.65,
+      "delay_ms" : 405.6,
+      "down_mbps" : 1.1,
       "edge" : false,
       "grade" : "B",
       "ip" : "2.26.101.36",
       "isp" : "play2go.cloud - Cheap and reliable hosting",
-      "jitter_ms" : 35.1,
+      "jitter_ms" : 38.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "play2go.cloud - Cheap and reliable hosting",
       "region" : "SE",
-      "score" : 65.2,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T10:17:14Z",
-      "up_mbps" : 3.15
+      "score" : 66.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:48:44Z",
+      "up_mbps" : 6.76
     }
   ],
   "provider" : "play2go.cloud - Cheap and reliable hosting",
   "provider_id" : "play2go-cloud-cheap-and-reliable-hosting",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

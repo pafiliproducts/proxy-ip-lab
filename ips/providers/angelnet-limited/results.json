@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 489.4,
-      "down_mbps" : 5.32,
+      "delay_ms" : 473.9,
+      "down_mbps" : 2.14,
       "edge" : false,
       "grade" : "B",
       "ip" : "37.203.209.26",
       "isp" : "Angelnet Limited",
-      "jitter_ms" : 70.9,
+      "jitter_ms" : 31.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Angelnet Limited",
       "region" : "SE",
       "score" : 65.7,
       "stability" : 0,
-      "tested_at" : "2026-12-28T10:25:38Z",
-      "up_mbps" : 5.59
+      "tested_at" : "2026-12-28T10:48:41Z",
+      "up_mbps" : 3.6
     }
   ],
   "provider" : "Angelnet Limited",
   "provider_id" : "angelnet-limited",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

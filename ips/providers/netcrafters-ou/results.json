@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 412.5,
-      "down_mbps" : 3.43,
+      "delay_ms" : 397.6,
+      "down_mbps" : 7.32,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B+",
       "ip" : "94.228.160.83",
       "isp" : "NetCrafters OU",
-      "jitter_ms" : 65,
+      "jitter_ms" : 58.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "NetCrafters OU",
       "region" : "GB",
-      "score" : 67.1,
+      "score" : 71.2,
       "stability" : 0,
-      "tested_at" : "2026-12-28T10:25:39Z",
-      "up_mbps" : 5.64
+      "tested_at" : "2026-12-28T10:48:36Z",
+      "up_mbps" : 6.81
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "NetCrafters OU",
   "provider_id" : "netcrafters-ou",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

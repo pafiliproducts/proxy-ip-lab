@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 389.3,
-      "down_mbps" : 1.63,
+      "delay_ms" : 399.6,
+      "down_mbps" : 0.81,
       "edge" : false,
       "grade" : "B",
       "ip" : "213.232.114.173",
       "isp" : "xTom GmbH",
-      "jitter_ms" : 54.3,
+      "jitter_ms" : 90.2,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "xTom GmbH",
       "region" : "NL",
-      "score" : 66.1,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:41Z",
-      "up_mbps" : 5.83
+      "score" : 61.4,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:48:38Z",
+      "up_mbps" : 5.07
     }
   ],
   "provider" : "xTom GmbH",
   "provider_id" : "xtom-gmbh",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

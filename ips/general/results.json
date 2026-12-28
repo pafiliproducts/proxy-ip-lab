@@ -3,508 +3,48 @@
     {
       "colo" : "AMS",
       "edge" : false,
-      "ip" : "84.51.54.101",
-      "isp" : "Superonline Iletisim Hizmetleri A.S.",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 385.8,
-          "down_mbps" : 10.71,
-          "jitter_ms" : 28.5,
-          "loss_pct" : 0,
-          "score" : 75.8,
-          "tested_at" : "2026-12-28T10:25:36Z",
-          "up_mbps" : 8.55
-        }
-      },
-      "port" : 8443,
-      "provider" : "Superonline Iletisim Hizmetleri A.S.",
-      "provider_id" : "superonline-iletisim-hizmetleri-a-s",
-      "region" : "TR",
-      "score" : 75.8
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "185.123.53.176",
-      "isp" : "BlueVPS OU",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 364.5,
-          "down_mbps" : 5.29,
-          "jitter_ms" : 9.4,
-          "loss_pct" : 0,
-          "score" : 74.4,
-          "tested_at" : "2026-12-28T10:25:23Z",
-          "up_mbps" : 5.65
-        }
-      },
-      "port" : 443,
-      "provider" : "BlueVPS OU",
-      "provider_id" : "bluevps-ou",
-      "region" : "EE",
-      "score" : 74.4
-    },
-    {
-      "colo" : "LHR",
-      "edge" : false,
-      "ip" : "172.166.113.27",
-      "isp" : "Microsoft Limited",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 343.6,
-          "down_mbps" : 5.08,
-          "jitter_ms" : 22.6,
-          "loss_pct" : 0,
-          "score" : 73.8,
-          "tested_at" : "2026-12-28T10:25:42Z",
-          "up_mbps" : 5.94
-        }
-      },
-      "port" : 443,
-      "provider" : "Microsoft Azure",
-      "provider_id" : "microsoft-azure",
-      "region" : "GB",
-      "score" : 73.8
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "62.182.195.169",
-      "isp" : "SIA VEESP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 341.5,
-          "down_mbps" : 6.03,
-          "jitter_ms" : 38.4,
-          "loss_pct" : 0,
-          "score" : 73.5,
-          "tested_at" : "2026-12-28T10:25:31Z",
-          "up_mbps" : 6.78
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "SE",
-      "score" : 73.5
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "185.182.186.175",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 443.9,
-          "down_mbps" : 5.22,
-          "jitter_ms" : 1.3,
-          "loss_pct" : 0,
-          "score" : 73.3,
-          "tested_at" : "2026-12-28T10:25:20Z",
-          "up_mbps" : 6.7
-        }
-      },
-      "port" : 8443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 73.3
-    },
-    {
-      "colo" : "CDG",
-      "edge" : false,
-      "ip" : "194.59.245.245",
-      "isp" : "FBW NETWORKS SAS",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 450.4,
-          "down_mbps" : 5.98,
-          "jitter_ms" : 8,
-          "loss_pct" : 0,
-          "score" : 72.7,
-          "tested_at" : "2026-12-28T10:25:20Z",
-          "up_mbps" : 5.81
-        }
-      },
-      "port" : 8443,
-      "provider" : "FBW NETWORKS SAS",
-      "provider_id" : "fbw-networks-sas",
-      "region" : "FR",
-      "score" : 72.7
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "94.242.59.214",
-      "isp" : "SIA VEESP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 347.2,
-          "down_mbps" : 6.38,
-          "jitter_ms" : 46.3,
-          "loss_pct" : 0,
-          "score" : 72.7,
-          "tested_at" : "2026-12-28T10:25:20Z",
-          "up_mbps" : 6.52
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "SE",
-      "score" : 72.7
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "13.140.161.73",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 349.5,
-          "down_mbps" : 3.1,
-          "jitter_ms" : 19.3,
-          "loss_pct" : 0,
-          "score" : 72.6,
-          "tested_at" : "2026-12-28T10:25:27Z",
-          "up_mbps" : 7.06
-        }
-      },
-      "port" : 8443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 72.6
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "158.220.106.239",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 393.5,
-          "down_mbps" : 4,
-          "jitter_ms" : 16.4,
-          "loss_pct" : 0,
-          "score" : 72.4,
-          "tested_at" : "2026-12-28T10:25:35Z",
-          "up_mbps" : 6.56
-        }
-      },
-      "port" : 8443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 72.4
-    },
-    {
-      "colo" : "VNO",
-      "edge" : false,
-      "ip" : "216.173.71.171",
-      "isp" : "SIA VEESP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 398.1,
-          "down_mbps" : 5.77,
-          "jitter_ms" : 18.2,
-          "loss_pct" : 0,
-          "score" : 72.3,
-          "tested_at" : "2026-12-28T10:25:20Z",
-          "up_mbps" : 3.84
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "LV",
-      "score" : 72.3
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "89.169.15.253",
-      "isp" : "Baykov Ilya Sergeevich",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 437.4,
-          "down_mbps" : 6.7,
-          "jitter_ms" : 21.3,
-          "loss_pct" : 0,
-          "score" : 72.2,
-          "tested_at" : "2026-12-28T10:25:41Z",
-          "up_mbps" : 5.16
-        }
-      },
-      "port" : 443,
-      "provider" : "Baykov Ilya Sergeevich",
-      "provider_id" : "baykov-ilya-sergeevich",
-      "region" : "EE",
-      "score" : 72.2
-    },
-    {
-      "colo" : "VNO",
-      "edge" : false,
-      "ip" : "216.173.71.187",
-      "isp" : "SIA VEESP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 366.1,
-          "down_mbps" : 2,
-          "jitter_ms" : 4.1,
-          "loss_pct" : 0,
-          "score" : 72,
-          "tested_at" : "2026-12-28T10:25:22Z",
-          "up_mbps" : 7.03
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "LV",
-      "score" : 72
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "213.165.34.40",
-      "isp" : "AEZA GROUP LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 438.9,
-          "down_mbps" : 4.41,
-          "jitter_ms" : 15.8,
-          "loss_pct" : 0,
-          "score" : 71.5,
-          "tested_at" : "2026-12-28T10:25:40Z",
-          "up_mbps" : 6.35
-        }
-      },
-      "port" : 443,
-      "provider" : "AEZA GROUP LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 71.5
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "195.20.208.4",
-      "isp" : "Friendhosting LTD",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 437.9,
-          "down_mbps" : 6.75,
-          "jitter_ms" : 33,
-          "loss_pct" : 0,
-          "score" : 71.3,
-          "tested_at" : "2026-12-28T10:25:23Z",
-          "up_mbps" : 5.39
-        }
-      },
-      "port" : 443,
-      "provider" : "Friendhosting LTD",
-      "provider_id" : "friendhosting-ltd",
-      "region" : "LV",
-      "score" : 71.3
-    },
-    {
-      "colo" : "CDG",
-      "edge" : false,
-      "ip" : "194.24.161.199",
-      "isp" : "Layer7 Networks Datacenter location PAR1 France",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 449.4,
-          "down_mbps" : 4.92,
-          "jitter_ms" : 22,
-          "loss_pct" : 0,
-          "score" : 71.2,
-          "tested_at" : "2026-12-28T10:25:18Z",
-          "up_mbps" : 6.67
-        }
-      },
-      "port" : 8443,
-      "provider" : "Layer7 Networks Datacenter location PAR1 France",
-      "provider_id" : "layer7-networks-datacenter-location-par1-france",
-      "region" : "FR",
-      "score" : 71.2
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "38.180.10.51",
-      "isp" : "3NT SOLUTIONS LLP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 467.6,
-          "down_mbps" : 4.6,
-          "jitter_ms" : 7.7,
-          "loss_pct" : 0,
-          "score" : 71.1,
-          "tested_at" : "2026-12-28T10:25:44Z",
-          "up_mbps" : 5.31
-        }
-      },
-      "port" : 443,
-      "provider" : "3NT SOLUTIONS LLP",
-      "provider_id" : "3nt-solutions-llp",
-      "region" : "EE",
-      "score" : 71.1
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "159.253.21.82",
-      "isp" : "IPv6 network for hosting services",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 446.5,
-          "down_mbps" : 4.87,
-          "jitter_ms" : 21.9,
-          "loss_pct" : 0,
-          "score" : 71,
-          "tested_at" : "2026-12-28T10:25:28Z",
-          "up_mbps" : 5.85
-        }
-      },
-      "port" : 443,
-      "provider" : "IPv6 network for hosting services",
-      "provider_id" : "ipv6-network-for-hosting-services",
-      "region" : "EE",
-      "score" : 71
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "185.207.67.54",
-      "isp" : "Timeweb, LLP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 442.7,
-          "down_mbps" : 5.02,
-          "jitter_ms" : 25.1,
-          "loss_pct" : 0,
-          "score" : 70.7,
-          "tested_at" : "2026-12-28T10:25:26Z",
-          "up_mbps" : 5.4
-        }
-      },
-      "port" : 443,
-      "provider" : "Timeweb, LLP",
-      "provider_id" : "timeweb-llp",
-      "region" : "NL",
-      "score" : 70.7
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "38.180.230.178",
-      "isp" : "3NT SOLUTIONS LLP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 454.3,
-          "down_mbps" : 4.4,
-          "jitter_ms" : 16.3,
-          "loss_pct" : 0,
-          "score" : 70.7,
-          "tested_at" : "2026-12-28T10:25:36Z",
-          "up_mbps" : 5.41
-        }
-      },
-      "port" : 443,
-      "provider" : "3NT SOLUTIONS LLP",
-      "provider_id" : "3nt-solutions-llp",
-      "region" : "EE",
-      "score" : 70.7
-    },
-    {
-      "colo" : "AMS",
-      "edge" : false,
       "ip" : "188.190.7.227",
       "isp" : "EDIS GmbH",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 377.9,
-          "down_mbps" : 6.7,
-          "jitter_ms" : 62.8,
+          "delay_ms" : 346.6,
+          "down_mbps" : 7.5,
+          "jitter_ms" : 38.1,
           "loss_pct" : 0,
-          "score" : 70.5,
-          "tested_at" : "2026-12-28T10:25:43Z",
-          "up_mbps" : 6.07
+          "score" : 73.9,
+          "tested_at" : "2026-12-28T10:48:24Z",
+          "up_mbps" : 6.08
         }
       },
       "port" : 443,
       "provider" : "EDIS GmbH",
       "provider_id" : "edis-gmbh",
       "region" : "NL",
-      "score" : 70.5
+      "score" : 73.9
     },
     {
-      "colo" : "LHR",
+      "colo" : "AMS",
       "edge" : false,
-      "ip" : "45.77.57.122",
-      "isp" : "Vultr Holdings, LLC",
+      "ip" : "84.51.54.101",
+      "isp" : "Superonline Iletisim Hizmetleri A.S.",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 380.7,
-          "down_mbps" : 3.91,
-          "jitter_ms" : 45.4,
+          "delay_ms" : 509.2,
+          "down_mbps" : 13,
+          "jitter_ms" : 29.6,
           "loss_pct" : 0,
-          "score" : 70.4,
-          "tested_at" : "2026-12-28T10:25:34Z",
-          "up_mbps" : 6.67
+          "score" : 73.6,
+          "tested_at" : "2026-12-28T10:48:19Z",
+          "up_mbps" : 10.38
         }
       },
-      "port" : 443,
-      "provider" : "Vultr",
-      "provider_id" : "vultr",
-      "region" : "GB",
-      "score" : 70.4
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "138.124.4.38",
-      "isp" : "Baykov Ilya Sergeevich",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 440.3,
-          "down_mbps" : 4.58,
-          "jitter_ms" : 28.8,
-          "loss_pct" : 0,
-          "score" : 70.2,
-          "tested_at" : "2026-12-28T10:25:32Z",
-          "up_mbps" : 5.35
-        }
-      },
-      "port" : 443,
-      "provider" : "Baykov Ilya Sergeevich",
-      "provider_id" : "baykov-ilya-sergeevich",
-      "region" : "EE",
-      "score" : 70.2
+      "port" : 8443,
+      "provider" : "Superonline Iletisim Hizmetleri A.S.",
+      "provider_id" : "superonline-iletisim-hizmetleri-a-s",
+      "region" : "TR",
+      "score" : 73.6
     },
     {
       "colo" : "CDG",
@@ -514,664 +54,89 @@
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 401,
-          "down_mbps" : 4.97,
-          "jitter_ms" : 52.7,
+          "delay_ms" : 392.2,
+          "down_mbps" : 7.18,
+          "jitter_ms" : 34.9,
           "loss_pct" : 0,
-          "score" : 70.1,
-          "tested_at" : "2026-12-28T10:25:33Z",
-          "up_mbps" : 6.95
+          "score" : 73,
+          "tested_at" : "2026-12-28T10:48:24Z",
+          "up_mbps" : 6.76
         }
       },
       "port" : 8443,
       "provider" : "IPHOSTER OU",
       "provider_id" : "iphoster-ou",
       "region" : "FR",
-      "score" : 70.1
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "5.101.122.59",
-      "isp" : "IPv6 network for hosting services",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 412.6,
-          "down_mbps" : 2.18,
-          "jitter_ms" : 10.6,
-          "loss_pct" : 0,
-          "score" : 70.1,
-          "tested_at" : "2026-12-28T10:25:30Z",
-          "up_mbps" : 5.74
-        }
-      },
-      "port" : 443,
-      "provider" : "IPv6 network for hosting services",
-      "provider_id" : "ipv6-network-for-hosting-services",
-      "region" : "EE",
-      "score" : 70.1
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "79.137.205.163",
-      "isp" : "Aeza Group LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 403.7,
-          "down_mbps" : 5.71,
-          "jitter_ms" : 56.3,
-          "loss_pct" : 0,
-          "score" : 70.1,
-          "tested_at" : "2026-12-28T10:25:31Z",
-          "up_mbps" : 6.5
-        }
-      },
-      "port" : 443,
-      "provider" : "Aeza Group LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 70.1
-    },
-    {
-      "colo" : "AMS",
-      "edge" : false,
-      "ip" : "194.164.32.101",
-      "isp" : "Servers Tech Fzco",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 446.6,
-          "down_mbps" : 3.85,
-          "jitter_ms" : 22.5,
-          "loss_pct" : 0,
-          "score" : 70,
-          "tested_at" : "2026-12-28T10:25:20Z",
-          "up_mbps" : 5.83
-        }
-      },
-      "port" : 443,
-      "provider" : "Servers Tech Fzco",
-      "provider_id" : "servers-tech-fzco",
-      "region" : "NL",
-      "score" : 70
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "38.180.248.108",
-      "isp" : "Wavecom Infrastructure",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 460.5,
-          "down_mbps" : 5.94,
-          "jitter_ms" : 33.9,
-          "loss_pct" : 0,
-          "score" : 69.7,
-          "tested_at" : "2026-12-28T10:25:29Z",
-          "up_mbps" : 4.58
-        }
-      },
-      "port" : 443,
-      "provider" : "Wavecom Infrastructure",
-      "provider_id" : "wavecom-infrastructure",
-      "region" : "EE",
-      "score" : 69.7
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "185.65.151.81",
-      "isp" : "HLL LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 481.5,
-          "down_mbps" : 5.65,
-          "jitter_ms" : 31.1,
-          "loss_pct" : 0,
-          "score" : 69.6,
-          "tested_at" : "2026-12-28T10:25:39Z",
-          "up_mbps" : 5.76
-        }
-      },
-      "port" : 443,
-      "provider" : "HLL LLC",
-      "provider_id" : "hll-llc",
-      "region" : "US",
-      "score" : 69.6
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "193.233.129.247",
-      "isp" : "Aeza Group LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 452.6,
-          "down_mbps" : 2.69,
-          "jitter_ms" : 7.3,
-          "loss_pct" : 0,
-          "score" : 69.5,
-          "tested_at" : "2026-12-28T10:25:37Z",
-          "up_mbps" : 4.63
-        }
-      },
-      "port" : 8443,
-      "provider" : "Aeza Group LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 69.5
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "217.78.239.50",
-      "isp" : "HexCore cloud s.r.o.",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 442.6,
-          "down_mbps" : 4.2,
-          "jitter_ms" : 33.7,
-          "loss_pct" : 0,
-          "score" : 69.5,
-          "tested_at" : "2026-12-28T10:25:30Z",
-          "up_mbps" : 5.64
-        }
-      },
-      "port" : 443,
-      "provider" : "HexCore cloud s.r.o.",
-      "provider_id" : "hexcore-cloud-s-r-o",
-      "region" : "EE",
-      "score" : 69.5
+      "score" : 73
     },
     {
       "colo" : "LHR",
       "edge" : false,
-      "ip" : "109.169.76.23",
-      "isp" : "Iomart Managed Services Limited",
+      "ip" : "5.83.218.80",
+      "isp" : "Private Customer",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 450.6,
-          "down_mbps" : 2.19,
-          "jitter_ms" : 11.6,
+          "delay_ms" : 396.4,
+          "down_mbps" : 7.04,
+          "jitter_ms" : 37.8,
           "loss_pct" : 0,
-          "score" : 69.3,
-          "tested_at" : "2026-12-28T10:25:18Z",
-          "up_mbps" : 6.62
+          "score" : 72.5,
+          "tested_at" : "2026-12-28T10:48:43Z",
+          "up_mbps" : 6.21
         }
       },
       "port" : 443,
-      "provider" : "Iomart Managed Services Limited",
-      "provider_id" : "iomart-managed-services-limited",
+      "provider" : "Private Customer",
+      "provider_id" : "private-customer",
       "region" : "GB",
-      "score" : 69.3
+      "score" : 72.5
     },
     {
-      "colo" : "AMS",
+      "colo" : "FRA",
       "edge" : false,
-      "ip" : "146.103.96.54",
-      "isp" : "Amsterdam, Netherlands",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 419.2,
-          "down_mbps" : 3.77,
-          "jitter_ms" : 39.2,
-          "loss_pct" : 0,
-          "score" : 69.3,
-          "tested_at" : "2026-12-28T10:25:21Z",
-          "up_mbps" : 5.77
-        }
-      },
-      "port" : 443,
-      "provider" : "Amsterdam, Netherlands",
-      "provider_id" : "amsterdam-netherlands",
-      "region" : "NL",
-      "score" : 69.3
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "188.93.140.230",
-      "isp" : "Prinode AB",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 431.5,
-          "down_mbps" : 2.26,
-          "jitter_ms" : 8,
-          "loss_pct" : 0,
-          "score" : 69.3,
-          "tested_at" : "2026-12-28T10:25:38Z",
-          "up_mbps" : 4.41
-        }
-      },
-      "port" : 443,
-      "provider" : "Prinode AB",
-      "provider_id" : "prinode-ab",
-      "region" : "SE",
-      "score" : 69.3
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "31.192.244.235",
-      "isp" : "Baxet Group Inc.",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 436.6,
-          "down_mbps" : 5.26,
-          "jitter_ms" : 27.6,
-          "loss_pct" : 0,
-          "score" : 69.3,
-          "tested_at" : "2026-12-28T10:25:36Z",
-          "up_mbps" : 2.47
-        }
-      },
-      "port" : 443,
-      "provider" : "Baxet Group Inc.",
-      "provider_id" : "baxet-group-inc",
-      "region" : "SE",
-      "score" : 69.3
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "5.101.118.146",
-      "isp" : "IPv6 network for hosting services",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 437.9,
-          "down_mbps" : 5.78,
-          "jitter_ms" : 35.7,
-          "loss_pct" : 0,
-          "score" : 69.3,
-          "tested_at" : "2026-12-28T10:25:37Z",
-          "up_mbps" : 3.11
-        }
-      },
-      "port" : 443,
-      "provider" : "IPv6 network for hosting services",
-      "provider_id" : "ipv6-network-for-hosting-services",
-      "region" : "EE",
-      "score" : 69.3
-    },
-    {
-      "colo" : "AMS",
-      "edge" : false,
-      "ip" : "103.54.18.47",
-      "isp" : "CLODO CLOUD SERVICE CO. L.L.C",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 424.3,
-          "down_mbps" : 7.19,
-          "jitter_ms" : 69.6,
-          "loss_pct" : 0,
-          "score" : 69.2,
-          "tested_at" : "2026-12-28T10:25:21Z",
-          "up_mbps" : 6.71
-        }
-      },
-      "port" : 443,
-      "provider" : "CLODO CLOUD SERVICE CO. L.L.C",
-      "provider_id" : "clodo-cloud-service-co-l-l-c",
-      "region" : "NL",
-      "score" : 69.2
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "147.45.76.230",
+      "ip" : "138.124.89.144",
       "isp" : "AEZA GROUP LLC",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 446.9,
-          "down_mbps" : 2.95,
-          "jitter_ms" : 24.1,
+          "delay_ms" : 446.4,
+          "down_mbps" : 5.08,
+          "jitter_ms" : 8.4,
           "loss_pct" : 0,
-          "score" : 69.1,
-          "tested_at" : "2026-12-28T10:25:34Z",
-          "up_mbps" : 5.87
+          "score" : 72.2,
+          "tested_at" : "2026-12-28T10:48:37Z",
+          "up_mbps" : 5.92
         }
       },
       "port" : 443,
       "provider" : "AEZA GROUP LLC",
       "provider_id" : "aeza-group-llc",
       "region" : "GB",
-      "score" : 69.1
+      "score" : 72.2
     },
     {
-      "colo" : "ARN",
+      "colo" : "LHR",
       "edge" : false,
-      "ip" : "31.56.113.17",
-      "isp" : "CGI GLOBAL LIMITED",
+      "ip" : "172.187.200.28",
+      "isp" : "Microsoft Limited",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 450,
-          "down_mbps" : 3.31,
-          "jitter_ms" : 21.1,
+          "delay_ms" : 352.4,
+          "down_mbps" : 7.14,
+          "jitter_ms" : 40.1,
           "loss_pct" : 0,
-          "score" : 68.9,
-          "tested_at" : "2026-12-28T10:25:34Z",
-          "up_mbps" : 4.36
+          "score" : 72.2,
+          "tested_at" : "2026-12-28T10:48:46Z",
+          "up_mbps" : 3.28
         }
       },
       "port" : 443,
-      "provider" : "CGI GLOBAL LIMITED",
-      "provider_id" : "cgi-global-limited",
-      "region" : "LV",
-      "score" : 68.9
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "173.249.15.173",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 401.1,
-          "down_mbps" : 8.78,
-          "jitter_ms" : 90.1,
-          "loss_pct" : 0,
-          "score" : 68.8,
-          "tested_at" : "2026-12-28T10:25:35Z",
-          "up_mbps" : 5.86
-        }
-      },
-      "port" : 443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 68.8
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "195.135.253.121",
-      "isp" : "SIA VEESP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 444.9,
-          "down_mbps" : 3.72,
-          "jitter_ms" : 40.4,
-          "loss_pct" : 0,
-          "score" : 68.8,
-          "tested_at" : "2026-12-28T10:25:18Z",
-          "up_mbps" : 6.73
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "LV",
-      "score" : 68.8
-    },
-    {
-      "colo" : "AMS",
-      "edge" : false,
-      "ip" : "45.159.188.177",
-      "isp" : "Hosting Solution Ltd.",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 358.1,
-          "down_mbps" : 6.42,
-          "jitter_ms" : 87,
-          "loss_pct" : 0,
-          "score" : 68.8,
-          "tested_at" : "2026-12-28T10:25:34Z",
-          "up_mbps" : 5
-        }
-      },
-      "port" : 443,
-      "provider" : "Hosting Solution Ltd.",
-      "provider_id" : "hosting-solution-ltd",
-      "region" : "NL",
-      "score" : 68.8
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "138.124.4.70",
-      "isp" : "Baykov Ilya Sergeevich",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 449.9,
-          "down_mbps" : 3.05,
-          "jitter_ms" : 27.5,
-          "loss_pct" : 0,
-          "score" : 68.7,
-          "tested_at" : "2026-12-28T10:25:37Z",
-          "up_mbps" : 5.34
-        }
-      },
-      "port" : 443,
-      "provider" : "Baykov Ilya Sergeevich",
-      "provider_id" : "baykov-ilya-sergeevich",
-      "region" : "EE",
-      "score" : 68.7
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "79.137.199.243",
-      "isp" : "Aeza Group LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 448.2,
-          "down_mbps" : 2.85,
-          "jitter_ms" : 28.9,
-          "loss_pct" : 0,
-          "score" : 68.6,
-          "tested_at" : "2026-12-28T10:25:25Z",
-          "up_mbps" : 6.08
-        }
-      },
-      "port" : 443,
-      "provider" : "Aeza Group LLC",
-      "provider_id" : "aeza-group-llc",
+      "provider" : "Microsoft Azure",
+      "provider_id" : "microsoft-azure",
       "region" : "GB",
-      "score" : 68.6
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "213.136.65.69",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 424.3,
-          "down_mbps" : 6.46,
-          "jitter_ms" : 76.7,
-          "loss_pct" : 0,
-          "score" : 68.5,
-          "tested_at" : "2026-12-28T10:25:32Z",
-          "up_mbps" : 6.72
-        }
-      },
-      "port" : 8443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 68.5
-    },
-    {
-      "colo" : "AMS",
-      "edge" : false,
-      "ip" : "78.40.196.36",
-      "isp" : "Servers Tech Fzco",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 391,
-          "down_mbps" : 3.27,
-          "jitter_ms" : 53.3,
-          "loss_pct" : 0,
-          "score" : 68.5,
-          "tested_at" : "2026-12-28T10:25:24Z",
-          "up_mbps" : 5.66
-        }
-      },
-      "port" : 8443,
-      "provider" : "Servers Tech Fzco",
-      "provider_id" : "servers-tech-fzco",
-      "region" : "NL",
-      "score" : 68.5
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "185.242.107.169",
-      "isp" : "Veesp datacenter clients",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 383.6,
-          "down_mbps" : 1.81,
-          "jitter_ms" : 35.4,
-          "loss_pct" : 0,
-          "score" : 68.4,
-          "tested_at" : "2026-12-28T10:25:30Z",
-          "up_mbps" : 6.11
-        }
-      },
-      "port" : 443,
-      "provider" : "Veesp datacenter clients",
-      "provider_id" : "veesp-datacenter-clients",
-      "region" : "LV",
-      "score" : 68.4
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
-      "ip" : "185.23.236.202",
-      "isp" : "HexCore cloud s.r.o.",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 454,
-          "down_mbps" : 4.86,
-          "jitter_ms" : 39.6,
-          "loss_pct" : 0,
-          "score" : 68.3,
-          "tested_at" : "2026-12-28T10:25:33Z",
-          "up_mbps" : 3.63
-        }
-      },
-      "port" : 443,
-      "provider" : "HexCore cloud s.r.o.",
-      "provider_id" : "hexcore-cloud-s-r-o",
-      "region" : "EE",
-      "score" : 68.3
-    },
-    {
-      "colo" : "MRS",
-      "edge" : false,
-      "ip" : "2.7.113.69",
-      "isp" : "POP GRE",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 464.9,
-          "down_mbps" : 2.91,
-          "jitter_ms" : 24,
-          "loss_pct" : 0,
-          "score" : 68.3,
-          "tested_at" : "2026-12-28T10:25:21Z",
-          "up_mbps" : 5.15
-        }
-      },
-      "port" : 443,
-      "provider" : "POP GRE",
-      "provider_id" : "pop-gre",
-      "region" : "FR",
-      "score" : 68.3
-    },
-    {
-      "colo" : "CDG",
-      "edge" : false,
-      "ip" : "95.182.88.221",
-      "isp" : "as56971 network",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 443.1,
-          "down_mbps" : 2.47,
-          "jitter_ms" : 22.8,
-          "loss_pct" : 0,
-          "score" : 68.3,
-          "tested_at" : "2026-12-28T10:25:28Z",
-          "up_mbps" : 5.02
-        }
-      },
-      "port" : 443,
-      "provider" : "as56971 network",
-      "provider_id" : "as56971-network",
-      "region" : "FR",
-      "score" : 68.3
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "138.124.117.179",
-      "isp" : "AEZA GROUP LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 404.1,
-          "down_mbps" : 2.4,
-          "jitter_ms" : 41,
-          "loss_pct" : 0,
-          "score" : 68.1,
-          "tested_at" : "2026-12-28T10:25:32Z",
-          "up_mbps" : 5.82
-        }
-      },
-      "port" : 443,
-      "provider" : "AEZA GROUP LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 68.1
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "79.137.195.29",
-      "isp" : "Aeza Group LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 437.8,
-          "down_mbps" : 6.02,
-          "jitter_ms" : 48.1,
-          "loss_pct" : 0,
-          "score" : 68.1,
-          "tested_at" : "2026-12-28T10:25:37Z",
-          "up_mbps" : 2.62
-        }
-      },
-      "port" : 8443,
-      "provider" : "Aeza Group LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 68.1
+      "score" : 72.2
     },
     {
       "colo" : "AMS",
@@ -1181,43 +146,43 @@
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 393.3,
-          "down_mbps" : 2.82,
-          "jitter_ms" : 54.8,
+          "delay_ms" : 351.3,
+          "down_mbps" : 2.64,
+          "jitter_ms" : 21.8,
           "loss_pct" : 0,
-          "score" : 68,
-          "tested_at" : "2026-12-28T10:25:23Z",
-          "up_mbps" : 6.31
+          "score" : 71.8,
+          "tested_at" : "2026-12-28T10:48:34Z",
+          "up_mbps" : 6.88
         }
       },
       "port" : 443,
       "provider" : "RouterHosting LLC",
       "provider_id" : "routerhosting-llc",
       "region" : "NL",
-      "score" : 68
+      "score" : 71.8
     },
     {
       "colo" : "TLL",
       "edge" : false,
-      "ip" : "38.180.10.173",
-      "isp" : "3NT SOLUTIONS LLP",
+      "ip" : "94.156.236.118",
+      "isp" : "Baykov Ilya Sergeevich",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 440,
-          "down_mbps" : 5.06,
-          "jitter_ms" : 28,
+          "delay_ms" : 440.8,
+          "down_mbps" : 5.73,
+          "jitter_ms" : 12.2,
           "loss_pct" : 0,
-          "score" : 68,
-          "tested_at" : "2026-12-28T10:25:27Z",
-          "up_mbps" : 1.33
+          "score" : 71.4,
+          "tested_at" : "2026-12-28T10:48:48Z",
+          "up_mbps" : 3.57
         }
       },
       "port" : 443,
-      "provider" : "3NT SOLUTIONS LLP",
-      "provider_id" : "3nt-solutions-llp",
+      "provider" : "Baykov Ilya Sergeevich",
+      "provider_id" : "baykov-ilya-sergeevich",
       "region" : "EE",
-      "score" : 68
+      "score" : 71.4
     },
     {
       "colo" : "TLL",
@@ -1227,66 +192,894 @@
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 462.8,
-          "down_mbps" : 2.01,
-          "jitter_ms" : 16.9,
+          "delay_ms" : 442.7,
+          "down_mbps" : 6.71,
+          "jitter_ms" : 20.7,
           "loss_pct" : 0,
-          "score" : 67.8,
-          "tested_at" : "2026-12-28T10:25:24Z",
-          "up_mbps" : 5.55
+          "score" : 71.3,
+          "tested_at" : "2026-12-28T10:48:34Z",
+          "up_mbps" : 3.53
         }
       },
       "port" : 443,
       "provider" : "HexCore cloud s.r.o.",
       "provider_id" : "hexcore-cloud-s-r-o",
       "region" : "EE",
-      "score" : 67.8
+      "score" : 71.3
     },
     {
-      "colo" : "CDG",
+      "colo" : "ARN",
       "edge" : false,
-      "ip" : "46.8.225.73",
-      "isp" : "CGI GLOBAL LIMITED",
+      "ip" : "195.20.208.4",
+      "isp" : "Friendhosting LTD",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 426.6,
-          "down_mbps" : 4.57,
-          "jitter_ms" : 63,
+          "delay_ms" : 429.6,
+          "down_mbps" : 4.32,
+          "jitter_ms" : 16.5,
           "loss_pct" : 0,
-          "score" : 67.8,
-          "tested_at" : "2026-12-28T10:25:24Z",
-          "up_mbps" : 5.58
+          "score" : 71.2,
+          "tested_at" : "2026-12-28T10:48:22Z",
+          "up_mbps" : 5.35
         }
       },
-      "port" : 2053,
-      "provider" : "CGI GLOBAL LIMITED",
-      "provider_id" : "cgi-global-limited",
-      "region" : "FR",
-      "score" : 67.8
+      "port" : 443,
+      "provider" : "Friendhosting LTD",
+      "provider_id" : "friendhosting-ltd",
+      "region" : "LV",
+      "score" : 71.2
     },
     {
       "colo" : "FRA",
       "edge" : false,
-      "ip" : "193.39.143.122",
-      "isp" : "LeaseWeb Netherlands B.V.",
+      "ip" : "94.228.160.83",
+      "isp" : "NetCrafters OU",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 379.3,
-          "down_mbps" : 1.88,
-          "jitter_ms" : 49.7,
+          "delay_ms" : 397.6,
+          "down_mbps" : 7.32,
+          "jitter_ms" : 58.5,
           "loss_pct" : 0,
-          "score" : 67.7,
-          "tested_at" : "2026-12-28T10:25:27Z",
-          "up_mbps" : 6.59
+          "score" : 71.2,
+          "tested_at" : "2026-12-28T10:48:36Z",
+          "up_mbps" : 6.81
         }
       },
       "port" : 443,
-      "provider" : "LeaseWeb",
-      "provider_id" : "leaseweb",
+      "provider" : "NetCrafters OU",
+      "provider_id" : "netcrafters-ou",
+      "region" : "GB",
+      "score" : 71.2
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "185.182.186.175",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 416.7,
+          "down_mbps" : 7.08,
+          "jitter_ms" : 49.1,
+          "loss_pct" : 0,
+          "score" : 71.1,
+          "tested_at" : "2026-12-28T10:48:19Z",
+          "up_mbps" : 6.91
+        }
+      },
+      "port" : 8443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
+      "score" : 71.1
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "147.45.71.171",
+      "isp" : "AEZA GROUP LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 379.1,
+          "down_mbps" : 5.2,
+          "jitter_ms" : 44.6,
+          "loss_pct" : 0,
+          "score" : 71,
+          "tested_at" : "2026-12-28T10:48:47Z",
+          "up_mbps" : 6.01
+        }
+      },
+      "port" : 443,
+      "provider" : "AEZA GROUP LLC",
+      "provider_id" : "aeza-group-llc",
+      "region" : "GB",
+      "score" : 71
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "185.123.53.176",
+      "isp" : "BlueVPS OU",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 423.5,
+          "down_mbps" : 6.53,
+          "jitter_ms" : 49,
+          "loss_pct" : 0,
+          "score" : 70.7,
+          "tested_at" : "2026-12-28T10:48:19Z",
+          "up_mbps" : 6.67
+        }
+      },
+      "port" : 443,
+      "provider" : "BlueVPS OU",
+      "provider_id" : "bluevps-ou",
+      "region" : "EE",
+      "score" : 70.7
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "138.124.4.70",
+      "isp" : "Baykov Ilya Sergeevich",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 439.2,
+          "down_mbps" : 4.47,
+          "jitter_ms" : 21,
+          "loss_pct" : 0,
+          "score" : 70.6,
+          "tested_at" : "2026-12-28T10:48:30Z",
+          "up_mbps" : 5.17
+        }
+      },
+      "port" : 443,
+      "provider" : "Baykov Ilya Sergeevich",
+      "provider_id" : "baykov-ilya-sergeevich",
+      "region" : "EE",
+      "score" : 70.6
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "159.253.21.82",
+      "isp" : "IPv6 network for hosting services",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 438.4,
+          "down_mbps" : 3.68,
+          "jitter_ms" : 19.3,
+          "loss_pct" : 0,
+          "score" : 70.5,
+          "tested_at" : "2026-12-28T10:48:23Z",
+          "up_mbps" : 6.14
+        }
+      },
+      "port" : 443,
+      "provider" : "IPv6 network for hosting services",
+      "provider_id" : "ipv6-network-for-hosting-services",
+      "region" : "EE",
+      "score" : 70.5
+    },
+    {
+      "colo" : "AMS",
+      "edge" : false,
+      "ip" : "78.40.196.36",
+      "isp" : "Servers Tech Fzco",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 441.4,
+          "down_mbps" : 5.31,
+          "jitter_ms" : 31,
+          "loss_pct" : 0,
+          "score" : 70.5,
+          "tested_at" : "2026-12-28T10:48:31Z",
+          "up_mbps" : 5.57
+        }
+      },
+      "port" : 8443,
+      "provider" : "Servers Tech Fzco",
+      "provider_id" : "servers-tech-fzco",
+      "region" : "NL",
+      "score" : 70.5
+    },
+    {
+      "colo" : "AMS",
+      "edge" : false,
+      "ip" : "144.124.237.204",
+      "isp" : "Servers Tech Fzco",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 453,
+          "down_mbps" : 3.77,
+          "jitter_ms" : 14.7,
+          "loss_pct" : 0,
+          "score" : 70.4,
+          "tested_at" : "2026-12-28T10:48:43Z",
+          "up_mbps" : 5.68
+        }
+      },
+      "port" : 443,
+      "provider" : "Servers Tech Fzco",
+      "provider_id" : "servers-tech-fzco",
+      "region" : "NL",
+      "score" : 70.4
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "173.249.16.202",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 369.6,
+          "down_mbps" : 3.82,
+          "jitter_ms" : 46.5,
+          "loss_pct" : 0,
+          "score" : 70.3,
+          "tested_at" : "2026-12-28T10:48:37Z",
+          "up_mbps" : 6.27
+        }
+      },
+      "port" : 443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
+      "score" : 70.3
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "185.207.67.54",
+      "isp" : "Timeweb, LLP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 447.9,
+          "down_mbps" : 4.2,
+          "jitter_ms" : 23.6,
+          "loss_pct" : 0,
+          "score" : 70.2,
+          "tested_at" : "2026-12-28T10:48:24Z",
+          "up_mbps" : 5.61
+        }
+      },
+      "port" : 443,
+      "provider" : "Timeweb, LLP",
+      "provider_id" : "timeweb-llp",
+      "region" : "NL",
+      "score" : 70.2
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "45.158.169.78",
+      "isp" : "as56971 network",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 460.5,
+          "down_mbps" : 3.99,
+          "jitter_ms" : 16,
+          "loss_pct" : 0,
+          "score" : 70.1,
+          "tested_at" : "2026-12-28T10:48:44Z",
+          "up_mbps" : 5.33
+        }
+      },
+      "port" : 443,
+      "provider" : "as56971 network",
+      "provider_id" : "as56971-network",
+      "region" : "LV",
+      "score" : 70.1
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "104.252.127.58",
+      "isp" : "Subnet Digital LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 440.7,
+          "down_mbps" : 4.76,
+          "jitter_ms" : 30.1,
+          "loss_pct" : 0,
+          "score" : 70,
+          "tested_at" : "2026-12-28T10:48:37Z",
+          "up_mbps" : 4.9
+        }
+      },
+      "port" : 443,
+      "provider" : "Subnet Digital LLC",
+      "provider_id" : "subnet-digital-llc",
+      "region" : "LV",
+      "score" : 70
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "62.60.157.162",
+      "isp" : "AEZA GROUP LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 403.4,
+          "down_mbps" : 5.42,
+          "jitter_ms" : 53.6,
+          "loss_pct" : 0,
+          "score" : 70,
+          "tested_at" : "2026-12-28T10:48:39Z",
+          "up_mbps" : 5.84
+        }
+      },
+      "port" : 443,
+      "provider" : "AEZA GROUP LLC",
+      "provider_id" : "aeza-group-llc",
+      "region" : "GB",
+      "score" : 70
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "31.220.86.54",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 416.8,
+          "down_mbps" : 5.71,
+          "jitter_ms" : 56.7,
+          "loss_pct" : 0,
+          "score" : 69.7,
+          "tested_at" : "2026-12-28T10:48:40Z",
+          "up_mbps" : 6.49
+        }
+      },
+      "port" : 443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
+      "score" : 69.7
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "38.180.10.173",
+      "isp" : "3NT SOLUTIONS LLP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 449.6,
+          "down_mbps" : 4.44,
+          "jitter_ms" : 28.7,
+          "loss_pct" : 0,
+          "score" : 69.7,
+          "tested_at" : "2026-12-28T10:48:34Z",
+          "up_mbps" : 5.19
+        }
+      },
+      "port" : 443,
+      "provider" : "3NT SOLUTIONS LLP",
+      "provider_id" : "3nt-solutions-llp",
+      "region" : "EE",
+      "score" : 69.7
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "38.180.248.108",
+      "isp" : "Wavecom Infrastructure",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 448.8,
+          "down_mbps" : 5.35,
+          "jitter_ms" : 41.9,
+          "loss_pct" : 0,
+          "score" : 69.5,
+          "tested_at" : "2026-12-28T10:48:26Z",
+          "up_mbps" : 5.51
+        }
+      },
+      "port" : 443,
+      "provider" : "Wavecom Infrastructure",
+      "provider_id" : "wavecom-infrastructure",
+      "region" : "EE",
+      "score" : 69.5
+    },
+    {
+      "colo" : "MRS",
+      "edge" : false,
+      "ip" : "2.7.113.69",
+      "isp" : "POP GRE",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 444,
+          "down_mbps" : 4.17,
+          "jitter_ms" : 27.4,
+          "loss_pct" : 0,
+          "score" : 69.4,
+          "tested_at" : "2026-12-28T10:48:33Z",
+          "up_mbps" : 4.34
+        }
+      },
+      "port" : 443,
+      "provider" : "POP GRE",
+      "provider_id" : "pop-gre",
+      "region" : "FR",
+      "score" : 69.4
+    },
+    {
+      "colo" : "AMS",
+      "edge" : false,
+      "ip" : "45.159.188.177",
+      "isp" : "Hosting Solution Ltd.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 424,
+          "down_mbps" : 5.09,
+          "jitter_ms" : 54.8,
+          "loss_pct" : 0,
+          "score" : 69.3,
+          "tested_at" : "2026-12-28T10:48:30Z",
+          "up_mbps" : 6.56
+        }
+      },
+      "port" : 443,
+      "provider" : "Hosting Solution Ltd.",
+      "provider_id" : "hosting-solution-ltd",
+      "region" : "NL",
+      "score" : 69.3
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "13.140.161.73",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 409.6,
+          "down_mbps" : 7.11,
+          "jitter_ms" : 77.4,
+          "loss_pct" : 0,
+          "score" : 69.2,
+          "tested_at" : "2026-12-28T10:48:21Z",
+          "up_mbps" : 6.85
+        }
+      },
+      "port" : 8443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
+      "score" : 69.2
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "62.182.192.194",
+      "isp" : "SIA VEESP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 352.9,
+          "down_mbps" : 3.34,
+          "jitter_ms" : 42.2,
+          "loss_pct" : 0,
+          "score" : 69.2,
+          "tested_at" : "2026-12-28T10:48:46Z",
+          "up_mbps" : 3.35
+        }
+      },
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "SE",
+      "score" : 69.2
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "62.182.198.85",
+      "isp" : "SIA VEESP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 337,
+          "down_mbps" : 1.88,
+          "jitter_ms" : 32.8,
+          "loss_pct" : 0,
+          "score" : 69.1,
+          "tested_at" : "2026-12-28T10:48:38Z",
+          "up_mbps" : 4.11
+        }
+      },
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "SE",
+      "score" : 69.1
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "185.242.107.169",
+      "isp" : "Veesp datacenter clients",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 413.7,
+          "down_mbps" : 7.31,
+          "jitter_ms" : 76.8,
+          "loss_pct" : 0,
+          "score" : 68.8,
+          "tested_at" : "2026-12-28T10:48:32Z",
+          "up_mbps" : 5.52
+        }
+      },
+      "port" : 443,
+      "provider" : "Veesp datacenter clients",
+      "provider_id" : "veesp-datacenter-clients",
+      "region" : "LV",
+      "score" : 68.8
+    },
+    {
+      "colo" : "AMS",
+      "edge" : false,
+      "ip" : "37.122.148.17",
+      "isp" : "ROCKHOSTER PRIVATE LIMITED",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 423.7,
+          "down_mbps" : 3.35,
+          "jitter_ms" : 26.2,
+          "loss_pct" : 0,
+          "score" : 68.8,
+          "tested_at" : "2026-12-28T10:48:45Z",
+          "up_mbps" : 3.51
+        }
+      },
+      "port" : 443,
+      "provider" : "ROCKHOSTER PRIVATE LIMITED",
+      "provider_id" : "rockhoster-private-limited",
+      "region" : "FR",
+      "score" : 68.8
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "45.43.78.25",
+      "isp" : "SIA VEESP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 404.4,
+          "down_mbps" : 5.68,
+          "jitter_ms" : 67.7,
+          "loss_pct" : 0,
+          "score" : 68.8,
+          "tested_at" : "2026-12-28T10:48:43Z",
+          "up_mbps" : 5.56
+        }
+      },
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "LV",
+      "score" : 68.8
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "217.78.239.50",
+      "isp" : "HexCore cloud s.r.o.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 482.5,
+          "down_mbps" : 4.97,
+          "jitter_ms" : 35.1,
+          "loss_pct" : 0,
+          "score" : 68.7,
+          "tested_at" : "2026-12-28T10:48:26Z",
+          "up_mbps" : 5.48
+        }
+      },
+      "port" : 443,
+      "provider" : "HexCore cloud s.r.o.",
+      "provider_id" : "hexcore-cloud-s-r-o",
+      "region" : "EE",
+      "score" : 68.7
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "5.101.118.146",
+      "isp" : "IPv6 network for hosting services",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 405.8,
+          "down_mbps" : 4.73,
+          "jitter_ms" : 64,
+          "loss_pct" : 0,
+          "score" : 68.5,
+          "tested_at" : "2026-12-28T10:48:27Z",
+          "up_mbps" : 5.77
+        }
+      },
+      "port" : 443,
+      "provider" : "IPv6 network for hosting services",
+      "provider_id" : "ipv6-network-for-hosting-services",
+      "region" : "EE",
+      "score" : 68.5
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "95.182.81.158",
+      "isp" : "Cloud Software - FZCO",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 439.9,
+          "down_mbps" : 4.75,
+          "jitter_ms" : 56.2,
+          "loss_pct" : 0,
+          "score" : 68.5,
+          "tested_at" : "2026-12-28T10:48:40Z",
+          "up_mbps" : 6.6
+        }
+      },
+      "port" : 2053,
+      "provider" : "Cloud Software - FZCO",
+      "provider_id" : "cloud-software-fzco",
+      "region" : "FR",
+      "score" : 68.5
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "31.192.244.235",
+      "isp" : "Baxet Group Inc.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 413.5,
+          "down_mbps" : 4.61,
+          "jitter_ms" : 59.4,
+          "loss_pct" : 0,
+          "score" : 68.4,
+          "tested_at" : "2026-12-28T10:48:27Z",
+          "up_mbps" : 5.42
+        }
+      },
+      "port" : 443,
+      "provider" : "Baxet Group Inc.",
+      "provider_id" : "baxet-group-inc",
+      "region" : "SE",
+      "score" : 68.4
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "185.250.37.47",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 453.1,
+          "down_mbps" : 3.75,
+          "jitter_ms" : 44.3,
+          "loss_pct" : 0,
+          "score" : 68.3,
+          "tested_at" : "2026-12-28T10:48:44Z",
+          "up_mbps" : 6.34
+        }
+      },
+      "port" : 443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
+      "score" : 68.3
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "46.8.225.44",
+      "isp" : "as56971 network",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 398.2,
+          "down_mbps" : 3.98,
+          "jitter_ms" : 37.7,
+          "loss_pct" : 0,
+          "score" : 68.2,
+          "tested_at" : "2026-12-28T10:48:37Z",
+          "up_mbps" : 2.02
+        }
+      },
+      "port" : 443,
+      "provider" : "as56971 network",
+      "provider_id" : "as56971-network",
+      "region" : "FR",
+      "score" : 68.2
+    },
+    {
+      "colo" : "AMS",
+      "edge" : false,
+      "ip" : "194.164.32.101",
+      "isp" : "Servers Tech Fzco",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 390.4,
+          "down_mbps" : 3.84,
+          "jitter_ms" : 53.2,
+          "loss_pct" : 0,
+          "score" : 68,
+          "tested_at" : "2026-12-28T10:48:26Z",
+          "up_mbps" : 3.24
+        }
+      },
+      "port" : 443,
+      "provider" : "Servers Tech Fzco",
+      "provider_id" : "servers-tech-fzco",
+      "region" : "NL",
+      "score" : 68
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "147.45.76.230",
+      "isp" : "AEZA GROUP LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 450.4,
+          "down_mbps" : 2.13,
+          "jitter_ms" : 17,
+          "loss_pct" : 0,
+          "score" : 67.7,
+          "tested_at" : "2026-12-28T10:48:29Z",
+          "up_mbps" : 4.1
+        }
+      },
+      "port" : 443,
+      "provider" : "AEZA GROUP LLC",
+      "provider_id" : "aeza-group-llc",
       "region" : "GB",
       "score" : 67.7
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "89.125.76.10",
+      "isp" : "Baxet Group Inc.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 485.1,
+          "down_mbps" : 3.35,
+          "jitter_ms" : 29.3,
+          "loss_pct" : 0,
+          "score" : 67.6,
+          "tested_at" : "2026-12-28T10:48:44Z",
+          "up_mbps" : 5.21
+        }
+      },
+      "port" : 443,
+      "provider" : "Baxet Group Inc.",
+      "provider_id" : "baxet-group-inc",
+      "region" : "SE",
+      "score" : 67.6
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "138.124.117.179",
+      "isp" : "AEZA GROUP LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 411.5,
+          "down_mbps" : 3.3,
+          "jitter_ms" : 62.5,
+          "loss_pct" : 0,
+          "score" : 67.4,
+          "tested_at" : "2026-12-28T10:48:33Z",
+          "up_mbps" : 6.42
+        }
+      },
+      "port" : 443,
+      "provider" : "AEZA GROUP LLC",
+      "provider_id" : "aeza-group-llc",
+      "region" : "GB",
+      "score" : 67.4
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "138.124.4.38",
+      "isp" : "Baykov Ilya Sergeevich",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 482.4,
+          "down_mbps" : 2.39,
+          "jitter_ms" : 13.4,
+          "loss_pct" : 0,
+          "score" : 67.4,
+          "tested_at" : "2026-12-28T10:48:24Z",
+          "up_mbps" : 3.79
+        }
+      },
+      "port" : 443,
+      "provider" : "Baykov Ilya Sergeevich",
+      "provider_id" : "baykov-ilya-sergeevich",
+      "region" : "EE",
+      "score" : 67.4
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "194.24.161.199",
+      "isp" : "Layer7 Networks Datacenter location PAR1 France",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 415.1,
+          "down_mbps" : 5.63,
+          "jitter_ms" : 81.5,
+          "loss_pct" : 0,
+          "score" : 67.4,
+          "tested_at" : "2026-12-28T10:48:23Z",
+          "up_mbps" : 5.71
+        }
+      },
+      "port" : 8443,
+      "provider" : "Layer7 Networks Datacenter location PAR1 France",
+      "provider_id" : "layer7-networks-datacenter-location-par1-france",
+      "region" : "FR",
+      "score" : 67.4
+    },
+    {
+      "colo" : "LHR",
+      "edge" : false,
+      "ip" : "172.166.113.27",
+      "isp" : "Microsoft Limited",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 428.6,
+          "down_mbps" : 5.45,
+          "jitter_ms" : 69.5,
+          "loss_pct" : 0,
+          "score" : 67.3,
+          "tested_at" : "2026-12-28T10:48:19Z",
+          "up_mbps" : 4.38
+        }
+      },
+      "port" : 443,
+      "provider" : "Microsoft Azure",
+      "provider_id" : "microsoft-azure",
+      "region" : "GB",
+      "score" : 67.3
     },
     {
       "colo" : "AMS",
@@ -1296,65 +1089,88 @@
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 427.2,
-          "down_mbps" : 5.77,
-          "jitter_ms" : 80,
+          "delay_ms" : 390.6,
+          "down_mbps" : 3.61,
+          "jitter_ms" : 74.3,
           "loss_pct" : 0,
-          "score" : 67.6,
-          "tested_at" : "2026-12-28T10:25:38Z",
-          "up_mbps" : 6.47
+          "score" : 67.2,
+          "tested_at" : "2026-12-28T10:48:35Z",
+          "up_mbps" : 5.76
         }
       },
       "port" : 8443,
       "provider" : "Servers Tech Fzco",
       "provider_id" : "servers-tech-fzco",
       "region" : "NL",
-      "score" : 67.6
+      "score" : 67.2
     },
     {
-      "colo" : "AMS",
+      "colo" : "CDG",
       "edge" : false,
-      "ip" : "146.103.96.164",
-      "isp" : "Amsterdam, Netherlands",
+      "ip" : "95.182.88.221",
+      "isp" : "as56971 network",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 463.1,
-          "down_mbps" : 3.75,
-          "jitter_ms" : 47.2,
+          "delay_ms" : 441.1,
+          "down_mbps" : 2.53,
+          "jitter_ms" : 38.5,
           "loss_pct" : 0,
-          "score" : 67.4,
-          "tested_at" : "2026-12-28T10:25:21Z",
-          "up_mbps" : 5.49
+          "score" : 67.2,
+          "tested_at" : "2026-12-28T10:48:32Z",
+          "up_mbps" : 5.06
         }
       },
       "port" : 443,
-      "provider" : "Amsterdam, Netherlands",
-      "provider_id" : "amsterdam-netherlands",
-      "region" : "NL",
-      "score" : 67.4
+      "provider" : "as56971 network",
+      "provider_id" : "as56971-network",
+      "region" : "FR",
+      "score" : 67.2
     },
     {
-      "colo" : "LHR",
+      "colo" : "TLL",
       "edge" : false,
-      "ip" : "144.31.58.51",
-      "isp" : "Baxet Group Inc.",
+      "ip" : "213.165.34.40",
+      "isp" : "AEZA GROUP LLC",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 444.2,
-          "down_mbps" : 1.69,
-          "jitter_ms" : 28.7,
+          "delay_ms" : 452.2,
+          "down_mbps" : 1.67,
+          "jitter_ms" : 23.3,
           "loss_pct" : 0,
           "score" : 67.1,
-          "tested_at" : "2026-12-28T10:25:44Z",
-          "up_mbps" : 5.76
+          "tested_at" : "2026-12-28T10:48:22Z",
+          "up_mbps" : 5.37
         }
       },
-      "port" : 8443,
-      "provider" : "Baxet Group Inc.",
-      "provider_id" : "baxet-group-inc",
+      "port" : 443,
+      "provider" : "AEZA GROUP LLC",
+      "provider_id" : "aeza-group-llc",
       "region" : "GB",
+      "score" : 67.1
+    },
+    {
+      "colo" : "VNO",
+      "edge" : false,
+      "ip" : "216.173.71.187",
+      "isp" : "SIA VEESP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 399.8,
+          "down_mbps" : 2.47,
+          "jitter_ms" : 22,
+          "loss_pct" : 0,
+          "score" : 67.1,
+          "tested_at" : "2026-12-28T10:48:21Z",
+          "up_mbps" : 1.22
+        }
+      },
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "LV",
       "score" : 67.1
     },
     {
@@ -1365,641 +1181,43 @@
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 370.6,
-          "down_mbps" : 2.23,
-          "jitter_ms" : 64.9,
-          "loss_pct" : 0,
-          "score" : 67.1,
-          "tested_at" : "2026-12-28T10:25:30Z",
-          "up_mbps" : 7.28
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "SE",
-      "score" : 67.1
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "94.228.160.83",
-      "isp" : "NetCrafters OU",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 412.5,
-          "down_mbps" : 3.43,
-          "jitter_ms" : 65,
-          "loss_pct" : 0,
-          "score" : 67.1,
-          "tested_at" : "2026-12-28T10:25:39Z",
-          "up_mbps" : 5.64
-        }
-      },
-      "port" : 443,
-      "provider" : "NetCrafters OU",
-      "provider_id" : "netcrafters-ou",
-      "region" : "GB",
-      "score" : 67.1
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "104.252.127.58",
-      "isp" : "Subnet Digital LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 511.6,
-          "down_mbps" : 4.56,
-          "jitter_ms" : 38.5,
+          "delay_ms" : 389.5,
+          "down_mbps" : 5.23,
+          "jitter_ms" : 88.9,
           "loss_pct" : 0,
           "score" : 66.9,
-          "tested_at" : "2026-12-28T10:25:23Z",
-          "up_mbps" : 4.6
-        }
-      },
-      "port" : 443,
-      "provider" : "Subnet Digital LLC",
-      "provider_id" : "subnet-digital-llc",
-      "region" : "LV",
-      "score" : 66.9
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "138.124.89.144",
-      "isp" : "AEZA GROUP LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 391.5,
-          "down_mbps" : 2.81,
-          "jitter_ms" : 37.8,
-          "loss_pct" : 0,
-          "score" : 66.7,
-          "tested_at" : "2026-12-28T10:25:35Z",
-          "up_mbps" : 1.6
-        }
-      },
-      "port" : 443,
-      "provider" : "AEZA GROUP LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 66.7
-    },
-    {
-      "colo" : "CDG",
-      "edge" : false,
-      "ip" : "173.249.16.202",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 457.8,
-          "down_mbps" : 1.87,
-          "jitter_ms" : 24.7,
-          "loss_pct" : 0,
-          "score" : 66.7,
-          "tested_at" : "2026-12-28T10:25:18Z",
-          "up_mbps" : 4.51
-        }
-      },
-      "port" : 443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 66.7
-    },
-    {
-      "colo" : "CDG",
-      "edge" : false,
-      "ip" : "46.8.225.44",
-      "isp" : "as56971 network",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 400.6,
-          "down_mbps" : 2.4,
-          "jitter_ms" : 47.5,
-          "loss_pct" : 0,
-          "score" : 66.5,
-          "tested_at" : "2026-12-28T10:25:42Z",
-          "up_mbps" : 3.09
-        }
-      },
-      "port" : 443,
-      "provider" : "as56971 network",
-      "provider_id" : "as56971-network",
-      "region" : "FR",
-      "score" : 66.5
-    },
-    {
-      "colo" : "VNO",
-      "edge" : false,
-      "ip" : "37.128.205.43",
-      "isp" : "SIA VEESP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 381.6,
-          "down_mbps" : 2.05,
-          "jitter_ms" : 70.9,
-          "loss_pct" : 0,
-          "score" : 66.4,
-          "tested_at" : "2026-12-28T10:25:28Z",
-          "up_mbps" : 6.8
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "LV",
-      "score" : 66.4
-    },
-    {
-      "colo" : "AMS",
-      "edge" : false,
-      "ip" : "213.232.114.173",
-      "isp" : "xTom GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 389.3,
-          "down_mbps" : 1.63,
-          "jitter_ms" : 54.3,
-          "loss_pct" : 0,
-          "score" : 66.1,
-          "tested_at" : "2026-12-28T10:25:41Z",
+          "tested_at" : "2026-12-28T10:48:36Z",
           "up_mbps" : 5.83
         }
       },
-      "port" : 8443,
-      "provider" : "xTom GmbH",
-      "provider_id" : "xtom-gmbh",
-      "region" : "NL",
-      "score" : 66.1
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "SE",
+      "score" : 66.9
     },
     {
       "colo" : "ARN",
       "edge" : false,
-      "ip" : "62.182.198.85",
+      "ip" : "94.242.59.214",
       "isp" : "SIA VEESP",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 380.7,
-          "down_mbps" : 0.71,
-          "jitter_ms" : 30.2,
+          "delay_ms" : 404.4,
+          "down_mbps" : 5.47,
+          "jitter_ms" : 98.1,
           "loss_pct" : 0,
-          "score" : 66,
-          "tested_at" : "2026-12-28T10:25:26Z",
-          "up_mbps" : 4.51
+          "score" : 66.6,
+          "tested_at" : "2026-12-28T10:48:21Z",
+          "up_mbps" : 6.73
         }
       },
       "port" : 443,
       "provider" : "SIA VEESP",
       "provider_id" : "sia-veesp",
       "region" : "SE",
-      "score" : 66
-    },
-    {
-      "colo" : "IST",
-      "edge" : false,
-      "ip" : "194.87.39.224",
-      "isp" : "Baxet Group Inc.",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 454.4,
-          "down_mbps" : 1.82,
-          "jitter_ms" : 46.4,
-          "loss_pct" : 0,
-          "score" : 65.9,
-          "tested_at" : "2026-12-28T09:50:11Z",
-          "up_mbps" : 6.86
-        }
-      },
-      "port" : 8443,
-      "provider" : "Baxet Group Inc.",
-      "provider_id" : "baxet-group-inc",
-      "region" : "TR",
-      "score" : 65.9
-    },
-    {
-      "colo" : "LHR",
-      "edge" : false,
-      "ip" : "45.32.180.58",
-      "isp" : "Vultr Holdings, LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 462.9,
-          "down_mbps" : 6.6,
-          "jitter_ms" : 89.4,
-          "loss_pct" : 0,
-          "score" : 65.9,
-          "tested_at" : "2026-12-28T10:05:06Z",
-          "up_mbps" : 5.9
-        }
-      },
-      "port" : 443,
-      "provider" : "Vultr",
-      "provider_id" : "vultr",
-      "region" : "GB",
-      "score" : 65.9
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "62.60.157.162",
-      "isp" : "AEZA GROUP LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 415,
-          "down_mbps" : 2.98,
-          "jitter_ms" : 71.3,
-          "loss_pct" : 0,
-          "score" : 65.9,
-          "tested_at" : "2026-12-28T10:05:35Z",
-          "up_mbps" : 5.4
-        }
-      },
-      "port" : 443,
-      "provider" : "AEZA GROUP LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 65.9
-    },
-    {
-      "colo" : "VNO",
-      "edge" : false,
-      "ip" : "13.140.17.122",
-      "isp" : "SIA VEESP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 447.8,
-          "down_mbps" : 5.06,
-          "jitter_ms" : 86,
-          "loss_pct" : 0,
-          "score" : 65.8,
-          "tested_at" : "2026-12-28T10:19:43Z",
-          "up_mbps" : 5.6
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "LV",
-      "score" : 65.8
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "157.173.121.92",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 405.4,
-          "down_mbps" : 5.51,
-          "jitter_ms" : 96.8,
-          "loss_pct" : 0,
-          "score" : 65.8,
-          "tested_at" : "2026-12-28T09:55:31Z",
-          "up_mbps" : 3.97
-        }
-      },
-      "port" : 443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 65.8
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "31.220.86.54",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 415.6,
-          "down_mbps" : 2.89,
-          "jitter_ms" : 79,
-          "loss_pct" : 0,
-          "score" : 65.8,
-          "tested_at" : "2026-12-28T09:54:04Z",
-          "up_mbps" : 7
-        }
-      },
-      "port" : 443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 65.8
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "150.241.101.194",
-      "isp" : "SERV.HOST GROUP LTD",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 703.4,
-          "down_mbps" : 7.46,
-          "jitter_ms" : 20.1,
-          "loss_pct" : 0,
-          "score" : 65.7,
-          "tested_at" : "2026-12-28T10:23:10Z",
-          "up_mbps" : 5.67
-        }
-      },
-      "port" : 443,
-      "provider" : "SERV.HOST GROUP LTD",
-      "provider_id" : "serv-host-group-ltd",
-      "region" : "EE",
-      "score" : 65.7
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "37.203.209.26",
-      "isp" : "Angelnet Limited",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 489.4,
-          "down_mbps" : 5.32,
-          "jitter_ms" : 70.9,
-          "loss_pct" : 0,
-          "score" : 65.7,
-          "tested_at" : "2026-12-28T10:25:38Z",
-          "up_mbps" : 5.59
-        }
-      },
-      "port" : 443,
-      "provider" : "Angelnet Limited",
-      "provider_id" : "angelnet-limited",
-      "region" : "SE",
-      "score" : 65.7
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "70.34.194.199",
-      "isp" : "Vultr Sweden",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 443.1,
-          "down_mbps" : 3.34,
-          "jitter_ms" : 55.9,
-          "loss_pct" : 0,
-          "score" : 65.7,
-          "tested_at" : "2026-12-28T10:25:38Z",
-          "up_mbps" : 3.18
-        }
-      },
-      "port" : 443,
-      "provider" : "Vultr",
-      "provider_id" : "vultr",
-      "region" : "SE",
-      "score" : 65.7
-    },
-    {
-      "colo" : "CDG",
-      "edge" : false,
-      "ip" : "95.182.81.158",
-      "isp" : "Cloud Software - FZCO",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 393.2,
-          "down_mbps" : 2.31,
-          "jitter_ms" : 79.5,
-          "loss_pct" : 0,
-          "score" : 65.7,
-          "tested_at" : "2026-12-28T10:25:25Z",
-          "up_mbps" : 6.85
-        }
-      },
-      "port" : 2053,
-      "provider" : "Cloud Software - FZCO",
-      "provider_id" : "cloud-software-fzco",
-      "region" : "FR",
-      "score" : 65.7
-    },
-    {
-      "colo" : "LHR",
-      "edge" : false,
-      "ip" : "185.153.183.229",
-      "isp" : "Ilia Baikov",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 443.9,
-          "down_mbps" : 4.3,
-          "jitter_ms" : 80,
-          "loss_pct" : 0,
-          "score" : 65.6,
-          "tested_at" : "2026-12-28T10:05:44Z",
-          "up_mbps" : 5.19
-        }
-      },
-      "port" : 443,
-      "provider" : "Ilia Baikov",
-      "provider_id" : "ilia-baikov",
-      "region" : "GB",
-      "score" : 65.6
-    },
-    {
-      "colo" : "LHR",
-      "edge" : false,
-      "ip" : "194.37.82.144",
-      "isp" : "O.M.C. COMPUTERS & COMMUNICATIONS LTD",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 481.8,
-          "down_mbps" : 7.37,
-          "jitter_ms" : 97.6,
-          "loss_pct" : 0,
-          "score" : 65.6,
-          "tested_at" : "2026-12-28T10:25:40Z",
-          "up_mbps" : 6.5
-        }
-      },
-      "port" : 443,
-      "provider" : "O.M.C. COMPUTERS & COMMUNICATIONS LTD",
-      "provider_id" : "o-m-c-computers-communications-ltd",
-      "region" : "GB",
-      "score" : 65.6
-    },
-    {
-      "colo" : "CDG",
-      "edge" : false,
-      "ip" : "45.155.103.73",
-      "isp" : "Hostkey B.V.",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 443.8,
-          "down_mbps" : 1.24,
-          "jitter_ms" : 36.4,
-          "loss_pct" : 0,
-          "score" : 65.6,
-          "tested_at" : "2026-12-28T10:25:41Z",
-          "up_mbps" : 5.62
-        }
-      },
-      "port" : 2053,
-      "provider" : "Hostkey B.V.",
-      "provider_id" : "hostkey-b-v",
-      "region" : "FR",
-      "score" : 65.6
-    },
-    {
-      "colo" : "AMS",
-      "edge" : false,
-      "ip" : "144.124.237.204",
-      "isp" : "Servers Tech Fzco",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 454.5,
-          "down_mbps" : 4.06,
-          "jitter_ms" : 75.1,
-          "loss_pct" : 0,
-          "score" : 65.5,
-          "tested_at" : "2026-12-28T10:00:38Z",
-          "up_mbps" : 5.68
-        }
-      },
-      "port" : 443,
-      "provider" : "Servers Tech Fzco",
-      "provider_id" : "servers-tech-fzco",
-      "region" : "NL",
-      "score" : 65.5
-    },
-    {
-      "colo" : "LHR",
-      "edge" : false,
-      "ip" : "5.83.218.80",
-      "isp" : "Private Customer",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 448.7,
-          "down_mbps" : 1.14,
-          "jitter_ms" : 33.5,
-          "loss_pct" : 0,
-          "score" : 65.5,
-          "tested_at" : "2026-12-28T10:05:47Z",
-          "up_mbps" : 5.6
-        }
-      },
-      "port" : 443,
-      "provider" : "Private Customer",
-      "provider_id" : "private-customer",
-      "region" : "GB",
-      "score" : 65.5
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "157.173.117.184",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 348.7,
-          "down_mbps" : 2.04,
-          "jitter_ms" : 91.4,
-          "loss_pct" : 0,
-          "score" : 65.4,
-          "tested_at" : "2026-12-28T10:25:31Z",
-          "up_mbps" : 6.71
-        }
-      },
-      "port" : 443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 65.4
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "45.43.78.25",
-      "isp" : "SIA VEESP",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 407.3,
-          "down_mbps" : 1.94,
-          "jitter_ms" : 66,
-          "loss_pct" : 0,
-          "score" : 65.4,
-          "tested_at" : "2026-12-28T10:19:40Z",
-          "up_mbps" : 5.91
-        }
-      },
-      "port" : 443,
-      "provider" : "SIA VEESP",
-      "provider_id" : "sia-veesp",
-      "region" : "LV",
-      "score" : 65.4
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "77.237.246.20",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 450.4,
-          "down_mbps" : 1.41,
-          "jitter_ms" : 44.9,
-          "loss_pct" : 0,
-          "score" : 65.3,
-          "tested_at" : "2026-12-28T10:25:18Z",
-          "up_mbps" : 6.53
-        }
-      },
-      "port" : 443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 65.3
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "185.250.37.47",
-      "isp" : "Contabo GmbH",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 384.2,
-          "down_mbps" : 5.74,
-          "jitter_ms" : 124.9,
-          "loss_pct" : 0,
-          "score" : 65.2,
-          "tested_at" : "2026-12-28T09:55:33Z",
-          "up_mbps" : 6.94
-        }
-      },
-      "port" : 443,
-      "provider" : "Contabo",
-      "provider_id" : "contabo",
-      "region" : "FR",
-      "score" : 65.2
+      "score" : 66.6
     },
     {
       "colo" : "ARN",
@@ -2009,273 +1227,434 @@
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 444.9,
-          "down_mbps" : 1.65,
-          "jitter_ms" : 35.1,
+          "delay_ms" : 405.6,
+          "down_mbps" : 1.1,
+          "jitter_ms" : 38.2,
           "loss_pct" : 0,
-          "score" : 65.2,
-          "tested_at" : "2026-12-28T10:17:14Z",
-          "up_mbps" : 3.15
+          "score" : 66.5,
+          "tested_at" : "2026-12-28T10:48:44Z",
+          "up_mbps" : 6.76
         }
       },
       "port" : 443,
       "provider" : "play2go.cloud - Cheap and reliable hosting",
       "provider_id" : "play2go-cloud-cheap-and-reliable-hosting",
       "region" : "SE",
-      "score" : 65.2
+      "score" : 66.5
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "193.233.129.247",
+      "isp" : "Aeza Group LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 395.7,
+          "down_mbps" : 2.28,
+          "jitter_ms" : 50.5,
+          "loss_pct" : 0,
+          "score" : 66.1,
+          "tested_at" : "2026-12-28T10:48:26Z",
+          "up_mbps" : 3.39
+        }
+      },
+      "port" : 8443,
+      "provider" : "Aeza Group LLC",
+      "provider_id" : "aeza-group-llc",
+      "region" : "GB",
+      "score" : 66.1
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "79.137.195.29",
+      "isp" : "Aeza Group LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 451.7,
+          "down_mbps" : 1.67,
+          "jitter_ms" : 16.7,
+          "loss_pct" : 0,
+          "score" : 66.1,
+          "tested_at" : "2026-12-28T10:48:33Z",
+          "up_mbps" : 2.45
+        }
+      },
+      "port" : 8443,
+      "provider" : "Aeza Group LLC",
+      "provider_id" : "aeza-group-llc",
+      "region" : "GB",
+      "score" : 66.1
     },
     {
       "colo" : "ARN",
       "edge" : false,
-      "ip" : "45.158.169.78",
-      "isp" : "as56971 network",
+      "ip" : "37.203.209.26",
+      "isp" : "Angelnet Limited",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 483.5,
-          "down_mbps" : 2.35,
-          "jitter_ms" : 31.1,
+          "delay_ms" : 473.9,
+          "down_mbps" : 2.14,
+          "jitter_ms" : 31.6,
+          "loss_pct" : 0,
+          "score" : 65.7,
+          "tested_at" : "2026-12-28T10:48:41Z",
+          "up_mbps" : 3.6
+        }
+      },
+      "port" : 443,
+      "provider" : "Angelnet Limited",
+      "provider_id" : "angelnet-limited",
+      "region" : "SE",
+      "score" : 65.7
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "38.180.10.51",
+      "isp" : "3NT SOLUTIONS LLP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 449.4,
+          "down_mbps" : 1.74,
+          "jitter_ms" : 32.8,
+          "loss_pct" : 0,
+          "score" : 65.7,
+          "tested_at" : "2026-12-28T10:48:23Z",
+          "up_mbps" : 3.93
+        }
+      },
+      "port" : 443,
+      "provider" : "3NT SOLUTIONS LLP",
+      "provider_id" : "3nt-solutions-llp",
+      "region" : "EE",
+      "score" : 65.7
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "38.180.230.178",
+      "isp" : "3NT SOLUTIONS LLP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 480.8,
+          "down_mbps" : 1.96,
+          "jitter_ms" : 34.5,
+          "loss_pct" : 0,
+          "score" : 65.7,
+          "tested_at" : "2026-12-28T10:48:23Z",
+          "up_mbps" : 5.39
+        }
+      },
+      "port" : 443,
+      "provider" : "3NT SOLUTIONS LLP",
+      "provider_id" : "3nt-solutions-llp",
+      "region" : "EE",
+      "score" : 65.7
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "45.155.103.73",
+      "isp" : "Hostkey B.V.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 438.3,
+          "down_mbps" : 1.39,
+          "jitter_ms" : 35.8,
+          "loss_pct" : 0,
+          "score" : 65.6,
+          "tested_at" : "2026-12-28T10:48:41Z",
+          "up_mbps" : 4.64
+        }
+      },
+      "port" : 2053,
+      "provider" : "Hostkey B.V.",
+      "provider_id" : "hostkey-b-v",
+      "region" : "FR",
+      "score" : 65.6
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "5.101.122.59",
+      "isp" : "IPv6 network for hosting services",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 456.1,
+          "down_mbps" : 0.96,
+          "jitter_ms" : 27.3,
+          "loss_pct" : 0,
+          "score" : 65.6,
+          "tested_at" : "2026-12-28T10:48:24Z",
+          "up_mbps" : 5.99
+        }
+      },
+      "port" : 443,
+      "provider" : "IPv6 network for hosting services",
+      "provider_id" : "ipv6-network-for-hosting-services",
+      "region" : "EE",
+      "score" : 65.6
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "31.56.113.17",
+      "isp" : "CGI GLOBAL LIMITED",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 445.9,
+          "down_mbps" : 2.36,
+          "jitter_ms" : 53.4,
+          "loss_pct" : 0,
+          "score" : 65.4,
+          "tested_at" : "2026-12-28T10:48:29Z",
+          "up_mbps" : 4.73
+        }
+      },
+      "port" : 443,
+      "provider" : "CGI GLOBAL LIMITED",
+      "provider_id" : "cgi-global-limited",
+      "region" : "LV",
+      "score" : 65.4
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "46.8.225.73",
+      "isp" : "CGI GLOBAL LIMITED",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 386.4,
+          "down_mbps" : 2.53,
+          "jitter_ms" : 67.7,
+          "loss_pct" : 0,
+          "score" : 65.4,
+          "tested_at" : "2026-12-28T10:48:34Z",
+          "up_mbps" : 3.15
+        }
+      },
+      "port" : 2053,
+      "provider" : "CGI GLOBAL LIMITED",
+      "provider_id" : "cgi-global-limited",
+      "region" : "FR",
+      "score" : 65.4
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "77.237.246.20",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 407.3,
+          "down_mbps" : 2.47,
+          "jitter_ms" : 76.7,
           "loss_pct" : 0,
           "score" : 65.2,
-          "tested_at" : "2026-12-28T10:25:29Z",
-          "up_mbps" : 2.97
+          "tested_at" : "2026-12-28T10:48:43Z",
+          "up_mbps" : 6.89
         }
       },
       "port" : 443,
-      "provider" : "as56971 network",
-      "provider_id" : "as56971-network",
-      "region" : "LV",
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
       "score" : 65.2
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "89.125.76.10",
-      "isp" : "Baxet Group Inc.",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 422.4,
-          "down_mbps" : 2.2,
-          "jitter_ms" : 64.2,
-          "loss_pct" : 0,
-          "score" : 64.8,
-          "tested_at" : "2026-12-28T10:17:14Z",
-          "up_mbps" : 4.63
-        }
-      },
-      "port" : 443,
-      "provider" : "Baxet Group Inc.",
-      "provider_id" : "baxet-group-inc",
-      "region" : "SE",
-      "score" : 64.8
     },
     {
       "colo" : "LHR",
       "edge" : false,
-      "ip" : "172.187.200.28",
-      "isp" : "Microsoft Limited",
+      "ip" : "109.169.76.23",
+      "isp" : "Iomart Managed Services Limited",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 438.9,
-          "down_mbps" : 5.87,
-          "jitter_ms" : 108.8,
+          "delay_ms" : 413.5,
+          "down_mbps" : 2.5,
+          "jitter_ms" : 70,
           "loss_pct" : 0,
-          "score" : 64.6,
-          "tested_at" : "2026-12-28T10:05:55Z",
-          "up_mbps" : 6.78
+          "score" : 65.1,
+          "tested_at" : "2026-12-28T10:48:28Z",
+          "up_mbps" : 4.48
         }
       },
       "port" : 443,
-      "provider" : "Microsoft Azure",
-      "provider_id" : "microsoft-azure",
+      "provider" : "Iomart Managed Services Limited",
+      "provider_id" : "iomart-managed-services-limited",
       "region" : "GB",
-      "score" : 64.6
+      "score" : 65.1
     },
     {
-      "colo" : "AMS",
+      "colo" : "VNO",
       "edge" : false,
-      "ip" : "37.122.148.17",
-      "isp" : "ROCKHOSTER PRIVATE LIMITED",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 436.5,
-          "down_mbps" : 2.06,
-          "jitter_ms" : 72.5,
-          "loss_pct" : 0,
-          "score" : 64.6,
-          "tested_at" : "2026-12-28T09:53:58Z",
-          "up_mbps" : 6.69
-        }
-      },
-      "port" : 443,
-      "provider" : "ROCKHOSTER PRIVATE LIMITED",
-      "provider_id" : "rockhoster-private-limited",
-      "region" : "FR",
-      "score" : 64.6
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "45.9.18.119",
-      "isp" : "Baykov Ilya Sergeevich",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 468.1,
-          "down_mbps" : 1.69,
-          "jitter_ms" : 27.7,
-          "loss_pct" : 0,
-          "score" : 64.6,
-          "tested_at" : "2026-12-28T10:16:27Z",
-          "up_mbps" : 2.43
-        }
-      },
-      "port" : 443,
-      "provider" : "Baykov Ilya Sergeevich",
-      "provider_id" : "baykov-ilya-sergeevich",
-      "region" : "SE",
-      "score" : 64.6
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "62.182.192.194",
+      "ip" : "216.173.71.171",
       "isp" : "SIA VEESP",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 396.1,
-          "down_mbps" : 3.83,
-          "jitter_ms" : 90,
+          "delay_ms" : 447.1,
+          "down_mbps" : 1.03,
+          "jitter_ms" : 39.6,
           "loss_pct" : 0,
-          "score" : 64.6,
-          "tested_at" : "2026-12-28T10:25:26Z",
-          "up_mbps" : 3.07
+          "score" : 65.1,
+          "tested_at" : "2026-12-28T10:48:21Z",
+          "up_mbps" : 6.42
+        }
+      },
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "LV",
+      "score" : 65.1
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "188.93.140.230",
+      "isp" : "Prinode AB",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 456.4,
+          "down_mbps" : 2.27,
+          "jitter_ms" : 51.1,
+          "loss_pct" : 0,
+          "score" : 65,
+          "tested_at" : "2026-12-28T10:48:27Z",
+          "up_mbps" : 4.45
+        }
+      },
+      "port" : 443,
+      "provider" : "Prinode AB",
+      "provider_id" : "prinode-ab",
+      "region" : "SE",
+      "score" : 65
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "194.59.245.245",
+      "isp" : "FBW NETWORKS SAS",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 456.4,
+          "down_mbps" : 2.79,
+          "jitter_ms" : 64.1,
+          "loss_pct" : 0,
+          "score" : 65,
+          "tested_at" : "2026-12-28T10:48:19Z",
+          "up_mbps" : 5.87
+        }
+      },
+      "port" : 8443,
+      "provider" : "FBW NETWORKS SAS",
+      "provider_id" : "fbw-networks-sas",
+      "region" : "FR",
+      "score" : 65
+    },
+    {
+      "colo" : "IST",
+      "edge" : false,
+      "ip" : "194.87.39.224",
+      "isp" : "Baxet Group Inc.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 371.6,
+          "down_mbps" : 0.93,
+          "jitter_ms" : 53.5,
+          "loss_pct" : 0,
+          "score" : 65,
+          "tested_at" : "2026-12-28T10:48:39Z",
+          "up_mbps" : 4.86
+        }
+      },
+      "port" : 8443,
+      "provider" : "Baxet Group Inc.",
+      "provider_id" : "baxet-group-inc",
+      "region" : "TR",
+      "score" : 65
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "62.182.195.169",
+      "isp" : "SIA VEESP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 417,
+          "down_mbps" : 2.27,
+          "jitter_ms" : 77.1,
+          "loss_pct" : 0,
+          "score" : 64.7,
+          "tested_at" : "2026-12-28T10:48:19Z",
+          "up_mbps" : 5.83
         }
       },
       "port" : 443,
       "provider" : "SIA VEESP",
       "provider_id" : "sia-veesp",
       "region" : "SE",
+      "score" : 64.7
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "157.173.121.92",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 427.2,
+          "down_mbps" : 0.93,
+          "jitter_ms" : 47,
+          "loss_pct" : 0,
+          "score" : 64.6,
+          "tested_at" : "2026-12-28T10:48:39Z",
+          "up_mbps" : 5.84
+        }
+      },
+      "port" : 443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
       "score" : 64.6
     },
     {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "13.143.182.82",
-      "isp" : "SERV.HOST GROUP LTD",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 679.2,
-          "down_mbps" : 6.19,
-          "jitter_ms" : 36.4,
-          "loss_pct" : 0,
-          "score" : 64.4,
-          "tested_at" : "2026-12-28T10:23:34Z",
-          "up_mbps" : 5.82
-        }
-      },
-      "port" : 443,
-      "provider" : "SERV.HOST GROUP LTD",
-      "provider_id" : "serv-host-group-ltd",
-      "region" : "EE",
-      "score" : 64.4
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "193.68.89.220",
-      "isp" : "Versija SIA",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 432.9,
-          "down_mbps" : 2.91,
-          "jitter_ms" : 39.1,
-          "loss_pct" : 0,
-          "score" : 64.4,
-          "tested_at" : "2026-12-28T10:25:35Z",
-          "up_mbps" : 0.59
-        }
-      },
-      "port" : 443,
-      "provider" : "Versija SIA",
-      "provider_id" : "versija-sia",
-      "region" : "SE",
-      "score" : 64.4
-    },
-    {
       "colo" : "FRA",
       "edge" : false,
-      "ip" : "213.165.37.103",
-      "isp" : "Aeza Group LLC",
+      "ip" : "213.136.65.69",
+      "isp" : "Contabo GmbH",
       "n_ops" : 1,
       "operators" : {
         "tci" : {
-          "delay_ms" : 433.6,
-          "down_mbps" : 2.66,
-          "jitter_ms" : 81.6,
+          "delay_ms" : 418.1,
+          "down_mbps" : 2.52,
+          "jitter_ms" : 81.7,
           "loss_pct" : 0,
-          "score" : 64.4,
-          "tested_at" : "2026-12-28T10:05:42Z",
-          "up_mbps" : 6.65
+          "score" : 64.5,
+          "tested_at" : "2026-12-28T10:48:30Z",
+          "up_mbps" : 5.53
         }
       },
-      "port" : 443,
-      "provider" : "Aeza Group LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 64.4
-    },
-    {
-      "colo" : "FRA",
-      "edge" : false,
-      "ip" : "147.45.71.171",
-      "isp" : "AEZA GROUP LLC",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 445.8,
-          "down_mbps" : 1.96,
-          "jitter_ms" : 66,
-          "loss_pct" : 0,
-          "score" : 64.3,
-          "tested_at" : "2026-12-28T10:25:33Z",
-          "up_mbps" : 5.61
-        }
-      },
-      "port" : 443,
-      "provider" : "AEZA GROUP LLC",
-      "provider_id" : "aeza-group-llc",
-      "region" : "GB",
-      "score" : 64.3
-    },
-    {
-      "colo" : "ARN",
-      "edge" : false,
-      "ip" : "141.98.161.36",
-      "isp" : "Baykov Ilya Sergeevich",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 435.7,
-          "down_mbps" : 1.34,
-          "jitter_ms" : 22.7,
-          "loss_pct" : 0,
-          "score" : 64.2,
-          "tested_at" : "2026-12-28T10:25:24Z",
-          "up_mbps" : 1.19
-        }
-      },
-      "port" : 443,
-      "provider" : "Baykov Ilya Sergeevich",
-      "provider_id" : "baykov-ilya-sergeevich",
-      "region" : "SE",
-      "score" : 64.2
+      "port" : 8443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
+      "score" : 64.5
     },
     {
       "colo" : "FRA",
@@ -2303,29 +1682,6 @@
     {
       "colo" : "TLL",
       "edge" : false,
-      "ip" : "94.156.236.118",
-      "isp" : "Baykov Ilya Sergeevich",
-      "n_ops" : 1,
-      "operators" : {
-        "tci" : {
-          "delay_ms" : 491.8,
-          "down_mbps" : 6.57,
-          "jitter_ms" : 97.1,
-          "loss_pct" : 0,
-          "score" : 64.2,
-          "tested_at" : "2026-12-28T10:23:06Z",
-          "up_mbps" : 4.59
-        }
-      },
-      "port" : 443,
-      "provider" : "Baykov Ilya Sergeevich",
-      "provider_id" : "baykov-ilya-sergeevich",
-      "region" : "EE",
-      "score" : 64.2
-    },
-    {
-      "colo" : "TLL",
-      "edge" : false,
       "ip" : "176.112.152.134",
       "isp" : "Astrec Data OU",
       "n_ops" : 1,
@@ -2345,6 +1701,52 @@
       "provider_id" : "astrec-data-ou",
       "region" : "EE",
       "score" : 64.1
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "173.249.15.173",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 460.8,
+          "down_mbps" : 3.11,
+          "jitter_ms" : 82.5,
+          "loss_pct" : 0,
+          "score" : 63.9,
+          "tested_at" : "2026-12-28T10:48:29Z",
+          "up_mbps" : 5.61
+        }
+      },
+      "port" : 443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
+      "score" : 63.9
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "79.137.199.243",
+      "isp" : "Aeza Group LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 438.8,
+          "down_mbps" : 3.42,
+          "jitter_ms" : 96,
+          "loss_pct" : 0,
+          "score" : 63.9,
+          "tested_at" : "2026-12-28T10:48:30Z",
+          "up_mbps" : 5.8
+        }
+      },
+      "port" : 443,
+      "provider" : "Aeza Group LLC",
+      "provider_id" : "aeza-group-llc",
+      "region" : "GB",
+      "score" : 63.9
     },
     {
       "colo" : "FRA",
@@ -2414,6 +1816,29 @@
       "provider_id" : "interserver-inc",
       "region" : "US",
       "score" : 63.8
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "150.241.101.194",
+      "isp" : "SERV.HOST GROUP LTD",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 706.9,
+          "down_mbps" : 6.18,
+          "jitter_ms" : 29.3,
+          "loss_pct" : 0,
+          "score" : 63.7,
+          "tested_at" : "2026-12-28T10:48:40Z",
+          "up_mbps" : 4.46
+        }
+      },
+      "port" : 443,
+      "provider" : "SERV.HOST GROUP LTD",
+      "provider_id" : "serv-host-group-ltd",
+      "region" : "EE",
+      "score" : 63.7
     },
     {
       "colo" : "CDG",
@@ -2531,6 +1956,29 @@
       "score" : 63.1
     },
     {
+      "colo" : "LHR",
+      "edge" : false,
+      "ip" : "194.37.82.144",
+      "isp" : "O.M.C. COMPUTERS & COMMUNICATIONS LTD",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 406.5,
+          "down_mbps" : 2.04,
+          "jitter_ms" : 62.5,
+          "loss_pct" : 0,
+          "score" : 63.1,
+          "tested_at" : "2026-12-28T10:48:42Z",
+          "up_mbps" : 1.41
+        }
+      },
+      "port" : 443,
+      "provider" : "O.M.C. COMPUTERS & COMMUNICATIONS LTD",
+      "provider_id" : "o-m-c-computers-communications-ltd",
+      "region" : "GB",
+      "score" : 63.1
+    },
+    {
       "colo" : "ARN",
       "edge" : false,
       "ip" : "46.249.103.176",
@@ -2598,6 +2046,29 @@
       "provider_id" : "brainoza-ou",
       "region" : "EE",
       "score" : 62.9
+    },
+    {
+      "colo" : "AMS",
+      "edge" : false,
+      "ip" : "103.54.18.47",
+      "isp" : "CLODO CLOUD SERVICE CO. L.L.C",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 405.1,
+          "down_mbps" : 1.51,
+          "jitter_ms" : 76.1,
+          "loss_pct" : 0,
+          "score" : 62.8,
+          "tested_at" : "2026-12-28T10:48:28Z",
+          "up_mbps" : 3.89
+        }
+      },
+      "port" : 443,
+      "provider" : "CLODO CLOUD SERVICE CO. L.L.C",
+      "provider_id" : "clodo-cloud-service-co-l-l-c",
+      "region" : "NL",
+      "score" : 62.8
     },
     {
       "colo" : "TLL",
@@ -2807,6 +2278,29 @@
       "score" : 62.3
     },
     {
+      "colo" : "AMS",
+      "edge" : false,
+      "ip" : "146.103.96.164",
+      "isp" : "Amsterdam, Netherlands",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 477.9,
+          "down_mbps" : 5.18,
+          "jitter_ms" : 124.5,
+          "loss_pct" : 0,
+          "score" : 61.8,
+          "tested_at" : "2026-12-28T10:48:35Z",
+          "up_mbps" : 5.41
+        }
+      },
+      "port" : 443,
+      "provider" : "Amsterdam, Netherlands",
+      "provider_id" : "amsterdam-netherlands",
+      "region" : "NL",
+      "score" : 61.8
+    },
+    {
       "colo" : "TLL",
       "edge" : false,
       "ip" : "94.156.236.200",
@@ -2945,6 +2439,29 @@
       "score" : 61.4
     },
     {
+      "colo" : "AMS",
+      "edge" : false,
+      "ip" : "213.232.114.173",
+      "isp" : "xTom GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 399.6,
+          "down_mbps" : 0.81,
+          "jitter_ms" : 90.2,
+          "loss_pct" : 0,
+          "score" : 61.4,
+          "tested_at" : "2026-12-28T10:48:38Z",
+          "up_mbps" : 5.07
+        }
+      },
+      "port" : 8443,
+      "provider" : "xTom GmbH",
+      "provider_id" : "xtom-gmbh",
+      "region" : "NL",
+      "score" : 61.4
+    },
+    {
       "colo" : "FRA",
       "edge" : false,
       "ip" : "207.180.241.216",
@@ -2966,6 +2483,29 @@
       "provider_id" : "contabo",
       "region" : "FR",
       "score" : 61.3
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "89.169.15.253",
+      "isp" : "Baykov Ilya Sergeevich",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 464.6,
+          "down_mbps" : 0.54,
+          "jitter_ms" : 42.7,
+          "loss_pct" : 0,
+          "score" : 61.2,
+          "tested_at" : "2026-12-28T10:48:21Z",
+          "up_mbps" : 2.66
+        }
+      },
+      "port" : 443,
+      "provider" : "Baykov Ilya Sergeevich",
+      "provider_id" : "baykov-ilya-sergeevich",
+      "region" : "EE",
+      "score" : 61.2
     },
     {
       "colo" : "EWR",
@@ -3035,6 +2575,29 @@
       "provider_id" : "ipv6-network-for-hosting-services",
       "region" : "EE",
       "score" : 61.1
+    },
+    {
+      "colo" : "VNO",
+      "edge" : false,
+      "ip" : "13.140.17.122",
+      "isp" : "SIA VEESP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 443.8,
+          "down_mbps" : 3.35,
+          "jitter_ms" : 123.6,
+          "loss_pct" : 0,
+          "score" : 61,
+          "tested_at" : "2026-12-28T10:48:40Z",
+          "up_mbps" : 5.29
+        }
+      },
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "LV",
+      "score" : 61
     },
     {
       "colo" : "IAD",
@@ -3131,6 +2694,29 @@
     {
       "colo" : "AMS",
       "edge" : false,
+      "ip" : "146.103.96.54",
+      "isp" : "Amsterdam, Netherlands",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 482,
+          "down_mbps" : 3.63,
+          "jitter_ms" : 117.8,
+          "loss_pct" : 0,
+          "score" : 60.7,
+          "tested_at" : "2026-12-28T10:48:27Z",
+          "up_mbps" : 5.01
+        }
+      },
+      "port" : 443,
+      "provider" : "Amsterdam, Netherlands",
+      "provider_id" : "amsterdam-netherlands",
+      "region" : "NL",
+      "score" : 60.7
+    },
+    {
+      "colo" : "AMS",
+      "edge" : false,
       "ip" : "147.45.114.52",
       "isp" : "Individual Entrepreneur Anton Levin",
       "n_ops" : 1,
@@ -3150,6 +2736,29 @@
       "provider_id" : "individual-entrepreneur-anton-levin",
       "region" : "NL",
       "score" : 60.7
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "193.39.143.122",
+      "isp" : "LeaseWeb Netherlands B.V.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 447.4,
+          "down_mbps" : 3.4,
+          "jitter_ms" : 129.1,
+          "loss_pct" : 0,
+          "score" : 60.6,
+          "tested_at" : "2026-12-28T10:48:35Z",
+          "up_mbps" : 5.55
+        }
+      },
+      "port" : 443,
+      "provider" : "LeaseWeb",
+      "provider_id" : "leaseweb",
+      "region" : "GB",
+      "score" : 60.6
     },
     {
       "colo" : "LAX",
@@ -3359,6 +2968,29 @@
       "score" : 59.2
     },
     {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "79.137.205.163",
+      "isp" : "Aeza Group LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 459.1,
+          "down_mbps" : 2.52,
+          "jitter_ms" : 130.5,
+          "loss_pct" : 0,
+          "score" : 59.2,
+          "tested_at" : "2026-12-28T10:48:25Z",
+          "up_mbps" : 5.19
+        }
+      },
+      "port" : 443,
+      "provider" : "Aeza Group LLC",
+      "provider_id" : "aeza-group-llc",
+      "region" : "GB",
+      "score" : 59.2
+    },
+    {
       "colo" : "ATL",
       "edge" : false,
       "ip" : "23.27.139.111",
@@ -3379,6 +3011,29 @@
       "provider" : "Baxet Group Inc.",
       "provider_id" : "baxet-group-inc",
       "region" : "US",
+      "score" : 58.9
+    },
+    {
+      "colo" : "VNO",
+      "edge" : false,
+      "ip" : "37.128.205.43",
+      "isp" : "SIA VEESP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 446.8,
+          "down_mbps" : 3.02,
+          "jitter_ms" : 146.1,
+          "loss_pct" : 0,
+          "score" : 58.9,
+          "tested_at" : "2026-12-28T10:48:38Z",
+          "up_mbps" : 5.6
+        }
+      },
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "LV",
       "score" : 58.9
     },
     {
@@ -3451,6 +3106,29 @@
       "score" : 58.3
     },
     {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "141.98.161.36",
+      "isp" : "Baykov Ilya Sergeevich",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 525.4,
+          "down_mbps" : 1.09,
+          "jitter_ms" : 74.8,
+          "loss_pct" : 0,
+          "score" : 58.2,
+          "tested_at" : "2026-12-28T10:48:48Z",
+          "up_mbps" : 2.77
+        }
+      },
+      "port" : 443,
+      "provider" : "Baykov Ilya Sergeevich",
+      "provider_id" : "baykov-ilya-sergeevich",
+      "region" : "SE",
+      "score" : 58.2
+    },
+    {
       "colo" : "SJC",
       "edge" : false,
       "ip" : "43.130.58.211",
@@ -3472,6 +3150,52 @@
       "provider_id" : "tencent-cloud",
       "region" : "US",
       "score" : 58.1
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "13.143.182.82",
+      "isp" : "SERV.HOST GROUP LTD",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 740.3,
+          "down_mbps" : 7.11,
+          "jitter_ms" : 92.5,
+          "loss_pct" : 0,
+          "score" : 58,
+          "tested_at" : "2026-12-28T10:48:46Z",
+          "up_mbps" : 3.67
+        }
+      },
+      "port" : 443,
+      "provider" : "SERV.HOST GROUP LTD",
+      "provider_id" : "serv-host-group-ltd",
+      "region" : "EE",
+      "score" : 58
+    },
+    {
+      "colo" : "CDG",
+      "edge" : false,
+      "ip" : "158.220.106.239",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 442.7,
+          "down_mbps" : 4.91,
+          "jitter_ms" : 141.6,
+          "loss_pct" : 0,
+          "score" : 57.8,
+          "tested_at" : "2026-12-28T10:48:21Z",
+          "up_mbps" : 1.28
+        }
+      },
+      "port" : 8443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
+      "score" : 57.8
     },
     {
       "colo" : "SOF",
@@ -3497,6 +3221,52 @@
       "score" : 57.7
     },
     {
+      "colo" : "LHR",
+      "edge" : false,
+      "ip" : "144.31.58.51",
+      "isp" : "Baxet Group Inc.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 490,
+          "down_mbps" : 7.45,
+          "jitter_ms" : 178.5,
+          "loss_pct" : 0,
+          "score" : 57.6,
+          "tested_at" : "2026-12-28T10:48:36Z",
+          "up_mbps" : 5.76
+        }
+      },
+      "port" : 8443,
+      "provider" : "Baxet Group Inc.",
+      "provider_id" : "baxet-group-inc",
+      "region" : "GB",
+      "score" : 57.6
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "213.165.37.103",
+      "isp" : "Aeza Group LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 448.6,
+          "down_mbps" : 6.7,
+          "jitter_ms" : 252.2,
+          "loss_pct" : 0,
+          "score" : 57.5,
+          "tested_at" : "2026-12-28T10:48:47Z",
+          "up_mbps" : 6.21
+        }
+      },
+      "port" : 443,
+      "provider" : "Aeza Group LLC",
+      "provider_id" : "aeza-group-llc",
+      "region" : "GB",
+      "score" : 57.5
+    },
+    {
       "colo" : "LAX",
       "edge" : false,
       "ip" : "144.225.187.240",
@@ -3518,6 +3288,75 @@
       "provider_id" : "private-customer",
       "region" : "US",
       "score" : 57.4
+    },
+    {
+      "colo" : "LHR",
+      "edge" : false,
+      "ip" : "45.32.180.58",
+      "isp" : "Vultr Holdings, LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 540.5,
+          "down_mbps" : 6.59,
+          "jitter_ms" : 139.6,
+          "loss_pct" : 0,
+          "score" : 57.2,
+          "tested_at" : "2026-12-28T10:48:39Z",
+          "up_mbps" : 1.41
+        }
+      },
+      "port" : 443,
+      "provider" : "Vultr",
+      "provider_id" : "vultr",
+      "region" : "GB",
+      "score" : 57.2
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "45.9.18.119",
+      "isp" : "Baykov Ilya Sergeevich",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 482.2,
+          "down_mbps" : 1.39,
+          "jitter_ms" : 123.5,
+          "loss_pct" : 0,
+          "score" : 57.1,
+          "tested_at" : "2026-12-28T10:48:46Z",
+          "up_mbps" : 4.05
+        }
+      },
+      "port" : 443,
+      "provider" : "Baykov Ilya Sergeevich",
+      "provider_id" : "baykov-ilya-sergeevich",
+      "region" : "SE",
+      "score" : 57.1
+    },
+    {
+      "colo" : "LHR",
+      "edge" : false,
+      "ip" : "45.77.57.122",
+      "isp" : "Vultr Holdings, LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 475.4,
+          "down_mbps" : 4.44,
+          "jitter_ms" : 176,
+          "loss_pct" : 0,
+          "score" : 57,
+          "tested_at" : "2026-12-28T10:48:24Z",
+          "up_mbps" : 5.74
+        }
+      },
+      "port" : 443,
+      "provider" : "Vultr",
+      "provider_id" : "vultr",
+      "region" : "GB",
+      "score" : 57
     },
     {
       "colo" : "SOF",
@@ -3586,6 +3425,29 @@
       "provider" : "SEBEK sp. z o.o",
       "provider_id" : "sebek-sp-z-o-o",
       "region" : "SE",
+      "score" : 56.7
+    },
+    {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "157.173.117.184",
+      "isp" : "Contabo GmbH",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 481.6,
+          "down_mbps" : 6.98,
+          "jitter_ms" : 219.4,
+          "loss_pct" : 0,
+          "score" : 56.7,
+          "tested_at" : "2026-12-28T10:48:43Z",
+          "up_mbps" : 5.75
+        }
+      },
+      "port" : 443,
+      "provider" : "Contabo",
+      "provider_id" : "contabo",
+      "region" : "FR",
       "score" : 56.7
     },
     {
@@ -3773,6 +3635,29 @@
       "score" : 55.5
     },
     {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "193.68.89.220",
+      "isp" : "Versija SIA",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 488.9,
+          "down_mbps" : 4.5,
+          "jitter_ms" : 149.7,
+          "loss_pct" : 0,
+          "score" : 55.4,
+          "tested_at" : "2026-12-28T10:48:46Z",
+          "up_mbps" : 0.58
+        }
+      },
+      "port" : 443,
+      "provider" : "Versija SIA",
+      "provider_id" : "versija-sia",
+      "region" : "SE",
+      "score" : 55.4
+    },
+    {
       "colo" : "MIA",
       "edge" : false,
       "ip" : "205.196.81.159",
@@ -3863,6 +3748,29 @@
       "provider_id" : "racknerd-llc",
       "region" : "US",
       "score" : 54.2
+    },
+    {
+      "colo" : "LHR",
+      "edge" : false,
+      "ip" : "185.153.183.229",
+      "isp" : "Ilia Baikov",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 496.6,
+          "down_mbps" : 4.37,
+          "jitter_ms" : 308.6,
+          "loss_pct" : 0,
+          "score" : 54.1,
+          "tested_at" : "2026-12-28T10:48:41Z",
+          "up_mbps" : 5.68
+        }
+      },
+      "port" : 443,
+      "provider" : "Ilia Baikov",
+      "provider_id" : "ilia-baikov",
+      "region" : "GB",
+      "score" : 54.1
     },
     {
       "colo" : "SOF",
@@ -4047,6 +3955,29 @@
       "provider_id" : "vultr",
       "region" : "US",
       "score" : 51.5
+    },
+    {
+      "colo" : "TLL",
+      "edge" : false,
+      "ip" : "185.23.236.202",
+      "isp" : "HexCore cloud s.r.o.",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 496.6,
+          "down_mbps" : 2.24,
+          "jitter_ms" : 206.6,
+          "loss_pct" : 0,
+          "score" : 51,
+          "tested_at" : "2026-12-28T10:48:32Z",
+          "up_mbps" : 2.68
+        }
+      },
+      "port" : 443,
+      "provider" : "HexCore cloud s.r.o.",
+      "provider_id" : "hexcore-cloud-s-r-o",
+      "region" : "EE",
+      "score" : 51
     },
     {
       "colo" : "FRA",
@@ -5291,6 +5222,29 @@
       "score" : 44.1
     },
     {
+      "colo" : "FRA",
+      "edge" : false,
+      "ip" : "185.65.151.81",
+      "isp" : "HLL LLC",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 475.5,
+          "down_mbps" : 5.46,
+          "jitter_ms" : 35.4,
+          "loss_pct" : 33.3,
+          "score" : 44.1,
+          "tested_at" : "2026-12-28T10:48:26Z",
+          "up_mbps" : 4.65
+        }
+      },
+      "port" : 443,
+      "provider" : "HLL LLC",
+      "provider_id" : "hll-llc",
+      "region" : "US",
+      "score" : 44.1
+    },
+    {
       "colo" : "WAW",
       "edge" : false,
       "ip" : "191.101.184.50",
@@ -5403,6 +5357,29 @@
       "provider" : "tzulo, inc.",
       "provider_id" : "tzulo-inc",
       "region" : "US",
+      "score" : 43.7
+    },
+    {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "70.34.194.199",
+      "isp" : "Vultr Sweden",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 411.8,
+          "down_mbps" : 4.07,
+          "jitter_ms" : 13.4,
+          "loss_pct" : 33.3,
+          "score" : 43.7,
+          "tested_at" : "2026-12-28T10:48:41Z",
+          "up_mbps" : 0.91
+        }
+      },
+      "port" : 443,
+      "provider" : "Vultr",
+      "provider_id" : "vultr",
+      "region" : "SE",
       "score" : 43.7
     },
     {
@@ -7959,6 +7936,29 @@
       "score" : 37.5
     },
     {
+      "colo" : "ARN",
+      "edge" : false,
+      "ip" : "195.135.253.121",
+      "isp" : "SIA VEESP",
+      "n_ops" : 1,
+      "operators" : {
+        "tci" : {
+          "delay_ms" : 1197.8,
+          "down_mbps" : 4.69,
+          "jitter_ms" : 1286.2,
+          "loss_pct" : 0,
+          "score" : 37.4,
+          "tested_at" : "2026-12-28T10:48:29Z",
+          "up_mbps" : 5.67
+        }
+      },
+      "port" : 443,
+      "provider" : "SIA VEESP",
+      "provider_id" : "sia-veesp",
+      "region" : "LV",
+      "score" : 37.4
+    },
+    {
       "colo" : "AMS",
       "edge" : false,
       "ip" : "168.222.77.113",
@@ -10446,5 +10446,5 @@
   "operators" : [
     "tci"
   ],
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

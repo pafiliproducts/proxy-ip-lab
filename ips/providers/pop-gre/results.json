@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "MRS",
-      "delay_ms" : 464.9,
-      "down_mbps" : 2.91,
+      "delay_ms" : 444,
+      "down_mbps" : 4.17,
       "edge" : false,
       "grade" : "B+",
       "ip" : "2.7.113.69",
       "isp" : "POP GRE",
-      "jitter_ms" : 24,
+      "jitter_ms" : 27.4,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "POP GRE",
       "region" : "FR",
-      "score" : 68.3,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:21Z",
-      "up_mbps" : 5.15
+      "score" : 69.4,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:48:33Z",
+      "up_mbps" : 4.34
     }
   ],
   "provider" : "POP GRE",
   "provider_id" : "pop-gre",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

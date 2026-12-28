@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 432.9,
-      "down_mbps" : 2.91,
+      "delay_ms" : 488.9,
+      "down_mbps" : 4.5,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B-",
       "ip" : "193.68.89.220",
       "isp" : "Versija SIA",
-      "jitter_ms" : 39.1,
+      "jitter_ms" : 149.7,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Versija SIA",
       "region" : "SE",
-      "score" : 64.4,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:35Z",
-      "up_mbps" : 0.59
+      "score" : 55.4,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:48:46Z",
+      "up_mbps" : 0.58
     }
   ],
   "provider" : "Versija SIA",
   "provider_id" : "versija-sia",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

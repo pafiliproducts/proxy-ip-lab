@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "LHR",
-      "delay_ms" : 481.8,
-      "down_mbps" : 7.37,
+      "delay_ms" : 406.5,
+      "down_mbps" : 2.04,
       "edge" : false,
       "grade" : "B",
       "ip" : "194.37.82.144",
       "isp" : "O.M.C. COMPUTERS & COMMUNICATIONS LTD",
-      "jitter_ms" : 97.6,
+      "jitter_ms" : 62.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "O.M.C. COMPUTERS & COMMUNICATIONS LTD",
       "region" : "GB",
-      "score" : 65.6,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:40Z",
-      "up_mbps" : 6.5
+      "score" : 63.1,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:48:42Z",
+      "up_mbps" : 1.41
     },
     {
       "asn" : "",
@@ -60,5 +60,5 @@
   ],
   "provider" : "O.M.C. COMPUTERS & COMMUNICATIONS LTD",
   "provider_id" : "o-m-c-computers-communications-ltd",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

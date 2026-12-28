@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 431.5,
-      "down_mbps" : 2.26,
+      "delay_ms" : 456.4,
+      "down_mbps" : 2.27,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "188.93.140.230",
       "isp" : "Prinode AB",
-      "jitter_ms" : 8,
+      "jitter_ms" : 51.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Prinode AB",
       "region" : "SE",
-      "score" : 69.3,
+      "score" : 65,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:38Z",
-      "up_mbps" : 4.41
+      "tested_at" : "2026-12-28T10:48:27Z",
+      "up_mbps" : 4.45
     }
   ],
   "provider" : "Prinode AB",
   "provider_id" : "prinode-ab",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "CDG",
-      "delay_ms" : 401,
-      "down_mbps" : 4.97,
+      "delay_ms" : 392.2,
+      "down_mbps" : 7.18,
       "edge" : false,
       "grade" : "B+",
       "ip" : "153.56.171.124",
       "isp" : "IPHOSTER OU",
-      "jitter_ms" : 52.7,
+      "jitter_ms" : 34.9,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "IPHOSTER OU",
       "region" : "FR",
-      "score" : 70.1,
+      "score" : 73,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:33Z",
-      "up_mbps" : 6.95
+      "tested_at" : "2026-12-28T10:48:24Z",
+      "up_mbps" : 6.76
     }
   ],
   "provider" : "IPHOSTER OU",
   "provider_id" : "iphoster-ou",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

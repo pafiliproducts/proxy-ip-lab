@@ -4,25 +4,6 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "ARN",
-      "delay_ms" : 481.5,
-      "down_mbps" : 5.65,
-      "edge" : false,
-      "grade" : "B+",
-      "ip" : "185.65.151.81",
-      "isp" : "HLL LLC",
-      "jitter_ms" : 31.1,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "HLL LLC",
-      "region" : "US",
-      "score" : 69.6,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:39Z",
-      "up_mbps" : 5.76
-    },
-    {
-      "asn" : "",
       "colo" : "EWR",
       "delay_ms" : 601,
       "down_mbps" : 4.66,
@@ -650,6 +631,25 @@
     },
     {
       "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 475.5,
+      "down_mbps" : 5.46,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "185.65.151.81",
+      "isp" : "HLL LLC",
+      "jitter_ms" : 35.4,
+      "loss_pct" : 33.3,
+      "port" : 443,
+      "provider" : "HLL LLC",
+      "region" : "US",
+      "score" : 44.1,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:48:26Z",
+      "up_mbps" : 4.65
+    },
+    {
+      "asn" : "",
       "colo" : "LAX",
       "delay_ms" : 1383.7,
       "down_mbps" : 3.34,
@@ -937,5 +937,5 @@
   "operators" : [
     "tci"
   ],
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

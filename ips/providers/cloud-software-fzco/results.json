@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "CDG",
-      "delay_ms" : 393.2,
-      "down_mbps" : 2.31,
+      "delay_ms" : 439.9,
+      "down_mbps" : 4.75,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B+",
       "ip" : "95.182.81.158",
       "isp" : "Cloud Software - FZCO",
-      "jitter_ms" : 79.5,
+      "jitter_ms" : 56.2,
       "loss_pct" : 0,
       "port" : 2053,
       "provider" : "Cloud Software - FZCO",
       "region" : "FR",
-      "score" : 65.7,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:25Z",
-      "up_mbps" : 6.85
+      "score" : 68.5,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:48:40Z",
+      "up_mbps" : 6.6
     }
   ],
   "provider" : "Cloud Software - FZCO",
   "provider_id" : "cloud-software-fzco",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

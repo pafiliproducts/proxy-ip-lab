@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "LHR",
-      "delay_ms" : 448.7,
-      "down_mbps" : 1.14,
+      "delay_ms" : 396.4,
+      "down_mbps" : 7.04,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B+",
       "ip" : "5.83.218.80",
       "isp" : "Private Customer",
-      "jitter_ms" : 33.5,
+      "jitter_ms" : 37.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Private Customer",
       "region" : "GB",
-      "score" : 65.5,
+      "score" : 72.5,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:05:47Z",
-      "up_mbps" : 5.6
+      "tested_at" : "2026-12-28T10:48:43Z",
+      "up_mbps" : 6.21
     },
     {
       "asn" : "",
@@ -60,5 +60,5 @@
   ],
   "provider" : "Private Customer",
   "provider_id" : "private-customer",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

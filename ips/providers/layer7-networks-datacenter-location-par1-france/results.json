@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "CDG",
-      "delay_ms" : 449.4,
-      "down_mbps" : 4.92,
+      "delay_ms" : 415.1,
+      "down_mbps" : 5.63,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "194.24.161.199",
       "isp" : "Layer7 Networks Datacenter location PAR1 France",
-      "jitter_ms" : 22,
+      "jitter_ms" : 81.5,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "Layer7 Networks Datacenter location PAR1 France",
       "region" : "FR",
-      "score" : 71.2,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T10:25:18Z",
-      "up_mbps" : 6.67
+      "score" : 67.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:48:23Z",
+      "up_mbps" : 5.71
     }
   ],
   "provider" : "Layer7 Networks Datacenter location PAR1 France",
   "provider_id" : "layer7-networks-datacenter-location-par1-france",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

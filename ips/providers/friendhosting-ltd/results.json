@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 437.9,
-      "down_mbps" : 6.75,
+      "delay_ms" : 429.6,
+      "down_mbps" : 4.32,
       "edge" : false,
       "grade" : "B+",
       "ip" : "195.20.208.4",
       "isp" : "Friendhosting LTD",
-      "jitter_ms" : 33,
+      "jitter_ms" : 16.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Friendhosting LTD",
       "region" : "LV",
-      "score" : 71.3,
+      "score" : 71.2,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:23Z",
-      "up_mbps" : 5.39
+      "tested_at" : "2026-12-28T10:48:22Z",
+      "up_mbps" : 5.35
     },
     {
       "asn" : "",
@@ -231,5 +231,5 @@
   ],
   "provider" : "Friendhosting LTD",
   "provider_id" : "friendhosting-ltd",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

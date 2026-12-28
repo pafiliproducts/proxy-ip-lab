@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 436.5,
-      "down_mbps" : 2.06,
+      "delay_ms" : 423.7,
+      "down_mbps" : 3.35,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B+",
       "ip" : "37.122.148.17",
       "isp" : "ROCKHOSTER PRIVATE LIMITED",
-      "jitter_ms" : 72.5,
+      "jitter_ms" : 26.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "ROCKHOSTER PRIVATE LIMITED",
       "region" : "FR",
-      "score" : 64.6,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T09:53:58Z",
-      "up_mbps" : 6.69
+      "score" : 68.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:48:45Z",
+      "up_mbps" : 3.51
     }
   ],
   "provider" : "ROCKHOSTER PRIVATE LIMITED",
   "provider_id" : "rockhoster-private-limited",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

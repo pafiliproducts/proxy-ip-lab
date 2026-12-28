@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 358.1,
-      "down_mbps" : 6.42,
+      "delay_ms" : 424,
+      "down_mbps" : 5.09,
       "edge" : false,
       "grade" : "B+",
       "ip" : "45.159.188.177",
       "isp" : "Hosting Solution Ltd.",
-      "jitter_ms" : 87,
+      "jitter_ms" : 54.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Hosting Solution Ltd.",
       "region" : "NL",
-      "score" : 68.8,
+      "score" : 69.3,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:34Z",
-      "up_mbps" : 5
+      "tested_at" : "2026-12-28T10:48:30Z",
+      "up_mbps" : 6.56
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "Hosting Solution Ltd.",
   "provider_id" : "hosting-solution-ltd",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

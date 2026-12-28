@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 393.3,
-      "down_mbps" : 2.82,
+      "delay_ms" : 351.3,
+      "down_mbps" : 2.64,
       "edge" : false,
       "grade" : "B+",
       "ip" : "104.194.133.27",
       "isp" : "RouterHosting LLC",
-      "jitter_ms" : 54.8,
+      "jitter_ms" : 21.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "RouterHosting LLC",
       "region" : "NL",
-      "score" : 68,
+      "score" : 71.8,
       "stability" : 0,
-      "tested_at" : "2026-12-28T10:25:23Z",
-      "up_mbps" : 6.31
+      "tested_at" : "2026-12-28T10:48:34Z",
+      "up_mbps" : 6.88
     },
     {
       "asn" : "",
@@ -60,5 +60,5 @@
   ],
   "provider" : "RouterHosting LLC",
   "provider_id" : "routerhosting-llc",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

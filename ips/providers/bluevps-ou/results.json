@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "TLL",
-      "delay_ms" : 364.5,
-      "down_mbps" : 5.29,
+      "colo" : "ARN",
+      "delay_ms" : 423.5,
+      "down_mbps" : 6.53,
       "edge" : false,
       "grade" : "B+",
       "ip" : "185.123.53.176",
       "isp" : "BlueVPS OU",
-      "jitter_ms" : 9.4,
+      "jitter_ms" : 49,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "BlueVPS OU",
       "region" : "EE",
-      "score" : 74.4,
+      "score" : 70.7,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:23Z",
-      "up_mbps" : 5.65
+      "tested_at" : "2026-12-28T10:48:19Z",
+      "up_mbps" : 6.67
     }
   ],
   "provider" : "BlueVPS OU",
   "provider_id" : "bluevps-ou",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

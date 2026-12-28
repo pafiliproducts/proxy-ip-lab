@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "TLL",
-      "delay_ms" : 460.5,
-      "down_mbps" : 5.94,
+      "delay_ms" : 448.8,
+      "down_mbps" : 5.35,
       "edge" : false,
       "grade" : "B+",
       "ip" : "38.180.248.108",
       "isp" : "Wavecom Infrastructure",
-      "jitter_ms" : 33.9,
+      "jitter_ms" : 41.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Wavecom Infrastructure",
       "region" : "EE",
-      "score" : 69.7,
+      "score" : 69.5,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:29Z",
-      "up_mbps" : 4.58
+      "tested_at" : "2026-12-28T10:48:26Z",
+      "up_mbps" : 5.51
     }
   ],
   "provider" : "Wavecom Infrastructure",
   "provider_id" : "wavecom-infrastructure",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

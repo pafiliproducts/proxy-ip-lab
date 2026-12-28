@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "AMS",
-      "delay_ms" : 424.3,
-      "down_mbps" : 7.19,
+      "delay_ms" : 405.1,
+      "down_mbps" : 1.51,
       "edge" : false,
-      "grade" : "B+",
+      "grade" : "B",
       "ip" : "103.54.18.47",
       "isp" : "CLODO CLOUD SERVICE CO. L.L.C",
-      "jitter_ms" : 69.6,
+      "jitter_ms" : 76.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "CLODO CLOUD SERVICE CO. L.L.C",
       "region" : "NL",
-      "score" : 69.2,
+      "score" : 62.8,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:21Z",
-      "up_mbps" : 6.71
+      "tested_at" : "2026-12-28T10:48:28Z",
+      "up_mbps" : 3.89
     }
   ],
   "provider" : "CLODO CLOUD SERVICE CO. L.L.C",
   "provider_id" : "clodo-cloud-service-co-l-l-c",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

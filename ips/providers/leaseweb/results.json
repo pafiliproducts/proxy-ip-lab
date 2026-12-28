@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 379.3,
-      "down_mbps" : 1.88,
+      "delay_ms" : 447.4,
+      "down_mbps" : 3.4,
       "edge" : false,
       "grade" : "B",
       "ip" : "193.39.143.122",
       "isp" : "LeaseWeb Netherlands B.V.",
-      "jitter_ms" : 49.7,
+      "jitter_ms" : 129.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "LeaseWeb",
       "region" : "GB",
-      "score" : 67.7,
+      "score" : 60.6,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:27Z",
-      "up_mbps" : 6.59
+      "tested_at" : "2026-12-28T10:48:35Z",
+      "up_mbps" : 5.55
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "LeaseWeb",
   "provider_id" : "leaseweb",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

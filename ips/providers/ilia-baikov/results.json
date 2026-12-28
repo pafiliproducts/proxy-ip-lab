@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "LHR",
-      "delay_ms" : 443.9,
-      "down_mbps" : 4.3,
+      "delay_ms" : 496.6,
+      "down_mbps" : 4.37,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B-",
       "ip" : "185.153.183.229",
       "isp" : "Ilia Baikov",
-      "jitter_ms" : 80,
+      "jitter_ms" : 308.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Ilia Baikov",
       "region" : "GB",
-      "score" : 65.6,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:05:44Z",
-      "up_mbps" : 5.19
+      "score" : 54.1,
+      "stability" : 0,
+      "tested_at" : "2026-12-28T10:48:41Z",
+      "up_mbps" : 5.68
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "Ilia Baikov",
   "provider_id" : "ilia-baikov",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

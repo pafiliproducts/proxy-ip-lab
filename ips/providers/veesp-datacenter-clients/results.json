@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "ARN",
-      "delay_ms" : 383.6,
-      "down_mbps" : 1.81,
+      "delay_ms" : 413.7,
+      "down_mbps" : 7.31,
       "edge" : false,
       "grade" : "B+",
       "ip" : "185.242.107.169",
       "isp" : "Veesp datacenter clients",
-      "jitter_ms" : 35.4,
+      "jitter_ms" : 76.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Veesp datacenter clients",
       "region" : "LV",
-      "score" : 68.4,
+      "score" : 68.8,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:25:30Z",
-      "up_mbps" : 6.11
+      "tested_at" : "2026-12-28T10:48:32Z",
+      "up_mbps" : 5.52
     },
     {
       "asn" : "",
@@ -79,5 +79,5 @@
   ],
   "provider" : "Veesp datacenter clients",
   "provider_id" : "veesp-datacenter-clients",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

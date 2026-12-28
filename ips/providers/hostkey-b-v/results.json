@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "CDG",
-      "delay_ms" : 443.8,
-      "down_mbps" : 1.24,
+      "delay_ms" : 438.3,
+      "down_mbps" : 1.39,
       "edge" : false,
       "grade" : "B",
       "ip" : "45.155.103.73",
       "isp" : "Hostkey B.V.",
-      "jitter_ms" : 36.4,
+      "jitter_ms" : 35.8,
       "loss_pct" : 0,
       "port" : 2053,
       "provider" : "Hostkey B.V.",
       "region" : "FR",
       "score" : 65.6,
       "stability" : 0,
-      "tested_at" : "2026-12-28T10:25:41Z",
-      "up_mbps" : 5.62
+      "tested_at" : "2026-12-28T10:48:41Z",
+      "up_mbps" : 4.64
     },
     {
       "asn" : "",
@@ -79,5 +79,5 @@
   ],
   "provider" : "Hostkey B.V.",
   "provider_id" : "hostkey-b-v",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }

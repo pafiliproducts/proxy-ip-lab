@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 442.7,
-      "down_mbps" : 5.02,
+      "delay_ms" : 447.9,
+      "down_mbps" : 4.2,
       "edge" : false,
       "grade" : "B+",
       "ip" : "185.207.67.54",
       "isp" : "Timeweb, LLP",
-      "jitter_ms" : 25.1,
+      "jitter_ms" : 23.6,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Timeweb, LLP",
       "region" : "NL",
-      "score" : 70.7,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T10:25:26Z",
-      "up_mbps" : 5.4
+      "score" : 70.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-28T10:48:24Z",
+      "up_mbps" : 5.61
     },
     {
       "asn" : "",
@@ -60,5 +60,5 @@
   ],
   "provider" : "Timeweb, LLP",
   "provider_id" : "timeweb-llp",
-  "updated" : "2026-12-28T10:27:51Z"
+  "updated" : "2026-12-28T11:00:20Z"
 }
