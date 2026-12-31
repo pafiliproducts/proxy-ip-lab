@@ -306,25 +306,6 @@
     },
     {
       "asn" : "",
-      "colo" : "SEA",
-      "delay_ms" : 808.3,
-      "down_mbps" : 2.1,
-      "edge" : false,
-      "grade" : "B-",
-      "ip" : "154.53.63.79",
-      "isp" : "Cogent Communications",
-      "jitter_ms" : 30.8,
-      "loss_pct" : 0,
-      "port" : 8443,
-      "provider" : "Contabo",
-      "region" : "US",
-      "score" : 55.7,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T09:45:31Z",
-      "up_mbps" : 2.06
-    },
-    {
-      "asn" : "",
       "colo" : "FRA",
       "delay_ms" : 1728.4,
       "down_mbps" : 2.93,
@@ -379,6 +360,25 @@
       "stability" : 1,
       "tested_at" : "2026-12-28T07:23:17Z",
       "up_mbps" : 3.09
+    },
+    {
+      "asn" : "",
+      "colo" : "SEA",
+      "delay_ms" : 933.9,
+      "down_mbps" : 2.8,
+      "edge" : false,
+      "grade" : "C",
+      "ip" : "154.53.63.79",
+      "isp" : "Cogent Communications",
+      "jitter_ms" : 159.5,
+      "loss_pct" : 0,
+      "port" : 8443,
+      "provider" : "Contabo",
+      "region" : "US",
+      "score" : 43.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:59Z",
+      "up_mbps" : 2.71
     },
     {
       "asn" : "",
@@ -496,5 +496,5 @@
   ],
   "provider" : "Contabo",
   "provider_id" : "contabo",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

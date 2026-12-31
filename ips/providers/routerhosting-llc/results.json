@@ -21,6 +21,25 @@
     },
     {
       "asn" : "",
+      "colo" : "DEN",
+      "delay_ms" : 761.8,
+      "down_mbps" : 3.99,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "144.172.110.87",
+      "isp" : "RouterHosting LLC",
+      "jitter_ms" : 13,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "RouterHosting LLC",
+      "region" : "US",
+      "score" : 61.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:37Z",
+      "up_mbps" : 3.16
+    },
+    {
+      "asn" : "",
       "colo" : "AMS",
       "delay_ms" : 1705.2,
       "down_mbps" : 3.11,
@@ -60,5 +79,5 @@
   ],
   "provider" : "RouterHosting LLC",
   "provider_id" : "routerhosting-llc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

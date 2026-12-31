@@ -3,40 +3,40 @@
     {
       "asn" : "",
       "colo" : "LHR",
-      "delay_ms" : 396.4,
-      "down_mbps" : 7.04,
+      "delay_ms" : 351.6,
+      "down_mbps" : 6.42,
       "edge" : false,
       "grade" : "B+",
       "ip" : "5.83.218.80",
       "isp" : "Private Customer",
-      "jitter_ms" : 37.8,
+      "jitter_ms" : 13.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Private Customer",
       "region" : "GB",
-      "score" : 72.5,
+      "score" : 75,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:48:43Z",
-      "up_mbps" : 6.21
+      "tested_at" : "2026-12-31T12:59:51Z",
+      "up_mbps" : 5.36
     },
     {
       "asn" : "",
       "colo" : "LAX",
-      "delay_ms" : 762.3,
-      "down_mbps" : 1.49,
+      "delay_ms" : 737.2,
+      "down_mbps" : 3.29,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "B",
       "ip" : "144.225.187.240",
       "isp" : "Private Customer",
-      "jitter_ms" : 19.8,
+      "jitter_ms" : 2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Private Customer",
       "region" : "US",
-      "score" : 57.4,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T09:45:37Z",
-      "up_mbps" : 2.67
+      "score" : 62.1,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:54Z",
+      "up_mbps" : 3.05
     },
     {
       "asn" : "",
@@ -60,5 +60,5 @@
   ],
   "provider" : "Private Customer",
   "provider_id" : "private-customer",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

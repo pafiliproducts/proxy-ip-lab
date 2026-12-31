@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "DFW",
-      "delay_ms" : 730.8,
-      "down_mbps" : 3.25,
+      "delay_ms" : 780,
+      "down_mbps" : 3.28,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C+",
       "ip" : "172.82.74.217",
       "isp" : "HostRush",
-      "jitter_ms" : 30,
+      "jitter_ms" : 175.7,
       "loss_pct" : 0,
       "port" : 2053,
       "provider" : "HostRush",
       "region" : "US",
-      "score" : 60,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T09:46:36Z",
-      "up_mbps" : 3.34
+      "score" : 46.1,
+      "stability" : 0,
+      "tested_at" : "2026-12-31T13:26:37Z",
+      "up_mbps" : 3.2
     }
   ],
   "provider" : "HostRush",
   "provider_id" : "hostrush",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

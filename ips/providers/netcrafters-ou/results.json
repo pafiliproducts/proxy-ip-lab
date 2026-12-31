@@ -3,43 +3,43 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 397.6,
-      "down_mbps" : 7.32,
+      "delay_ms" : 378.6,
+      "down_mbps" : 5,
       "edge" : false,
       "grade" : "B+",
       "ip" : "94.228.160.83",
       "isp" : "NetCrafters OU",
-      "jitter_ms" : 58.5,
+      "jitter_ms" : 11.9,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "NetCrafters OU",
       "region" : "GB",
-      "score" : 71.2,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T10:48:36Z",
-      "up_mbps" : 6.81
+      "score" : 71.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T12:59:51Z",
+      "up_mbps" : 2.25
     },
     {
       "asn" : "",
       "colo" : "ATL",
       "delay_ms" : 635,
-      "down_mbps" : 3.97,
+      "down_mbps" : 4.1,
       "edge" : false,
       "grade" : "B",
       "ip" : "185.173.147.247",
       "isp" : "NetCrafters OU",
-      "jitter_ms" : 42.4,
+      "jitter_ms" : 61.7,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "NetCrafters OU",
       "region" : "US",
-      "score" : 62.4,
+      "score" : 61.1,
       "stability" : 1,
-      "tested_at" : "2026-12-28T09:45:50Z",
-      "up_mbps" : 3.42
+      "tested_at" : "2026-12-31T13:26:59Z",
+      "up_mbps" : 3.73
     }
   ],
   "provider" : "NetCrafters OU",
   "provider_id" : "netcrafters-ou",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

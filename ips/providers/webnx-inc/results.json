@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "LAX",
-      "delay_ms" : 1472.2,
-      "down_mbps" : 3.72,
+      "delay_ms" : 810.6,
+      "down_mbps" : 3.37,
       "edge" : false,
-      "grade" : "C",
+      "grade" : "C+",
       "ip" : "45.59.102.140",
       "isp" : "WebNX, Inc.",
-      "jitter_ms" : 130.8,
+      "jitter_ms" : 152.6,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "WebNX, Inc.",
       "region" : "US",
-      "score" : 40.6,
+      "score" : 47.9,
       "stability" : 1,
-      "tested_at" : "2026-12-28T07:28:18Z",
-      "up_mbps" : 3.21
+      "tested_at" : "2026-12-31T13:26:51Z",
+      "up_mbps" : 2.96
     }
   ],
   "provider" : "WebNX, Inc.",
   "provider_id" : "webnx-inc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

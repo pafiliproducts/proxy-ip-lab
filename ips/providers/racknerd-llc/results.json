@@ -3,24 +3,43 @@
     {
       "asn" : "",
       "colo" : "LAX",
-      "delay_ms" : 841.5,
-      "down_mbps" : 2.95,
+      "delay_ms" : 763.4,
+      "down_mbps" : 3.28,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "B",
       "ip" : "192.129.133.225",
       "isp" : "RackNerd LLC",
-      "jitter_ms" : 53.8,
+      "jitter_ms" : 12,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "RackNerd LLC",
       "region" : "US",
-      "score" : 54.2,
+      "score" : 60.2,
       "stability" : 1,
-      "tested_at" : "2026-12-28T09:46:35Z",
-      "up_mbps" : 2.6
+      "tested_at" : "2026-12-31T13:26:50Z",
+      "up_mbps" : 2.58
+    },
+    {
+      "asn" : "",
+      "colo" : "LAX",
+      "delay_ms" : 816.7,
+      "down_mbps" : 3.3,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "192.129.240.161",
+      "isp" : "RackNerd LLC",
+      "jitter_ms" : 52.3,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "RackNerd LLC",
+      "region" : "US",
+      "score" : 55.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:45Z",
+      "up_mbps" : 2.94
     }
   ],
   "provider" : "RackNerd LLC",
   "provider_id" : "racknerd-llc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

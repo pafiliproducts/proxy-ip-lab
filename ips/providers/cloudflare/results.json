@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "SEA",
-      "delay_ms" : 840.1,
-      "down_mbps" : 3.36,
+      "delay_ms" : 812,
+      "down_mbps" : 3.35,
       "edge" : false,
       "grade" : "B-",
       "ip" : "107.172.180.151",
       "isp" : "Cloudflare London, LLC",
-      "jitter_ms" : 38.8,
+      "jitter_ms" : 19,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Cloudflare",
       "region" : "US",
-      "score" : 56.3,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T09:46:28Z",
-      "up_mbps" : 2.82
+      "score" : 58.5,
+      "stability" : 0,
+      "tested_at" : "2026-12-31T13:26:58Z",
+      "up_mbps" : 2.64
     }
   ],
   "provider" : "Cloudflare",
   "provider_id" : "cloudflare",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "EWR",
-      "delay_ms" : 604.6,
-      "down_mbps" : 2.45,
+      "delay_ms" : 1298.7,
+      "down_mbps" : 3.98,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "C",
       "ip" : "166.1.60.67",
       "isp" : "IB Compute Systems Inc",
-      "jitter_ms" : 20.2,
+      "jitter_ms" : 1106.2,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "IB Compute Systems Inc",
       "region" : "US",
-      "score" : 63.5,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T09:45:31Z",
-      "up_mbps" : 3.42
+      "score" : 36,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:57Z",
+      "up_mbps" : 3.87
     }
   ],
   "provider" : "IB Compute Systems Inc",
   "provider_id" : "ib-compute-systems-inc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

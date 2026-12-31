@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "SJC",
-      "delay_ms" : 1475,
-      "down_mbps" : 1.52,
+      "delay_ms" : 761.8,
+      "down_mbps" : 3.08,
       "edge" : false,
-      "grade" : "C",
+      "grade" : "B",
       "ip" : "173.249.200.97",
       "isp" : "tzulo, inc.",
-      "jitter_ms" : 47.9,
+      "jitter_ms" : 7,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "tzulo, inc.",
       "region" : "US",
-      "score" : 43.7,
+      "score" : 60.5,
       "stability" : 1,
-      "tested_at" : "2026-12-28T07:28:42Z",
-      "up_mbps" : 2.59
+      "tested_at" : "2026-12-31T13:26:48Z",
+      "up_mbps" : 2.69
     }
   ],
   "provider" : "tzulo, inc.",
   "provider_id" : "tzulo-inc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

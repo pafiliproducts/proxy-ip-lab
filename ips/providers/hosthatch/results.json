@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "LHR",
-      "delay_ms" : 1806.9,
-      "down_mbps" : 3.64,
+      "delay_ms" : 365.2,
+      "down_mbps" : 7.95,
       "edge" : false,
-      "grade" : "C",
+      "grade" : "B+",
       "ip" : "85.155.180.247",
       "isp" : "HostHatch",
-      "jitter_ms" : 109.4,
+      "jitter_ms" : 79.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "HostHatch",
       "region" : "GB",
-      "score" : 42.1,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T07:26:18Z",
-      "up_mbps" : 3.24
+      "score" : 70.5,
+      "stability" : 0,
+      "tested_at" : "2026-12-31T12:59:50Z",
+      "up_mbps" : 6.54
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "HostHatch",
   "provider_id" : "hosthatch",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

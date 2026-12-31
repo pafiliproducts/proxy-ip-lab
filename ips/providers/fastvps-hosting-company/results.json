@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "MIA",
-      "delay_ms" : 756.9,
-      "down_mbps" : 3.6,
+      "delay_ms" : 677.7,
+      "down_mbps" : 2.55,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "B",
       "ip" : "205.196.81.159",
       "isp" : "FASTVPS HOSTING COMPANY",
-      "jitter_ms" : 81.2,
+      "jitter_ms" : 12.5,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "FASTVPS HOSTING COMPANY",
       "region" : "US",
-      "score" : 55.3,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T09:46:34Z",
-      "up_mbps" : 2.95
+      "score" : 62.2,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:34Z",
+      "up_mbps" : 3.39
     }
   ],
   "provider" : "FASTVPS HOSTING COMPANY",
   "provider_id" : "fastvps-hosting-company",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

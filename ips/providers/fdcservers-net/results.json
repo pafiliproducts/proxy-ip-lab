@@ -3,21 +3,21 @@
     {
       "asn" : "",
       "colo" : "LHR",
-      "delay_ms" : 1772.9,
-      "down_mbps" : 3.59,
+      "delay_ms" : 360.4,
+      "down_mbps" : 7.89,
       "edge" : false,
-      "grade" : "C",
+      "grade" : "B+",
       "ip" : "168.222.13.65",
       "isp" : "FDCservers.net",
-      "jitter_ms" : 122.2,
+      "jitter_ms" : 20.3,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "FDCservers.net",
       "region" : "GB",
-      "score" : 41.1,
+      "score" : 75.4,
       "stability" : 1,
-      "tested_at" : "2026-12-28T07:26:56Z",
-      "up_mbps" : 3.2
+      "tested_at" : "2026-12-31T12:59:50Z",
+      "up_mbps" : 6.39
     },
     {
       "asn" : "",
@@ -41,5 +41,5 @@
   ],
   "provider" : "FDCservers.net",
   "provider_id" : "fdcservers-net",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "SJC",
-      "delay_ms" : 834.9,
-      "down_mbps" : 1.18,
+      "delay_ms" : 795.5,
+      "down_mbps" : 2.76,
       "edge" : false,
-      "grade" : "C+",
+      "grade" : "B-",
       "ip" : "186.244.210.49",
       "isp" : "Uscloud Inc",
-      "jitter_ms" : 60,
+      "jitter_ms" : 13.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Uscloud Inc",
       "region" : "US",
-      "score" : 50.8,
+      "score" : 58.6,
       "stability" : 1,
-      "tested_at" : "2026-12-28T09:45:31Z",
-      "up_mbps" : 1.72
+      "tested_at" : "2026-12-31T13:26:56Z",
+      "up_mbps" : 2.35
     }
   ],
   "provider" : "Uscloud Inc",
   "provider_id" : "uscloud-inc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

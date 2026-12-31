@@ -22,24 +22,24 @@
     {
       "asn" : "",
       "colo" : "SJC",
-      "delay_ms" : 741,
-      "down_mbps" : 3.12,
+      "delay_ms" : 777.3,
+      "down_mbps" : 3.34,
       "edge" : false,
-      "grade" : "B",
+      "grade" : "B-",
       "ip" : "162.244.32.103",
       "isp" : "Hosting Solution Ltd.",
-      "jitter_ms" : 11.2,
+      "jitter_ms" : 32.3,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "Hosting Solution Ltd.",
       "region" : "US",
-      "score" : 60.9,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T09:45:40Z",
-      "up_mbps" : 2.86
+      "score" : 58.4,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:39Z",
+      "up_mbps" : 2.99
     }
   ],
   "provider" : "Hosting Solution Ltd.",
   "provider_id" : "hosting-solution-ltd",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

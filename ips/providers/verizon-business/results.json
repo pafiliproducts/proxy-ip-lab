@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "EWR",
-      "delay_ms" : 650.2,
-      "down_mbps" : 3.88,
+      "delay_ms" : 637,
+      "down_mbps" : 4.27,
       "edge" : false,
       "grade" : "B",
       "ip" : "162.83.155.58",
       "isp" : "Verizon Business",
-      "jitter_ms" : 49.5,
+      "jitter_ms" : 12,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Verizon Business",
       "region" : "US",
-      "score" : 61.1,
+      "score" : 64.8,
       "stability" : 1,
-      "tested_at" : "2026-12-28T09:46:26Z",
-      "up_mbps" : 3.38
+      "tested_at" : "2026-12-31T13:27:00Z",
+      "up_mbps" : 2.96
     }
   ],
   "provider" : "Verizon Business",
   "provider_id" : "verizon-business",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

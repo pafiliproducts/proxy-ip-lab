@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "LAX",
+      "delay_ms" : 771.5,
+      "down_mbps" : 3.29,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "168.151.20.157",
+      "isp" : "BAGE CLOUD LLC",
+      "jitter_ms" : 30.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "BAGE CLOUD LLC",
+      "region" : "US",
+      "score" : 58.8,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:56Z",
+      "up_mbps" : 2.8
+    }
+  ],
+  "provider" : "BAGE CLOUD LLC",
+  "provider_id" : "bage-cloud-llc",
+  "updated" : "2026-12-31T14:16:40Z"
+}

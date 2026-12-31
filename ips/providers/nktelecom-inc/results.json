@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "EWR",
-      "delay_ms" : 623.4,
-      "down_mbps" : 3.51,
+      "delay_ms" : 602.9,
+      "down_mbps" : 4.46,
       "edge" : false,
       "grade" : "B",
       "ip" : "45.8.157.193",
       "isp" : "NKtelecom INC",
-      "jitter_ms" : 37.7,
+      "jitter_ms" : 24.6,
       "loss_pct" : 0,
       "port" : 8443,
       "provider" : "NKtelecom INC",
       "region" : "US",
-      "score" : 62.5,
-      "stability" : 0,
-      "tested_at" : "2026-12-28T09:45:51Z",
-      "up_mbps" : 3.33
+      "score" : 65.3,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T13:26:37Z",
+      "up_mbps" : 3.68
     }
   ],
   "provider" : "NKtelecom INC",
   "provider_id" : "nktelecom-inc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

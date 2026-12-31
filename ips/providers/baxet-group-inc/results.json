@@ -2,6 +2,25 @@
   "entries" : [
     {
       "asn" : "",
+      "colo" : "LHR",
+      "delay_ms" : 367.4,
+      "down_mbps" : 10.32,
+      "edge" : false,
+      "grade" : "A-",
+      "ip" : "144.31.58.51",
+      "isp" : "Baxet Group Inc.",
+      "jitter_ms" : 5.4,
+      "loss_pct" : 0,
+      "port" : 8443,
+      "provider" : "Baxet Group Inc.",
+      "region" : "GB",
+      "score" : 77.5,
+      "stability" : 1,
+      "tested_at" : "2026-12-31T12:59:50Z",
+      "up_mbps" : 6.57
+    },
+    {
+      "asn" : "",
       "colo" : "ARN",
       "delay_ms" : 413.5,
       "down_mbps" : 4.61,
@@ -60,40 +79,21 @@
     {
       "asn" : "",
       "colo" : "ATL",
-      "delay_ms" : 711.8,
-      "down_mbps" : 4.19,
+      "delay_ms" : 805.2,
+      "down_mbps" : 4.12,
       "edge" : false,
-      "grade" : "B-",
+      "grade" : "C",
       "ip" : "23.27.139.111",
       "isp" : "Baxet Group Inc.",
-      "jitter_ms" : 62.4,
+      "jitter_ms" : 261.7,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Baxet Group Inc.",
       "region" : "US",
-      "score" : 58.9,
+      "score" : 43.3,
       "stability" : 1,
-      "tested_at" : "2026-12-28T09:45:42Z",
-      "up_mbps" : 3.35
-    },
-    {
-      "asn" : "",
-      "colo" : "LHR",
-      "delay_ms" : 490,
-      "down_mbps" : 7.45,
-      "edge" : false,
-      "grade" : "B-",
-      "ip" : "144.31.58.51",
-      "isp" : "Baxet Group Inc.",
-      "jitter_ms" : 178.5,
-      "loss_pct" : 0,
-      "port" : 8443,
-      "provider" : "Baxet Group Inc.",
-      "region" : "GB",
-      "score" : 57.6,
-      "stability" : 1,
-      "tested_at" : "2026-12-28T10:48:36Z",
-      "up_mbps" : 5.76
+      "tested_at" : "2026-12-31T13:26:34Z",
+      "up_mbps" : 3.43
     },
     {
       "asn" : "",
@@ -212,5 +212,5 @@
   ],
   "provider" : "Baxet Group Inc.",
   "provider_id" : "baxet-group-inc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }

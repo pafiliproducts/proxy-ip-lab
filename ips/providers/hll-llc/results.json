@@ -2,25 +2,25 @@
   "entries" : [
     {
       "asn" : "",
-      "colo" : "FRA",
-      "delay_ms" : 475.5,
-      "down_mbps" : 5.46,
+      "colo" : "AMS",
+      "delay_ms" : 466.7,
+      "down_mbps" : 6.83,
       "edge" : false,
-      "grade" : "C+",
+      "grade" : "B+",
       "ip" : "185.65.151.81",
       "isp" : "HLL LLC",
-      "jitter_ms" : 35.4,
-      "loss_pct" : 33.3,
+      "jitter_ms" : 37.4,
+      "loss_pct" : 0,
       "port" : 443,
       "provider" : "HLL LLC",
       "region" : "US",
-      "score" : 44.1,
+      "score" : 70.7,
       "stability" : 1,
-      "tested_at" : "2026-12-28T10:48:26Z",
-      "up_mbps" : 4.65
+      "tested_at" : "2026-12-31T13:26:34Z",
+      "up_mbps" : 6.74
     }
   ],
   "provider" : "HLL LLC",
   "provider_id" : "hll-llc",
-  "updated" : "2026-12-28T11:00:20Z"
+  "updated" : "2026-12-31T14:16:40Z"
 }
