@@ -43,25 +43,25 @@
     {
       "asn" : "",
       "colo" : "BOM",
-      "delay_ms" : 867,
-      "down_mbps" : 3.25,
+      "delay_ms" : 874.2,
+      "down_mbps" : 2.13,
       "edge" : false,
       "grade" : "C+",
       "ip" : "20.235.220.189",
       "isp" : "Microsoft Corporation",
-      "jitter_ms" : 80.9,
+      "jitter_ms" : 56.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Microsoft Azure",
       "region" : "IN",
-      "score" : 51.3,
-      "stability" : 1,
-      "tested_at" : "2027-01-01T10:13:56Z",
-      "up_mbps" : 2.44
+      "score" : 51.4,
+      "stability" : 0,
+      "tested_at" : "2027-01-01T15:11:06Z",
+      "up_mbps" : 1.63
     }
   ],
   "operators" : [
     "tci"
   ],
-  "updated" : "2027-01-01T11:33:42Z"
+  "updated" : "2027-01-01T15:42:09Z"
 }

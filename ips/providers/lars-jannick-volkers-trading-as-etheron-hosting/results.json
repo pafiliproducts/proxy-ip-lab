@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "AMS",
+      "delay_ms" : 415.1,
+      "down_mbps" : 6.59,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "5.181.134.24",
+      "isp" : "Lars Jannick Volkers trading as Etheron Hosting",
+      "jitter_ms" : 115.5,
+      "loss_pct" : 0,
+      "port" : 8443,
+      "provider" : "Lars Jannick Volkers trading as Etheron Hosting",
+      "region" : "NL",
+      "score" : 65.7,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T15:09:25Z",
+      "up_mbps" : 6.8
+    },
+    {
+      "asn" : "",
+      "colo" : "AMS",
+      "delay_ms" : 480.4,
+      "down_mbps" : 8.32,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "5.181.134.24",
+      "isp" : "Lars Jannick Volkers trading as Etheron Hosting",
+      "jitter_ms" : 160,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Lars Jannick Volkers trading as Etheron Hosting",
+      "region" : "NL",
+      "score" : 59.7,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T15:16:38Z",
+      "up_mbps" : 4.49
+    }
+  ],
+  "provider" : "Lars Jannick Volkers trading as Etheron Hosting",
+  "provider_id" : "lars-jannick-volkers-trading-as-etheron-hosting",
+  "updated" : "2027-01-01T15:42:09Z"
+}

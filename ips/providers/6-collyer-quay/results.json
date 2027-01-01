@@ -2,6 +2,25 @@
   "entries" : [
     {
       "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 342.1,
+      "down_mbps" : 1.48,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "43.131.1.244",
+      "isp" : "6 COLLYER QUAY",
+      "jitter_ms" : 68.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "6 COLLYER QUAY",
+      "region" : "DE",
+      "score" : 66.2,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T15:17:28Z",
+      "up_mbps" : 5.77
+    },
+    {
+      "asn" : "",
       "colo" : "BKK",
       "delay_ms" : 902.4,
       "down_mbps" : 2.23,
@@ -18,6 +37,25 @@
       "stability" : 1,
       "tested_at" : "2027-01-01T10:40:23Z",
       "up_mbps" : 2.58
+    },
+    {
+      "asn" : "",
+      "colo" : "SIN",
+      "delay_ms" : 1023.3,
+      "down_mbps" : 1.99,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "43.134.174.114",
+      "isp" : "6 COLLYER QUAY",
+      "jitter_ms" : 22,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "6 COLLYER QUAY",
+      "region" : "SG",
+      "score" : 50.4,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T15:18:50Z",
+      "up_mbps" : 1.99
     },
     {
       "asn" : "",
@@ -79,25 +117,6 @@
     {
       "asn" : "",
       "colo" : "SIN",
-      "delay_ms" : 895.6,
-      "down_mbps" : 3.5,
-      "edge" : false,
-      "grade" : "C",
-      "ip" : "43.134.174.114",
-      "isp" : "6 COLLYER QUAY",
-      "jitter_ms" : 254.8,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "6 COLLYER QUAY",
-      "region" : "SG",
-      "score" : 41.5,
-      "stability" : 1,
-      "tested_at" : "2027-01-01T10:26:38Z",
-      "up_mbps" : 2.8
-    },
-    {
-      "asn" : "",
-      "colo" : "SIN",
       "delay_ms" : 962.5,
       "down_mbps" : 3.37,
       "edge" : false,
@@ -117,5 +136,5 @@
   ],
   "provider" : "6 COLLYER QUAY",
   "provider_id" : "6-collyer-quay",
-  "updated" : "2027-01-01T11:33:42Z"
+  "updated" : "2027-01-01T15:42:09Z"
 }

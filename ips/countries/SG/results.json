@@ -5,6 +5,25 @@
     {
       "asn" : "",
       "colo" : "SIN",
+      "delay_ms" : 1023.3,
+      "down_mbps" : 1.99,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "43.134.174.114",
+      "isp" : "6 COLLYER QUAY",
+      "jitter_ms" : 22,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "6 COLLYER QUAY",
+      "region" : "SG",
+      "score" : 50.4,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T15:18:50Z",
+      "up_mbps" : 1.99
+    },
+    {
+      "asn" : "",
+      "colo" : "SIN",
       "delay_ms" : 858.7,
       "down_mbps" : 2.41,
       "edge" : false,
@@ -62,25 +81,6 @@
     {
       "asn" : "",
       "colo" : "SIN",
-      "delay_ms" : 895.6,
-      "down_mbps" : 3.5,
-      "edge" : false,
-      "grade" : "C",
-      "ip" : "43.134.174.114",
-      "isp" : "6 COLLYER QUAY",
-      "jitter_ms" : 254.8,
-      "loss_pct" : 0,
-      "port" : 443,
-      "provider" : "6 COLLYER QUAY",
-      "region" : "SG",
-      "score" : 41.5,
-      "stability" : 1,
-      "tested_at" : "2027-01-01T10:26:38Z",
-      "up_mbps" : 2.8
-    },
-    {
-      "asn" : "",
-      "colo" : "SIN",
       "delay_ms" : 904.2,
       "down_mbps" : 2.64,
       "edge" : false,
@@ -120,5 +120,5 @@
   "operators" : [
     "tci"
   ],
-  "updated" : "2027-01-01T11:33:42Z"
+  "updated" : "2027-01-01T15:42:09Z"
 }

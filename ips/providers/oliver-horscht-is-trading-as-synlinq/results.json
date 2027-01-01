@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 401.8,
+      "down_mbps" : 5.84,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "45.131.109.6",
+      "isp" : "Oliver Horscht is trading as \"SYNLINQ\"",
+      "jitter_ms" : 103.7,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Oliver Horscht is trading as \"SYNLINQ\"",
+      "region" : "DE",
+      "score" : 65.5,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T15:05:44Z",
+      "up_mbps" : 5.44
+    },
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 468.3,
+      "down_mbps" : 7.45,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "45.131.109.6",
+      "isp" : "Oliver Horscht is trading as \"SYNLINQ\"",
+      "jitter_ms" : 216.2,
+      "loss_pct" : 0,
+      "port" : 8443,
+      "provider" : "Oliver Horscht is trading as \"SYNLINQ\"",
+      "region" : "DE",
+      "score" : 57.5,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T15:14:43Z",
+      "up_mbps" : 7.16
+    }
+  ],
+  "provider" : "Oliver Horscht is trading as \"SYNLINQ\"",
+  "provider_id" : "oliver-horscht-is-trading-as-synlinq",
+  "updated" : "2027-01-01T15:42:09Z"
+}

@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "FRA",
-      "delay_ms" : 298.2,
-      "down_mbps" : 9.04,
+      "delay_ms" : 355.6,
+      "down_mbps" : 4.89,
       "edge" : false,
-      "grade" : "A-",
+      "grade" : "B+",
       "ip" : "204.11.2.200",
       "isp" : "YottaSrc Hosting and Cloud Services",
-      "jitter_ms" : 22.7,
+      "jitter_ms" : 67.8,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "YottaSrc Hosting and Cloud Services",
       "region" : "DE",
-      "score" : 77.5,
-      "stability" : 0,
-      "tested_at" : "2027-01-01T09:15:04Z",
-      "up_mbps" : 7.12
+      "score" : 69.6,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T15:06:40Z",
+      "up_mbps" : 6.54
     }
   ],
   "provider" : "YottaSrc Hosting and Cloud Services",
   "provider_id" : "yottasrc-hosting-and-cloud-services",
-  "updated" : "2027-01-01T11:33:42Z"
+  "updated" : "2027-01-01T15:42:09Z"
 }
