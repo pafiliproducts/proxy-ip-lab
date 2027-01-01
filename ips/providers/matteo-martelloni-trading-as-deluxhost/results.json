@@ -1,0 +1,26 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "FRA",
+      "delay_ms" : 428,
+      "down_mbps" : 3.18,
+      "edge" : false,
+      "grade" : "B",
+      "ip" : "95.135.208.113",
+      "isp" : "Matteo Martelloni trading as DELUXHOST",
+      "jitter_ms" : 66.4,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Matteo Martelloni trading as DELUXHOST",
+      "region" : "NL",
+      "score" : 65.6,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T09:32:00Z",
+      "up_mbps" : 3.99
+    }
+  ],
+  "provider" : "Matteo Martelloni trading as DELUXHOST",
+  "provider_id" : "matteo-martelloni-trading-as-deluxhost",
+  "updated" : "2027-01-01T11:33:42Z"
+}

@@ -1,0 +1,65 @@
+{
+  "country" : "TH",
+  "country_name" : "Thailand",
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "BKK",
+      "delay_ms" : 902.4,
+      "down_mbps" : 2.23,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "43.133.110.81",
+      "isp" : "6 COLLYER QUAY",
+      "jitter_ms" : 64.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "6 COLLYER QUAY",
+      "region" : "TH",
+      "score" : 50.9,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T10:40:23Z",
+      "up_mbps" : 2.58
+    },
+    {
+      "asn" : "",
+      "colo" : "BKK",
+      "delay_ms" : 884.1,
+      "down_mbps" : 0.04,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "159.138.243.29",
+      "isp" : "HUAWEI CLOUDS",
+      "jitter_ms" : 66.8,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "HUAWEI CLOUDS",
+      "region" : "TH",
+      "score" : 44.3,
+      "tested_at" : "2027-01-01T10:40:21Z",
+      "up_mbps" : 2.87
+    },
+    {
+      "asn" : "",
+      "colo" : "BKK",
+      "delay_ms" : 881.4,
+      "down_mbps" : 0.04,
+      "edge" : false,
+      "grade" : "C",
+      "ip" : "122.8.150.166",
+      "isp" : "HUAWEI CLOUDS",
+      "jitter_ms" : 93.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "HUAWEI CLOUDS",
+      "region" : "TH",
+      "score" : 41.8,
+      "tested_at" : "2027-01-01T10:40:11Z",
+      "up_mbps" : 2.12
+    }
+  ],
+  "operators" : [
+    "tci"
+  ],
+  "updated" : "2027-01-01T11:33:42Z"
+}

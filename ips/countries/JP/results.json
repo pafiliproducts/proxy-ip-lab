@@ -1,0 +1,29 @@
+{
+  "country" : "JP",
+  "country_name" : "Japan",
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "NRT",
+      "delay_ms" : 1059,
+      "down_mbps" : 0.56,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "43.167.246.133",
+      "isp" : "ACEVILLE PTE.LTD.",
+      "jitter_ms" : 3.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "ACEVILLE PTE.LTD.",
+      "region" : "JP",
+      "score" : 48.1,
+      "stability" : 0,
+      "tested_at" : "2027-01-01T10:17:57Z",
+      "up_mbps" : 1.95
+    }
+  ],
+  "operators" : [
+    "tci"
+  ],
+  "updated" : "2027-01-01T11:33:42Z"
+}

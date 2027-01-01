@@ -1,0 +1,29 @@
+{
+  "country" : "HK",
+  "country_name" : "Hong Kong",
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "HKG",
+      "delay_ms" : 1101.4,
+      "down_mbps" : 1.38,
+      "edge" : false,
+      "grade" : "F",
+      "ip" : "43.161.228.229",
+      "isp" : "ACEVILLE PTE.LTD.",
+      "jitter_ms" : 336.8,
+      "loss_pct" : 33.3,
+      "port" : 443,
+      "provider" : "ACEVILLE PTE.LTD.",
+      "region" : "HK",
+      "score" : 6.6,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T11:31:05Z",
+      "up_mbps" : 0.63
+    }
+  ],
+  "operators" : [
+    "tci"
+  ],
+  "updated" : "2027-01-01T11:33:42Z"
+}

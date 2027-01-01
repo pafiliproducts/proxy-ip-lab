@@ -3,24 +3,24 @@
     {
       "asn" : "",
       "colo" : "SJC",
-      "delay_ms" : 780.4,
-      "down_mbps" : 3.68,
+      "delay_ms" : 808.3,
+      "down_mbps" : 1.35,
       "edge" : false,
       "grade" : "B-",
       "ip" : "43.130.58.211",
       "isp" : "Shenzhen Tencent Computer Systems Company Limited",
-      "jitter_ms" : 35.8,
+      "jitter_ms" : 53.1,
       "loss_pct" : 0,
       "port" : 443,
       "provider" : "Tencent Cloud",
       "region" : "US",
-      "score" : 58.3,
+      "score" : 53.4,
       "stability" : 1,
-      "tested_at" : "2026-12-31T13:26:37Z",
-      "up_mbps" : 2.93
+      "tested_at" : "2027-01-01T08:46:07Z",
+      "up_mbps" : 3.03
     }
   ],
   "provider" : "Tencent Cloud",
   "provider_id" : "tencent-cloud",
-  "updated" : "2026-12-31T14:16:40Z"
+  "updated" : "2027-01-01T11:33:42Z"
 }

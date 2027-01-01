@@ -1,0 +1,46 @@
+{
+  "country" : "IE",
+  "country_name" : "Ireland",
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "DUB",
+      "delay_ms" : 497.7,
+      "down_mbps" : 0.06,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "40.113.0.82",
+      "isp" : "Microsoft Corporation",
+      "jitter_ms" : 52.4,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Microsoft Azure",
+      "region" : "IE",
+      "score" : 55.9,
+      "tested_at" : "2027-01-01T11:06:31Z",
+      "up_mbps" : 3.98
+    },
+    {
+      "asn" : "",
+      "colo" : "DUB",
+      "delay_ms" : 497,
+      "down_mbps" : 0.08,
+      "edge" : false,
+      "grade" : "D",
+      "ip" : "168.63.58.43",
+      "isp" : "Microsoft Corporation",
+      "jitter_ms" : 115.2,
+      "loss_pct" : 33.3,
+      "port" : 443,
+      "provider" : "Microsoft Azure",
+      "region" : "IE",
+      "score" : 25.3,
+      "tested_at" : "2027-01-01T11:06:28Z",
+      "up_mbps" : 0.95
+    }
+  ],
+  "operators" : [
+    "tci"
+  ],
+  "updated" : "2027-01-01T11:33:42Z"
+}

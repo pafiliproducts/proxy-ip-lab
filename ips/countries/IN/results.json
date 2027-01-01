@@ -1,0 +1,67 @@
+{
+  "country" : "IN",
+  "country_name" : "India",
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "BOM",
+      "delay_ms" : 826.1,
+      "down_mbps" : 0.73,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "98.70.26.236",
+      "isp" : "Microsoft Corporation",
+      "jitter_ms" : 11.6,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Microsoft Azure",
+      "region" : "IN",
+      "score" : 54.7,
+      "stability" : 0,
+      "tested_at" : "2027-01-01T10:13:33Z",
+      "up_mbps" : 2.68
+    },
+    {
+      "asn" : "",
+      "colo" : "BOM",
+      "delay_ms" : 863.7,
+      "down_mbps" : 3.37,
+      "edge" : false,
+      "grade" : "B-",
+      "ip" : "4.240.110.47",
+      "isp" : "Microsoft Corporation",
+      "jitter_ms" : 53.5,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Microsoft Azure",
+      "region" : "IN",
+      "score" : 54.3,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T10:13:41Z",
+      "up_mbps" : 2.8
+    },
+    {
+      "asn" : "",
+      "colo" : "BOM",
+      "delay_ms" : 867,
+      "down_mbps" : 3.25,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "20.235.220.189",
+      "isp" : "Microsoft Corporation",
+      "jitter_ms" : 80.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "Microsoft Azure",
+      "region" : "IN",
+      "score" : 51.3,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T10:13:56Z",
+      "up_mbps" : 2.44
+    }
+  ],
+  "operators" : [
+    "tci"
+  ],
+  "updated" : "2027-01-01T11:33:42Z"
+}

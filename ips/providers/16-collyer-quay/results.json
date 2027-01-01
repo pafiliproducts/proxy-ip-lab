@@ -1,0 +1,45 @@
+{
+  "entries" : [
+    {
+      "asn" : "",
+      "colo" : "SIN",
+      "delay_ms" : 1019.7,
+      "down_mbps" : 0.78,
+      "edge" : false,
+      "grade" : "C+",
+      "ip" : "124.156.202.172",
+      "isp" : "16 COLLYER QUAY",
+      "jitter_ms" : 59.1,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "16 COLLYER QUAY",
+      "region" : "SG",
+      "score" : 45.2,
+      "stability" : 0,
+      "tested_at" : "2027-01-01T10:26:38Z",
+      "up_mbps" : 2
+    },
+    {
+      "asn" : "",
+      "colo" : "SIN",
+      "delay_ms" : 904.2,
+      "down_mbps" : 2.64,
+      "edge" : false,
+      "grade" : "C",
+      "ip" : "43.156.181.203",
+      "isp" : "16 COLLYER QUAY",
+      "jitter_ms" : 279.9,
+      "loss_pct" : 0,
+      "port" : 443,
+      "provider" : "16 COLLYER QUAY",
+      "region" : "SG",
+      "score" : 40,
+      "stability" : 1,
+      "tested_at" : "2027-01-01T10:27:19Z",
+      "up_mbps" : 2.55
+    }
+  ],
+  "provider" : "16 COLLYER QUAY",
+  "provider_id" : "16-collyer-quay",
+  "updated" : "2027-01-01T11:33:42Z"
+}
